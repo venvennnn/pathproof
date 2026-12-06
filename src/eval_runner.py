@@ -10,7 +10,7 @@ from typing import Dict, List, Optional
 
 from src.adapters import PROMPT_PHRASINGS, VisionAdapter, build_adapter
 from src.grader import grade_response
-from src.manifest import sha256_file
+from src.manifest import sha256_file, sha256_pixels
 from src.metrics import compute_model_metrics, save_metrics_report
 from src.schema import (
     CachedModelRun,
@@ -19,6 +19,13 @@ from src.schema import (
     TaskSpec,
     VariantType,
 )
+
+
+def _image_matches(metadata: dict, image_hash: str, pixel_hash: str) -> bool:
+    expected_pixels = metadata.get("image_pixel_sha256")
+    if expected_pixels:
+        return expected_pixels == pixel_hash
+    return metadata.get("image_sha256") == image_hash
 
 
 def load_tasks_from_dir(tasks_dir: Path) -> List[TaskSpec]:
@@ -227,6 +234,7 @@ def run_evaluation(
             assert task.image_path is not None
             img_path = tasks_dir.parent / task.image_path
             image_hash = sha256_file(img_path)
+            pixel_hash = sha256_pixels(img_path)
             requests = [("default", 0)]
             if gauge_rr and index < gauge_subset_size:
                 requests.extend(
@@ -240,7 +248,7 @@ def run_evaluation(
                 cache_file = model_cache / _cache_filename(task.task_id, phrasing_id, repeat)
                 if cache_file.exists():
                     cached = CachedModelRun.model_validate_json(cache_file.read_text(encoding="utf-8"))
-                    if cached.metadata.get("image_sha256") == image_hash and cached.prompt == prompt:
+                    if _image_matches(cached.metadata, image_hash, pixel_hash) and cached.prompt == prompt:
                         continue
                 raw_response, latency_ms = adapter.predict(img_path, prompt)
                 record = CachedModelRun(
@@ -253,7 +261,7 @@ def run_evaluation(
                     prompt=prompt,
                     raw_response=raw_response,
                     latency_ms=round(latency_ms, 2),
-                    metadata={"image_sha256": image_hash},
+                    metadata={"image_sha256": image_hash, "image_pixel_sha256": pixel_hash},
                 )
                 pending = cache_file.with_suffix(".tmp")
                 pending.write_text(record.model_dump_json(indent=2), encoding="utf-8")
@@ -283,6 +291,7 @@ def run_evaluation(
     metrics_by_model: Dict[str, ModelMetrics] = {}
     all_grades_by_model: Dict[str, List[dict]] = {}
 
+    image_hashes: dict[Path, tuple[str, str]] = {}
     for mdir in model_dirs:
         m_name = mdir.name
         grades_by_request = {}
@@ -291,9 +300,14 @@ def run_evaluation(
             task = task_map.get(cached.task_id)
             if task is None:
                 continue
-            image_hash = cached.metadata.get("image_sha256")
-            if image_hash and (not task.image_path or sha256_file(tasks_dir.parent / task.image_path) != image_hash):
-                continue
+            if cached.metadata.get("image_pixel_sha256") or cached.metadata.get("image_sha256"):
+                image_path = tasks_dir.parent / task.image_path if task.image_path else None
+                if image_path is None or not image_path.is_file():
+                    continue
+                if image_path not in image_hashes:
+                    image_hashes[image_path] = (sha256_file(image_path), sha256_pixels(image_path))
+                if not _image_matches(cached.metadata, *image_hashes[image_path]):
+                    continue
             gr = grade_response(
                 task=task,
                 raw_response=cached.raw_response,

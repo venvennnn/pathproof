@@ -5,7 +5,7 @@ from __future__ import annotations
 from enum import Enum
 from typing import Any, Dict, List, Optional, Tuple
 
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, computed_field
 
 
 class CellType(str, Enum):
@@ -219,6 +219,13 @@ class GradeResult(BaseModel):
     unparseable: bool = False
     verdict_correct: bool = False
     blocking_barrier_correct: bool = False
+    blocking_barrier_type_correct: bool = False
+    barrier_location_missing: bool = False
+    route_format_compliant: bool = False
+    route_extra_tokens: List[str] = Field(default_factory=list)
+    route_walk_valid_strict: bool = False
+    route_walk_valid_lenient: bool = False
+    # These fields require both format compliance and a valid walk.
     route_strict_valid: bool = False
     route_lenient_valid: bool = False
     right_answer_wrong_route: bool = False
@@ -247,35 +254,49 @@ class CachedModelRun(BaseModel):
     metadata: Dict[str, Any] = Field(default_factory=dict)
 
 
-class GaugeRRStats(BaseModel):
-    """Repeatability (within-prompt) & Reproducibility (phrasing-invariance) stats."""
+class Rate(BaseModel):
+    numerator: int
+    denominator: int
 
-    num_tasks: int = 0
-    num_repeats: int = 0
-    num_phrasings: int = 0
-    within_prompt_consistency: float = 0.0
-    phrasing_invariance: float = 0.0
-    route_consistency: float = 0.0
+    @computed_field
+    @property
+    def value(self) -> Optional[float]:
+        return round(self.numerator / self.denominator, 4) if self.denominator else None
+
+
+class GaugeRRStats(BaseModel):
+    num_tasks: int
+    num_repeats: int
+    num_phrasings: int
+    within_prompt_consistency: Rate
+    phrasing_invariance: Rate
+    route_consistency: Rate
 
 
 class ModelMetrics(BaseModel):
-    """6-metric diagnostic scorecard + Gauge R&R for a single model."""
-
     model_name: str
     total_tasks: int
     total_suites: int
-    raw_verdict_accuracy: float
-    strict_suite_pass_rate: float
-    counterfactual_flip_rate: float
-    style_invariance: float
-    rotation_invariance: float
-    style_rotation_invariance: float
-    false_reachability_rate: float
-    right_answer_wrong_route_rate: float
-    unparseable_rate: float
-    route_strict_accuracy: float
-    route_lenient_accuracy: float
-    blocking_barrier_accuracy: float
+    barrier_location_missing_count: int
+    raw_verdict_accuracy: Rate
+    strict_suite_pass_rate: Rate
+    flip_variant_pass_given_baseline_pass: Rate
+    style_variant_pass_given_baseline_pass: Rate
+    rotation_variant_pass_given_baseline_pass: Rate
+    style_rotation_variant_pass_given_baseline_pass: Rate
+    verdict_flip_rate: Rate
+    verdict_style_invariance: Rate
+    verdict_rotation_invariance: Rate
+    false_reachability_rate: Rate
+    right_answer_wrong_route_rate: Rate
+    unparseable_rate: Rate
+    route_strict_accuracy: Rate
+    route_lenient_accuracy: Rate
+    route_walk_strict_accuracy: Rate
+    route_walk_lenient_accuracy: Rate
+    route_format_violation_rate: Rate
+    blocking_barrier_type_accuracy: Rate
+    blocking_barrier_accuracy: Rate
     gauge_rr: Optional[GaugeRRStats] = None
 
 
@@ -285,6 +306,7 @@ class ManifestEntry(BaseModel):
     path: str
     sha256: str
     size_bytes: int
+    pixel_sha256: Optional[str] = None
 
 
 class Manifest(BaseModel):

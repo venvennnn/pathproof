@@ -1,40 +1,208 @@
 {
   "models": {
     "gemini-3.8-flash": {
-      "blocking_barrier_accuracy": 0.88,
-      "counterfactual_flip_rate": 0.8667,
-      "false_reachability_rate": 0.0,
+      "barrier_location_missing_count": 9,
+      "blocking_barrier_accuracy": {
+        "denominator": 75,
+        "numerator": 66,
+        "value": 0.88
+      },
+      "blocking_barrier_type_accuracy": {
+        "denominator": 75,
+        "numerator": 75,
+        "value": 1.0
+      },
+      "false_reachability_rate": {
+        "denominator": 15,
+        "numerator": 0,
+        "value": 0.0
+      },
+      "flip_variant_pass_given_baseline_pass": {
+        "denominator": 15,
+        "numerator": 13,
+        "value": 0.8667
+      },
       "gauge_rr": null,
       "model_name": "gemini-3.8-flash",
-      "raw_verdict_accuracy": 1.0,
-      "right_answer_wrong_route_rate": 0.0267,
-      "rotation_invariance": 0.8,
-      "route_lenient_accuracy": 0.9733,
-      "route_strict_accuracy": 0.9733,
-      "strict_suite_pass_rate": 0.4,
-      "style_invariance": 0.9333,
-      "style_rotation_invariance": 0.7333,
+      "raw_verdict_accuracy": {
+        "denominator": 75,
+        "numerator": 75,
+        "value": 1.0
+      },
+      "right_answer_wrong_route_rate": {
+        "denominator": 75,
+        "numerator": 0,
+        "value": 0.0
+      },
+      "rotation_variant_pass_given_baseline_pass": {
+        "denominator": 15,
+        "numerator": 12,
+        "value": 0.8
+      },
+      "route_format_violation_rate": {
+        "denominator": 75,
+        "numerator": 2,
+        "value": 0.0267
+      },
+      "route_lenient_accuracy": {
+        "denominator": 75,
+        "numerator": 73,
+        "value": 0.9733
+      },
+      "route_strict_accuracy": {
+        "denominator": 75,
+        "numerator": 73,
+        "value": 0.9733
+      },
+      "route_walk_lenient_accuracy": {
+        "denominator": 75,
+        "numerator": 75,
+        "value": 1.0
+      },
+      "route_walk_strict_accuracy": {
+        "denominator": 75,
+        "numerator": 75,
+        "value": 1.0
+      },
+      "strict_suite_pass_rate": {
+        "denominator": 15,
+        "numerator": 6,
+        "value": 0.4
+      },
+      "style_rotation_variant_pass_given_baseline_pass": {
+        "denominator": 15,
+        "numerator": 11,
+        "value": 0.7333
+      },
+      "style_variant_pass_given_baseline_pass": {
+        "denominator": 15,
+        "numerator": 14,
+        "value": 0.9333
+      },
       "total_suites": 15,
       "total_tasks": 75,
-      "unparseable_rate": 0.0
+      "unparseable_rate": {
+        "denominator": 75,
+        "numerator": 0,
+        "value": 0.0
+      },
+      "verdict_flip_rate": {
+        "denominator": 15,
+        "numerator": 15,
+        "value": 1.0
+      },
+      "verdict_rotation_invariance": {
+        "denominator": 15,
+        "numerator": 15,
+        "value": 1.0
+      },
+      "verdict_style_invariance": {
+        "denominator": 15,
+        "numerator": 15,
+        "value": 1.0
+      }
     },
     "gpt-6.2-sol": {
-      "blocking_barrier_accuracy": 0.9867,
-      "counterfactual_flip_rate": 0.75,
-      "false_reachability_rate": 0.0,
+      "barrier_location_missing_count": 0,
+      "blocking_barrier_accuracy": {
+        "denominator": 75,
+        "numerator": 74,
+        "value": 0.9867
+      },
+      "blocking_barrier_type_accuracy": {
+        "denominator": 75,
+        "numerator": 75,
+        "value": 1.0
+      },
+      "false_reachability_rate": {
+        "denominator": 15,
+        "numerator": 0,
+        "value": 0.0
+      },
+      "flip_variant_pass_given_baseline_pass": {
+        "denominator": 4,
+        "numerator": 3,
+        "value": 0.75
+      },
       "gauge_rr": null,
       "model_name": "gpt-6.2-sol",
-      "raw_verdict_accuracy": 1.0,
-      "right_answer_wrong_route_rate": 0.6,
-      "rotation_invariance": 0.75,
-      "route_lenient_accuracy": 0.4,
-      "route_strict_accuracy": 0.4,
-      "strict_suite_pass_rate": 0.2,
-      "style_invariance": 1.0,
-      "style_rotation_invariance": 0.75,
+      "raw_verdict_accuracy": {
+        "denominator": 75,
+        "numerator": 75,
+        "value": 1.0
+      },
+      "right_answer_wrong_route_rate": {
+        "denominator": 75,
+        "numerator": 0,
+        "value": 0.0
+      },
+      "rotation_variant_pass_given_baseline_pass": {
+        "denominator": 4,
+        "numerator": 3,
+        "value": 0.75
+      },
+      "route_format_violation_rate": {
+        "denominator": 75,
+        "numerator": 45,
+        "value": 0.6
+      },
+      "route_lenient_accuracy": {
+        "denominator": 75,
+        "numerator": 30,
+        "value": 0.4
+      },
+      "route_strict_accuracy": {
+        "denominator": 75,
+        "numerator": 30,
+        "value": 0.4
+      },
+      "route_walk_lenient_accuracy": {
+        "denominator": 75,
+        "numerator": 75,
+        "value": 1.0
+      },
+      "route_walk_strict_accuracy": {
+        "denominator": 75,
+        "numerator": 75,
+        "value": 1.0
+      },
+      "strict_suite_pass_rate": {
+        "denominator": 15,
+        "numerator": 3,
+        "value": 0.2
+      },
+      "style_rotation_variant_pass_given_baseline_pass": {
+        "denominator": 4,
+        "numerator": 3,
+        "value": 0.75
+      },
+      "style_variant_pass_given_baseline_pass": {
+        "denominator": 4,
+        "numerator": 4,
+        "value": 1.0
+      },
       "total_suites": 15,
       "total_tasks": 75,
-      "unparseable_rate": 0.0
+      "unparseable_rate": {
+        "denominator": 75,
+        "numerator": 0,
+        "value": 0.0
+      },
+      "verdict_flip_rate": {
+        "denominator": 15,
+        "numerator": 15,
+        "value": 1.0
+      },
+      "verdict_rotation_invariance": {
+        "denominator": 15,
+        "numerator": 15,
+        "value": 1.0
+      },
+      "verdict_style_invariance": {
+        "denominator": 15,
+        "numerator": 15,
+        "value": 1.0
+      }
     }
   }
 }

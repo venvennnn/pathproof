@@ -1,13 +1,13 @@
-"""6-metric diagnostic scorecard and Gauge R&R repeatability computation."""
+"""Diagnostic scorecard and Gauge R&R repeatability computation."""
 
 from __future__ import annotations
 
 import json
 from collections import Counter, defaultdict
 from pathlib import Path
-from typing import Dict, List, Optional
+from typing import Dict, Iterable, List, Optional
 
-from src.schema import GaugeRRStats, GradeResult, ModelMetrics, VariantType
+from src.schema import GaugeRRStats, GradeResult, ModelMetrics, Rate, VariantType
 
 
 def _strict_pass(r: GradeResult) -> bool:
@@ -19,201 +19,116 @@ def _strict_pass(r: GradeResult) -> bool:
     )
 
 
+def _rate(outcomes: Iterable[bool]) -> Rate:
+    results = list(outcomes)
+    return Rate(numerator=sum(results), denominator=len(results))
+
+
+def _agreement_rate(groups: Iterable[list]) -> Rate:
+    sizes = [(Counter(group).most_common(1)[0][1], len(group)) for group in groups]
+    return Rate(numerator=sum(matches for matches, _ in sizes), denominator=sum(size for _, size in sizes))
+
+
 def compute_gauge_rr(results: List[GradeResult]) -> Optional[GaugeRRStats]:
-    """Compute within-prompt repeatability and across-phrasing invariance from multi-run results."""
-    by_task_phrasing: Dict[tuple[str, str], List[GradeResult]] = defaultdict(list)
-    by_task: Dict[str, List[GradeResult]] = defaultdict(list)
+    """Measure agreement with the modal response across repeats and phrasings."""
+    by_task: Dict[str, Dict[str, List[GradeResult]]] = defaultdict(lambda: defaultdict(list))
+    for result in results:
+        by_task[result.task_id][result.phrasing_id].append(result)
 
-    for r in results:
-        by_task_phrasing[(r.task_id, r.phrasing_id)].append(r)
-        by_task[r.task_id].append(r)
-
-    multi_repeat_groups = [g for g in by_task_phrasing.values() if len(g) >= 2]
-    multi_phrasing_tasks = [
-        tid for tid, grp in by_task.items() if len({x.phrasing_id for x in grp}) >= 2
-    ]
-
-    if not multi_repeat_groups and not multi_phrasing_tasks:
+    repeat_groups = []
+    phrasing_modes = []
+    measured_tasks = 0
+    for phrases in by_task.values():
+        repeats = [group for group in phrases.values() if len(group) > 1]
+        repeat_groups.extend(repeats)
+        if len(phrases) > 1:
+            phrasing_modes.append([
+                Counter(result.predicted_verdict for result in group).most_common(1)[0][0]
+                for group in phrases.values()
+            ])
+        measured_tasks += bool(repeats or len(phrases) > 1)
+    if not measured_tasks:
         return None
 
-    within_scores: List[float] = []
-    route_scores: List[float] = []
-    for grp in multi_repeat_groups:
-        verdicts = [x.predicted_verdict or "__UNPARSEABLE__" for x in grp]
-        most_common_v = Counter(verdicts).most_common(1)[0][1]
-        within_scores.append(most_common_v / len(verdicts))
-
-        routes = [tuple(x.predicted_route) for x in grp]
-        most_common_r = Counter(routes).most_common(1)[0][1]
-        route_scores.append(most_common_r / len(routes))
-
-    phrasing_agreements: List[float] = []
-    for tid in multi_phrasing_tasks:
-        grp = by_task[tid]
-        per_phrasing: Dict[str, str] = {}
-        by_p: Dict[str, List[str]] = defaultdict(list)
-        for x in grp:
-            by_p[x.phrasing_id].append(x.predicted_verdict or "__UNPARSEABLE__")
-        for pid, vs in by_p.items():
-            per_phrasing[pid] = Counter(vs).most_common(1)[0][0]
-        mode_vals = list(per_phrasing.values())
-        if len(mode_vals) >= 2:
-            agree = Counter(mode_vals).most_common(1)[0][1] / len(mode_vals)
-            phrasing_agreements.append(agree)
-
-    max_repeats = max((len(g) for g in multi_repeat_groups), default=1)
-    num_phrasings = max((len({x.phrasing_id for x in grp}) for grp in by_task.values()), default=1)
-
     return GaugeRRStats(
-        num_tasks=len(multi_phrasing_tasks) or len({tid for tid, _ in by_task_phrasing.keys()}),
-        num_repeats=max_repeats,
-        num_phrasings=num_phrasings,
-        within_prompt_consistency=round(
-            sum(within_scores) / len(within_scores) if within_scores else 1.0, 4
+        num_tasks=measured_tasks,
+        num_repeats=max(map(len, repeat_groups), default=1),
+        num_phrasings=max(map(len, by_task.values()), default=1),
+        within_prompt_consistency=_agreement_rate(
+            [result.predicted_verdict for result in group] for group in repeat_groups
         ),
-        phrasing_invariance=round(
-            sum(phrasing_agreements) / len(phrasing_agreements) if phrasing_agreements else 1.0, 4
-        ),
-        route_consistency=round(
-            sum(route_scores) / len(route_scores) if route_scores else 1.0, 4
+        phrasing_invariance=_agreement_rate(phrasing_modes),
+        route_consistency=_agreement_rate(
+            [tuple(result.predicted_route) for result in group] for group in repeat_groups
         ),
     )
 
 
 def compute_model_metrics(model_name: str, all_results: List[GradeResult]) -> ModelMetrics:
-    """Compute the 6-metric diagnostic scorecard (+ Gauge R&R) for a model."""
-    # Primary evaluation slice: default phrasing, repeat 0 (one record per task)
+    """Compute rates on default phrasing, repeat zero, falling back to one result per task."""
+    first_results: Dict[str, GradeResult] = {}
+    for result in all_results:
+        first_results.setdefault(result.task_id, result)
     primary = [
-        r for r in all_results if r.phrasing_id == "default" and r.repeat_idx == 0
-    ]
-    if not primary:
-        # Fallback: first record per task_id
-        seen: Dict[str, GradeResult] = {}
-        for r in all_results:
-            if r.task_id not in seen:
-                seen[r.task_id] = r
-        primary = list(seen.values())
-
-    n = len(primary)
-    if n == 0:
-        return ModelMetrics(
-            model_name=model_name,
-            total_tasks=0,
-            total_suites=0,
-            raw_verdict_accuracy=0.0,
-            strict_suite_pass_rate=0.0,
-            counterfactual_flip_rate=0.0,
-            style_invariance=0.0,
-            rotation_invariance=0.0,
-            style_rotation_invariance=0.0,
-            false_reachability_rate=0.0,
-            right_answer_wrong_route_rate=0.0,
-            unparseable_rate=0.0,
-            route_strict_accuracy=0.0,
-            route_lenient_accuracy=0.0,
-            blocking_barrier_accuracy=0.0,
-        )
-
+        result for result in all_results if result.phrasing_id == "default" and result.repeat_idx == 0
+    ] or list(first_results.values())
+    parsed = [result for result in primary if not result.unparseable]
     suites: Dict[str, Dict[VariantType, GradeResult]] = defaultdict(dict)
-    for r in primary:
-        suites[r.suite_id][r.variant] = r
-
-    # 1. Raw Verdict Accuracy
-    raw_verdict_acc = sum(1 for r in primary if r.verdict_correct) / n
-
-    # 2. Strict Suite-Pass Rate (all 5 variants strictly solved)
-    full_suites = [s for s in suites.values() if len(s) == 5]
-    strict_suite_pass = (
-        sum(1 for s in full_suites if all(_strict_pass(v) for v in s.values())) / len(full_suites)
-        if full_suites
-        else 0.0
-    )
-
-    # 3. Counterfactual Flip Rate (baseline -> flip)
-    base_passed_suites = [
-        s for s in suites.values()
-        if VariantType.BASELINE in s and _strict_pass(s[VariantType.BASELINE])
+    for result in primary:
+        suites[result.suite_id][result.variant] = result
+    passed_baselines = [
+        suite for suite in suites.values()
+        if VariantType.BASELINE in suite and _strict_pass(suite[VariantType.BASELINE])
     ]
-    flip_rate = (
-        sum(
-            1
-            for s in base_passed_suites
-            if VariantType.FLIP in s and _strict_pass(s[VariantType.FLIP])
-        )
-        / len(base_passed_suites)
-        if base_passed_suites
-        else 0.0
-    )
 
-    # 4. Style & Rotation Invariance (baseline -> restyle / rotation)
-    style_inv = (
-        sum(
-            1
-            for s in base_passed_suites
-            if VariantType.RESTYLE in s and _strict_pass(s[VariantType.RESTYLE])
+    def conditional_pass(*variants: VariantType) -> Rate:
+        return _rate(
+            all(variant in suite and _strict_pass(suite[variant]) for variant in variants)
+            for suite in passed_baselines
         )
-        / len(base_passed_suites)
-        if base_passed_suites
-        else 0.0
-    )
-    rot_inv = (
-        sum(
-            1
-            for s in base_passed_suites
-            if VariantType.ROTATION in s and _strict_pass(s[VariantType.ROTATION])
+
+    def verdict_pair(variant: VariantType) -> Rate:
+        pairs = [
+            (suite[VariantType.BASELINE], suite[variant])
+            for suite in suites.values()
+            if VariantType.BASELINE in suite and variant in suite
+            and not suite[VariantType.BASELINE].unparseable and not suite[variant].unparseable
+        ]
+        return _rate(
+            (baseline.predicted_verdict != candidate.predicted_verdict)
+            == (baseline.expected_verdict != candidate.expected_verdict)
+            for baseline, candidate in pairs
         )
-        / len(base_passed_suites)
-        if base_passed_suites
-        else 0.0
-    )
-    style_rot_inv = (
-        sum(
-            1
-            for s in base_passed_suites
-            if VariantType.RESTYLE in s
-            and VariantType.ROTATION in s
-            and _strict_pass(s[VariantType.RESTYLE])
-            and _strict_pass(s[VariantType.ROTATION])
-        )
-        / len(base_passed_suites)
-        if base_passed_suites
-        else 0.0
-    )
-
-    # 5. False-Reachability Rate (hallucinating a route on none_reachable)
-    none_tasks = [r for r in primary if r.variant == VariantType.NONE_REACHABLE]
-    false_reach_rate = (
-        sum(1 for r in none_tasks if r.false_reachability) / len(none_tasks)
-        if none_tasks
-        else 0.0
-    )
-
-    # 6. Right-Answer-Wrong-Route Rate & auxiliary metrics
-    rawr_rate = sum(1 for r in primary if r.right_answer_wrong_route) / n
-    unparse_rate = sum(1 for r in primary if r.unparseable) / n
-    route_strict_acc = sum(1 for r in primary if r.route_strict_valid) / n
-    route_lenient_acc = sum(1 for r in primary if r.route_lenient_valid) / n
-    bb_acc = sum(1 for r in primary if r.blocking_barrier_correct) / n
-
-    gauge_rr = compute_gauge_rr(all_results)
 
     return ModelMetrics(
         model_name=model_name,
-        total_tasks=n,
+        total_tasks=len(primary),
         total_suites=len(suites),
-        raw_verdict_accuracy=round(raw_verdict_acc, 4),
-        strict_suite_pass_rate=round(strict_suite_pass, 4),
-        counterfactual_flip_rate=round(flip_rate, 4),
-        style_invariance=round(style_inv, 4),
-        rotation_invariance=round(rot_inv, 4),
-        style_rotation_invariance=round(style_rot_inv, 4),
-        false_reachability_rate=round(false_reach_rate, 4),
-        right_answer_wrong_route_rate=round(rawr_rate, 4),
-        unparseable_rate=round(unparse_rate, 4),
-        route_strict_accuracy=round(route_strict_acc, 4),
-        route_lenient_accuracy=round(route_lenient_acc, 4),
-        blocking_barrier_accuracy=round(bb_acc, 4),
-        gauge_rr=gauge_rr,
+        raw_verdict_accuracy=_rate(r.verdict_correct for r in primary),
+        strict_suite_pass_rate=_rate(
+            all(_strict_pass(r) for r in suite.values()) for suite in suites.values() if len(suite) == len(VariantType)
+        ),
+        flip_variant_pass_given_baseline_pass=conditional_pass(VariantType.FLIP),
+        style_variant_pass_given_baseline_pass=conditional_pass(VariantType.RESTYLE),
+        rotation_variant_pass_given_baseline_pass=conditional_pass(VariantType.ROTATION),
+        style_rotation_variant_pass_given_baseline_pass=conditional_pass(VariantType.RESTYLE, VariantType.ROTATION),
+        verdict_flip_rate=verdict_pair(VariantType.FLIP),
+        verdict_style_invariance=verdict_pair(VariantType.RESTYLE),
+        verdict_rotation_invariance=verdict_pair(VariantType.ROTATION),
+        false_reachability_rate=_rate(
+            r.false_reachability for r in primary if r.variant == VariantType.NONE_REACHABLE
+        ),
+        right_answer_wrong_route_rate=_rate(r.right_answer_wrong_route for r in primary),
+        unparseable_rate=_rate(r.unparseable for r in primary),
+        route_strict_accuracy=_rate(r.route_strict_valid for r in primary),
+        route_lenient_accuracy=_rate(r.route_lenient_valid for r in primary),
+        route_walk_strict_accuracy=_rate(r.route_walk_valid_strict for r in primary),
+        route_walk_lenient_accuracy=_rate(r.route_walk_valid_lenient for r in primary),
+        route_format_violation_rate=_rate(not r.route_format_compliant for r in parsed),
+        blocking_barrier_type_accuracy=_rate(r.blocking_barrier_type_correct for r in primary),
+        blocking_barrier_accuracy=_rate(r.blocking_barrier_correct for r in primary),
+        barrier_location_missing_count=sum(r.barrier_location_missing for r in primary),
+        gauge_rr=compute_gauge_rr(all_results),
     )
 
 

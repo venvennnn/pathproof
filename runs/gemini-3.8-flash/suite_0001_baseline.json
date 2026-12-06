@@ -9,6 +9,7 @@
   "raw_response": "```json\n{\n  \"verdict\": \"E2\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Narrow Door\",\n      \"location_id\": \"C2\"\n    }\n  },\n  \"route\": [\n    \"S\",\n    \"J2\",\n    \"J3\",\n    \"J4\",\n    \"E2\"\n  ]\n}\n```",
   "latency_ms": 36059.53,
   "metadata": {
-    "image_sha256": "9dfb4dcb4b2b1cf1c786df386893ba166a2ed3c28a9d627d16faf01c29214dec"
+    "image_sha256": "9dfb4dcb4b2b1cf1c786df386893ba166a2ed3c28a9d627d16faf01c29214dec",
+    "image_pixel_sha256": "cf00f149e8717c22a2fdb6d216babcf0fc9c7c87b57cbe2c34c3d96c673a4f3f"
   }
 }

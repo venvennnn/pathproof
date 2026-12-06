@@ -12,7 +12,9 @@ pathproof/
 ├── README.md
 ├── cli.py
 ├── runs/
-│   └── demo_baseline/          # Pre-populated offline cached run (with Gauge R&R)
+│   ├── gemini-3.8-flash/       # Recorded live replies
+│   ├── gpt-6.2-sol/           # Recorded live replies
+│   └── demo_baseline/         # Synthetic fixture
 ├── src/
 │   ├── __init__.py
 │   ├── schema.py
@@ -27,6 +29,7 @@ pathproof/
 │   ├── manifest.py
 │   └── report_gen.py
 └── tests/
+    ├── test_cache_and_grading.py
     └── test_mutations.py
 ```
 
@@ -34,19 +37,40 @@ pathproof/
 
 ```bash
 make reproduce
-make check-determinism
 ```
 
 Or invoke the CLI commands directly:
 
 ```bash
-python cli.py generate --seed 42 --num-suites 6 --output-dir output
-python cli.py verify --output-dir output
+python cli.py generate --seed 42 --num-suites 15 --output-dir output
+python cli.py verify --ocr --output-dir output
 python cli.py mutate-test --output-dir output
 python cli.py eval --output-dir output --runs-dir runs --from-cache
-python cli.py report --output-dir output
 python cli.py check-determinism --output-dir output
+python cli.py report --output-dir output
 ```
+
+Cached replies match the SHA-256 of the image dimensions and decoded RGB
+pixels, so PNG compression changes preserve cache hits. Records without a
+pixel digest fall back to the original PNG file SHA-256. The offline pipeline
+checks regenerated file bytes and decoded pixels independently.
+
+## Metrics
+
+Rates include a numerator, denominator, and value. A zero denominator yields
+an undefined value. Strict walk validity checks the ID-only route against
+passable graph edges. Lenient walk validity permits one skipped junction.
+Route format violations count parsed responses with extra non-ID tokens.
+Strict route accuracy requires both a valid walk and compliant format.
+
+Barrier type accuracy checks the obstacle types. Full barrier accuracy also
+requires their locations. Missing locations on correctly typed barriers have
+their own task count. Verdict flip and invariance compare the predicted change
+with the expected change among suites with both verdicts parsed. Conditional
+variant pass rates use strictly passed baselines as their denominator.
+
+The bundled real-model runs contain one reply per task. Gauge R&R requires
+repeated replies or alternate phrasings and is unmeasured for those models.
 
 ## Live Model Evaluation
 

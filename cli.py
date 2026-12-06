@@ -241,13 +241,11 @@ def eval_cmd(
     )
     for m_name, m in sorted(metrics_by_model.items()):
         click.echo(
-            f"[{m_name}] verdict_acc={m.raw_verdict_accuracy:.3f} "
-            f"suite_pass={m.strict_suite_pass_rate:.3f} "
-            f"flip={m.counterfactual_flip_rate:.3f} "
-            f"style_inv={m.style_invariance:.3f} "
-            f"rot_inv={m.rotation_invariance:.3f} "
-            f"false_reach={m.false_reachability_rate:.3f} "
-            f"rawr={m.right_answer_wrong_route_rate:.3f}"
+            f"[{m_name}] {m.total_tasks} tasks, {m.total_suites} suites | "
+            f"verdict={m.raw_verdict_accuracy.numerator}/{m.raw_verdict_accuracy.denominator} "
+            f"strict_walk={m.route_walk_strict_accuracy.numerator}/{m.route_walk_strict_accuracy.denominator} "
+            f"format_violations={m.route_format_violation_rate.numerator}/{m.route_format_violation_rate.denominator} "
+            f"strict_suite_pass={m.strict_suite_pass_rate.numerator}/{m.strict_suite_pass_rate.denominator}"
         )
 
 
@@ -274,13 +272,22 @@ def check_determinism(output_dir: Path) -> None:
         _generate_dataset(seed=manifest.seed, num_suites=manifest.num_suites, output_dir=tmp_out)
         ok, mismatches = verify_determinism(manifest_path, tmp_out)
         current_ok, current_mismatches = verify_determinism(manifest_path, output_dir)
+        pixels_ok, pixel_mismatches = verify_determinism(manifest_path, tmp_out, compare_pixels=True)
+        current_pixels_ok, current_pixel_mismatches = verify_determinism(
+            manifest_path, output_dir, compare_pixels=True
+        )
 
-    if not ok or not current_ok:
-        for m in mismatches + current_mismatches:
+    png_count = sum(entry.pixel_sha256 is not None for entry in manifest.files)
+    if pixels_ok and current_pixels_ok:
+        click.echo(f"Pixel determinism check PASSED: {png_count}/{png_count} PNGs match decoded RGB hashes.")
+    if not all((ok, current_ok, pixels_ok, current_pixels_ok)):
+        for m in dict.fromkeys(mismatches + current_mismatches + pixel_mismatches + current_pixel_mismatches):
             click.echo(f"DETERMINISM MISMATCH: {m}", err=True)
         sys.exit(1)
 
-    record_dataset_check(output_dir, "determinism_check", files_verified=len(manifest.files))
+    record_dataset_check(
+        output_dir, "determinism_check", files_verified=len(manifest.files), pngs_verified=png_count
+    )
     click.echo(
         f"Determinism check PASSED: {len(manifest.files)}/{len(manifest.files)} files match SHA-256 manifest."
     )

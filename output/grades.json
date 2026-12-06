@@ -1,7 +1,9 @@
 {
   "gemini-3.8-flash": [
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -32,8 +34,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"E2\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Narrow Door\",\n      \"location_id\": \"C4\"\n    }\n  },\n  \"route\": [\n    \"S\",\n    \"C5\",\n    \"J4\",\n    \"C6\",\n    \"J5\",\n    \"C7\",\n    \"E2\"\n  ]\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0000",
       "task_id": "suite_0000_baseline",
       "unparseable": false,
@@ -41,7 +47,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -75,8 +83,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"E1\",\n  \"blocking_barrier\": {\n    \"E2\": {\n      \"barrier_type\": \"Barrier\",\n      \"location_id\": \"C7\"\n    }\n  },\n  \"route\": [\n    \"S\",\n    \"C5\",\n    \"J4\",\n    \"C4\",\n    \"J3\",\n    \"C2\",\n    \"J1\",\n    \"C1\",\n    \"E1\"\n  ]\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0000",
       "task_id": "suite_0000_flip",
       "unparseable": false,
@@ -84,7 +96,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [],
       "expected_verdict": "Neither",
@@ -106,8 +120,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"Neither\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Narrow Door\",\n      \"location_id\": \"C4\"\n    },\n    \"E2\": {\n      \"barrier_type\": \"Barrier\",\n      \"location_id\": \"C7\"\n    }\n  },\n  \"route\": []\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0000",
       "task_id": "suite_0000_none_reachable",
       "unparseable": false,
@@ -115,7 +133,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -143,8 +163,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"E2\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Narrow Door\",\n      \"location_id\": \"C4\"\n    }\n  },\n  \"route\": [\n    \"S\",\n    \"J4\",\n    \"J5\",\n    \"E2\"\n  ]\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0000",
       "task_id": "suite_0000_restyle",
       "unparseable": false,
@@ -152,7 +176,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -180,8 +206,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"E2\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Narrow Door\",\n      \"location_id\": \"C4\"\n    }\n  },\n  \"route\": [\n    \"S\",\n    \"J4\",\n    \"J5\",\n    \"E2\"\n  ]\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0000",
       "task_id": "suite_0000_rotation",
       "unparseable": false,
@@ -189,7 +219,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -219,8 +251,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"E2\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Narrow Door\",\n      \"location_id\": \"C2\"\n    }\n  },\n  \"route\": [\n    \"S\",\n    \"J2\",\n    \"J3\",\n    \"J4\",\n    \"E2\"\n  ]\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0001",
       "task_id": "suite_0001_baseline",
       "unparseable": false,
@@ -228,7 +264,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": true,
       "blocking_barrier_correct": false,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -259,8 +297,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"E1\",\n  \"blocking_barrier\": {\n    \"E2\": {\n      \"barrier_type\": \"Narrow Door\",\n      \"location_id\": null\n    }\n  },\n  \"route\": [\n    \"S\",\n    \"C3\",\n    \"J2\",\n    \"C4\",\n    \"J3\",\n    \"C2\",\n    \"E1\"\n  ]\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0001",
       "task_id": "suite_0001_flip",
       "unparseable": false,
@@ -268,7 +310,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [],
       "expected_verdict": "Neither",
@@ -290,8 +334,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"Neither\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Narrow Door\",\n      \"location_id\": \"C2\"\n    },\n    \"E2\": {\n      \"barrier_type\": \"Narrow Door\",\n      \"location_id\": \"C6\"\n    }\n  },\n  \"route\": []\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0001",
       "task_id": "suite_0001_none_reachable",
       "unparseable": false,
@@ -299,7 +347,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -329,8 +379,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"E2\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Narrow Door\",\n      \"location_id\": \"C2\"\n    }\n  },\n  \"route\": [\n    \"S\",\n    \"J2\",\n    \"J3\",\n    \"J4\",\n    \"E2\"\n  ]\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0001",
       "task_id": "suite_0001_restyle",
       "unparseable": false,
@@ -338,7 +392,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -368,8 +424,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"E2\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Narrow Door\",\n      \"location_id\": \"C2\"\n    }\n  },\n  \"route\": [\n    \"S\",\n    \"J2\",\n    \"J3\",\n    \"J4\",\n    \"E2\"\n  ]\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0001",
       "task_id": "suite_0001_rotation",
       "unparseable": false,
@@ -377,7 +437,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -409,8 +471,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"E1\",\n  \"blocking_barrier\": {\n    \"E2\": {\n      \"barrier_type\": \"Stairs\",\n      \"location_id\": \"C10\"\n    }\n  },\n  \"route\": [\n    \"S\",\n    \"J2\",\n    \"J5\",\n    \"J6\",\n    \"J3\",\n    \"E1\"\n  ]\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0002",
       "task_id": "suite_0002_baseline",
       "unparseable": false,
@@ -418,7 +484,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -450,8 +518,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"E2\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Stairs\",\n      \"location_id\": \"C2\"\n    }\n  },\n  \"route\": [\n    \"S\",\n    \"J2\",\n    \"J5\",\n    \"J6\",\n    \"J7\",\n    \"E2\"\n  ]\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0002",
       "task_id": "suite_0002_flip",
       "unparseable": false,
@@ -459,7 +531,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": true,
       "blocking_barrier_correct": false,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [],
       "expected_verdict": "Neither",
@@ -481,8 +555,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"Neither\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Stairs\",\n      \"location_id\": null\n    },\n    \"E2\": {\n      \"barrier_type\": \"Stairs\",\n      \"location_id\": null\n    }\n  },\n  \"route\": []\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0002",
       "task_id": "suite_0002_none_reachable",
       "unparseable": false,
@@ -490,7 +568,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -522,8 +602,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"E1\",\n  \"blocking_barrier\": {\n    \"E2\": {\n      \"barrier_type\": \"Stairs\",\n      \"location_id\": \"C10\"\n    }\n  },\n  \"route\": [\n    \"S\",\n    \"J2\",\n    \"J5\",\n    \"J6\",\n    \"J3\",\n    \"E1\"\n  ]\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0002",
       "task_id": "suite_0002_restyle",
       "unparseable": false,
@@ -531,7 +615,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -563,8 +649,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"E1\",\n  \"blocking_barrier\": {\n    \"E2\": {\n      \"barrier_type\": \"stairs\",\n      \"location_id\": \"C10\"\n    }\n  },\n  \"route\": [\n    \"S\",\n    \"J2\",\n    \"J5\",\n    \"J6\",\n    \"J3\",\n    \"E1\"\n  ]\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0002",
       "task_id": "suite_0002_rotation",
       "unparseable": false,
@@ -572,7 +662,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -602,8 +694,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"E2\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Barrier\",\n      \"location_id\": \"C6\"\n    }\n  },\n  \"route\": [\n    \"S\",\n    \"J2\",\n    \"J5\",\n    \"J8\",\n    \"E2\"\n  ]\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0003",
       "task_id": "suite_0003_baseline",
       "unparseable": false,
@@ -611,7 +707,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -645,8 +743,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"E1\",\n  \"blocking_barrier\": {\n    \"E2\": {\n      \"barrier_type\": \"Stairs\",\n      \"location_id\": \"C11\"\n    }\n  },\n  \"route\": [\n    \"S\",\n    \"J2\",\n    \"J5\",\n    \"J6\",\n    \"J3\",\n    \"J1\",\n    \"E1\"\n  ]\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0003",
       "task_id": "suite_0003_flip",
       "unparseable": false,
@@ -654,7 +756,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [],
       "expected_verdict": "Neither",
@@ -676,8 +780,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"Neither\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Barrier\",\n      \"location_id\": \"C6\"\n    },\n    \"E2\": {\n      \"barrier_type\": \"Stairs\",\n      \"location_id\": \"C11\"\n    }\n  },\n  \"route\": []\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0003",
       "task_id": "suite_0003_none_reachable",
       "unparseable": false,
@@ -685,7 +793,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -715,8 +825,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"E2\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Barrier\",\n      \"location_id\": \"C6\"\n    }\n  },\n  \"route\": [\n    \"S\",\n    \"J2\",\n    \"J5\",\n    \"J8\",\n    \"E2\"\n  ]\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0003",
       "task_id": "suite_0003_restyle",
       "unparseable": false,
@@ -724,7 +838,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -754,8 +870,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"E2\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Barrier\",\n      \"location_id\": \"C6\"\n    }\n  },\n  \"route\": [\n    \"S\",\n    \"J2\",\n    \"J5\",\n    \"J8\",\n    \"E2\"\n  ]\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0003",
       "task_id": "suite_0003_rotation",
       "unparseable": false,
@@ -763,7 +883,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -795,8 +917,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"E2\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Stairs\",\n      \"location_id\": \"C1\"\n    }\n  },\n  \"route\": [\n    \"S\",\n    \"J1\",\n    \"J4\",\n    \"J7\",\n    \"J8\",\n    \"E2\"\n  ]\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0004",
       "task_id": "suite_0004_baseline",
       "unparseable": false,
@@ -804,7 +930,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -836,8 +964,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"E1\",\n  \"blocking_barrier\": {\n    \"E2\": {\n      \"barrier_type\": \"Stairs\",\n      \"location_id\": \"C11\"\n    }\n  },\n  \"route\": [\n    \"S\",\n    \"J1\",\n    \"J4\",\n    \"J5\",\n    \"J2\",\n    \"E1\"\n  ]\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0004",
       "task_id": "suite_0004_flip",
       "unparseable": false,
@@ -845,7 +977,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": true,
       "blocking_barrier_correct": false,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [],
       "expected_verdict": "Neither",
@@ -867,8 +1001,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"Neither\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Stairs\",\n      \"location_id\": null\n    },\n    \"E2\": {\n      \"barrier_type\": \"Stairs\",\n      \"location_id\": null\n    }\n  },\n  \"route\": []\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0004",
       "task_id": "suite_0004_none_reachable",
       "unparseable": false,
@@ -876,7 +1014,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -908,8 +1048,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"E2\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Stairs\",\n      \"location_id\": \"C1\"\n    }\n  },\n  \"route\": [\n    \"S\",\n    \"J1\",\n    \"J4\",\n    \"J7\",\n    \"J8\",\n    \"E2\"\n  ]\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0004",
       "task_id": "suite_0004_restyle",
       "unparseable": false,
@@ -917,7 +1061,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": true,
       "blocking_barrier_correct": false,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -949,8 +1095,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"E2\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Stairs\",\n      \"location_id\": null\n    }\n  },\n  \"route\": [\n    \"S\",\n    \"J1\",\n    \"J4\",\n    \"J7\",\n    \"J8\",\n    \"E2\"\n  ]\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0004",
       "task_id": "suite_0004_rotation",
       "unparseable": false,
@@ -958,7 +1108,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -986,8 +1138,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"E2\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Stairs\",\n      \"location_id\": \"C1\"\n    }\n  },\n  \"route\": [\n    \"S\",\n    \"J2\",\n    \"J3\",\n    \"E2\"\n  ]\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0005",
       "task_id": "suite_0005_baseline",
       "unparseable": false,
@@ -995,7 +1151,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -1025,8 +1183,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"E1\",\n  \"blocking_barrier\": {\n    \"E2\": {\n      \"barrier_type\": \"Stairs\",\n      \"location_id\": \"C6\"\n    }\n  },\n  \"route\": [\n    \"S\",\n    \"J2\",\n    \"J3\",\n    \"J1\",\n    \"E1\"\n  ]\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0005",
       "task_id": "suite_0005_flip",
       "unparseable": false,
@@ -1034,7 +1196,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [],
       "expected_verdict": "Neither",
@@ -1056,8 +1220,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"Neither\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Stairs\",\n      \"location_id\": \"C1\"\n    },\n    \"E2\": {\n      \"barrier_type\": \"Stairs\",\n      \"location_id\": \"C6\"\n    }\n  },\n  \"route\": []\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0005",
       "task_id": "suite_0005_none_reachable",
       "unparseable": false,
@@ -1065,7 +1233,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -1093,8 +1263,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"E2\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Stairs\",\n      \"location_id\": \"C1\"\n    }\n  },\n  \"route\": [\n    \"S\",\n    \"J2\",\n    \"J3\",\n    \"E2\"\n  ]\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0005",
       "task_id": "suite_0005_restyle",
       "unparseable": false,
@@ -1102,7 +1276,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -1134,9 +1310,16 @@
       "predicted_verdict": "E2",
       "raw_response": "```json\n{\n  \"verdict\": \"E2\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Stairs\",\n      \"location_id\": \"C1\"\n    }\n  },\n  \"route\": [\n    \"S\",\n    \"C3\",\n    \"J2\",\n    \"C4\",\n    \"Ramp\",\n    \"J3\",\n    \"C6\",\n    \"Elevator\",\n    \"E2\"\n  ]\n}\n```",
       "repeat_idx": 0,
-      "right_answer_wrong_route": true,
+      "right_answer_wrong_route": false,
+      "route_extra_tokens": [
+        "RAMP",
+        "ELEVATOR"
+      ],
+      "route_format_compliant": false,
       "route_lenient_valid": false,
       "route_strict_valid": false,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0005",
       "task_id": "suite_0005_rotation",
       "unparseable": false,
@@ -1144,7 +1327,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -1174,8 +1359,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"E2\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Narrow Door\",\n      \"location_id\": \"C1\"\n    }\n  },\n  \"route\": [\n    \"S\",\n    \"J2\",\n    \"J3\",\n    \"J4\",\n    \"E2\"\n  ]\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0006",
       "task_id": "suite_0006_baseline",
       "unparseable": false,
@@ -1183,7 +1372,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -1213,8 +1404,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"E1\",\n  \"blocking_barrier\": {\n    \"E2\": {\n      \"barrier_type\": \"Narrow Door\",\n      \"location_id\": \"C5\"\n    }\n  },\n  \"route\": [\n    \"S\",\n    \"J2\",\n    \"J3\",\n    \"J1\",\n    \"E1\"\n  ]\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0006",
       "task_id": "suite_0006_flip",
       "unparseable": false,
@@ -1222,7 +1417,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": true,
       "blocking_barrier_correct": false,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [],
       "expected_verdict": "Neither",
@@ -1244,8 +1441,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"Neither\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Narrow Door\",\n      \"location_id\": null\n    },\n    \"E2\": {\n      \"barrier_type\": \"Narrow Door\",\n      \"location_id\": null\n    }\n  },\n  \"route\": []\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0006",
       "task_id": "suite_0006_none_reachable",
       "unparseable": false,
@@ -1253,7 +1454,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -1283,8 +1486,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"E2\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Narrow Door\",\n      \"location_id\": \"C1\"\n    }\n  },\n  \"route\": [\n    \"S\",\n    \"J2\",\n    \"J3\",\n    \"J4\",\n    \"E2\"\n  ]\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0006",
       "task_id": "suite_0006_restyle",
       "unparseable": false,
@@ -1292,7 +1499,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -1322,8 +1531,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"E2\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Narrow Door\",\n      \"location_id\": \"C1\"\n    }\n  },\n  \"route\": [\n    \"S\",\n    \"J2\",\n    \"J3\",\n    \"J4\",\n    \"E2\"\n  ]\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0006",
       "task_id": "suite_0006_rotation",
       "unparseable": false,
@@ -1331,7 +1544,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -1365,8 +1580,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"E2\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Barrier\",\n      \"location_id\": \"C3\"\n    }\n  },\n  \"route\": [\n    \"S\",\n    \"C4\",\n    \"J3\",\n    \"C5\",\n    \"J5\",\n    \"C7\",\n    \"J6\",\n    \"C8\",\n    \"E2\"\n  ]\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0007",
       "task_id": "suite_0007_baseline",
       "unparseable": false,
@@ -1374,7 +1593,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -1404,8 +1625,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"E1\",\n  \"blocking_barrier\": {\n    \"E2\": {\n      \"barrier_type\": \"Barrier\",\n      \"location_id\": \"C8\"\n    }\n  },\n  \"route\": [\n    \"S\",\n    \"J3\",\n    \"J1\",\n    \"J2\",\n    \"E1\"\n  ]\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0007",
       "task_id": "suite_0007_flip",
       "unparseable": false,
@@ -1413,7 +1638,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [],
       "expected_verdict": "Neither",
@@ -1435,8 +1662,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"Neither\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Barrier\",\n      \"location_id\": \"C3\"\n    },\n    \"E2\": {\n      \"barrier_type\": \"Barrier\",\n      \"location_id\": \"C8\"\n    }\n  },\n  \"route\": []\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0007",
       "task_id": "suite_0007_none_reachable",
       "unparseable": false,
@@ -1444,7 +1675,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -1474,8 +1707,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"E2\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Barrier\",\n      \"location_id\": \"C3\"\n    }\n  },\n  \"route\": [\n    \"S\",\n    \"J3\",\n    \"J5\",\n    \"J6\",\n    \"E2\"\n  ]\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0007",
       "task_id": "suite_0007_restyle",
       "unparseable": false,
@@ -1483,7 +1720,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -1513,8 +1752,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"E2\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Barrier\",\n      \"location_id\": \"C3\"\n    }\n  },\n  \"route\": [\n    \"S\",\n    \"J3\",\n    \"J5\",\n    \"J6\",\n    \"E2\"\n  ]\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0007",
       "task_id": "suite_0007_rotation",
       "unparseable": false,
@@ -1522,7 +1765,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -1556,8 +1801,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"E1\",\n  \"blocking_barrier\": {\n    \"E2\": {\n      \"barrier_type\": \"Stairs\",\n      \"location_id\": \"C11\"\n    }\n  },\n  \"route\": [\n    \"S\",\n    \"J1\",\n    \"J4\",\n    \"J5\",\n    \"J6\",\n    \"J2\",\n    \"E1\"\n  ]\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0008",
       "task_id": "suite_0008_baseline",
       "unparseable": false,
@@ -1565,7 +1814,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -1595,8 +1846,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"E2\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Stairs\",\n      \"location_id\": \"C5\"\n    }\n  },\n  \"route\": [\n    \"S\",\n    \"J1\",\n    \"J4\",\n    \"J8\",\n    \"E2\"\n  ]\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0008",
       "task_id": "suite_0008_flip",
       "unparseable": false,
@@ -1604,7 +1859,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [],
       "expected_verdict": "Neither",
@@ -1626,8 +1883,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"Neither\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Stairs\",\n      \"location_id\": \"C5\"\n    },\n    \"E2\": {\n      \"barrier_type\": \"Stairs\",\n      \"location_id\": \"C11\"\n    }\n  },\n  \"route\": []\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0008",
       "task_id": "suite_0008_none_reachable",
       "unparseable": false,
@@ -1635,7 +1896,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -1669,8 +1932,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"E1\",\n  \"blocking_barrier\": {\n    \"E2\": {\n      \"barrier_type\": \"Stairs\",\n      \"location_id\": \"C11\"\n    }\n  },\n  \"route\": [\n    \"S\",\n    \"J1\",\n    \"J4\",\n    \"J5\",\n    \"J6\",\n    \"J2\",\n    \"E1\"\n  ]\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0008",
       "task_id": "suite_0008_restyle",
       "unparseable": false,
@@ -1678,7 +1945,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -1712,8 +1981,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"E1\",\n  \"blocking_barrier\": {\n    \"E2\": {\n      \"barrier_type\": \"Stairs\",\n      \"location_id\": \"C11\"\n    }\n  },\n  \"route\": [\n    \"S\",\n    \"J1\",\n    \"J4\",\n    \"J5\",\n    \"J6\",\n    \"J2\",\n    \"E1\"\n  ]\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0008",
       "task_id": "suite_0008_rotation",
       "unparseable": false,
@@ -1721,7 +1994,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -1755,8 +2030,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"E1\",\n  \"blocking_barrier\": {\n    \"E2\": {\n      \"barrier_type\": \"Barrier\",\n      \"location_id\": \"C9\"\n    }\n  },\n  \"route\": [\n    \"S\",\n    \"C3\",\n    \"J2\",\n    \"C4\",\n    \"J3\",\n    \"C6\",\n    \"J4\",\n    \"C2\",\n    \"E1\"\n  ]\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0009",
       "task_id": "suite_0009_baseline",
       "unparseable": false,
@@ -1764,7 +2043,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -1796,8 +2077,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"E2\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Barrier\",\n      \"location_id\": \"C6\"\n    }\n  },\n  \"route\": [\n    \"S\",\n    \"J2\",\n    \"J5\",\n    \"J6\",\n    \"J7\",\n    \"E2\"\n  ]\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0009",
       "task_id": "suite_0009_flip",
       "unparseable": false,
@@ -1805,7 +2090,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [],
       "expected_verdict": "Neither",
@@ -1827,8 +2114,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"Neither\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Barrier\",\n      \"location_id\": \"C6\"\n    },\n    \"E2\": {\n      \"barrier_type\": \"Barrier\",\n      \"location_id\": \"C9\"\n    }\n  },\n  \"route\": []\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0009",
       "task_id": "suite_0009_none_reachable",
       "unparseable": false,
@@ -1836,7 +2127,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -1866,8 +2159,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"E1\",\n  \"blocking_barrier\": {\n    \"E2\": {\n      \"barrier_type\": \"Barrier\",\n      \"location_id\": \"C9\"\n    }\n  },\n  \"route\": [\n    \"S\",\n    \"J2\",\n    \"J3\",\n    \"J4\",\n    \"E1\"\n  ]\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0009",
       "task_id": "suite_0009_restyle",
       "unparseable": false,
@@ -1875,7 +2172,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -1905,8 +2204,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"E1\",\n  \"blocking_barrier\": {\n    \"E2\": {\n      \"barrier_type\": \"Barrier\",\n      \"location_id\": \"C9\"\n    }\n  },\n  \"route\": [\n    \"S\",\n    \"J2\",\n    \"J3\",\n    \"J4\",\n    \"E1\"\n  ]\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0009",
       "task_id": "suite_0009_rotation",
       "unparseable": false,
@@ -1914,7 +2217,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -1948,8 +2253,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"E1\",\n  \"blocking_barrier\": {\n    \"E2\": {\n      \"barrier_type\": \"Barrier\",\n      \"location_id\": \"C8\"\n    }\n  },\n  \"route\": [\n    \"S\",\n    \"J3\",\n    \"J4\",\n    \"J5\",\n    \"J2\",\n    \"J1\",\n    \"E1\"\n  ]\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0010",
       "task_id": "suite_0010_baseline",
       "unparseable": false,
@@ -1957,7 +2266,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": true,
       "blocking_barrier_correct": false,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -1987,8 +2298,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"E2\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Stairs\",\n      \"location_id\": null\n    }\n  },\n  \"route\": [\n    \"S\",\n    \"J3\",\n    \"J4\",\n    \"J5\",\n    \"E2\"\n  ]\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0010",
       "task_id": "suite_0010_flip",
       "unparseable": false,
@@ -1996,7 +2311,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [],
       "expected_verdict": "Neither",
@@ -2018,8 +2335,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"Neither\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Stairs\",\n      \"location_id\": \"C1\"\n    },\n    \"E2\": {\n      \"barrier_type\": \"Barrier\",\n      \"location_id\": \"C8\"\n    }\n  },\n  \"route\": []\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0010",
       "task_id": "suite_0010_none_reachable",
       "unparseable": false,
@@ -2027,7 +2348,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -2069,9 +2392,17 @@
       "predicted_verdict": "E1",
       "raw_response": "```json\n{\n  \"verdict\": \"E1\",\n  \"blocking_barrier\": {\n    \"E2\": {\n      \"barrier_type\": \"Barrier\",\n      \"location_id\": \"C8\"\n    }\n  },\n  \"route\": [\n    \"S\",\n    \"C3\",\n    \"Ramp\",\n    \"J3\",\n    \"C5\",\n    \"Elevator\",\n    \"J4\",\n    \"C6\",\n    \"Ramp\",\n    \"J5\",\n    \"C4\",\n    \"J2\",\n    \"C2\",\n    \"J1\",\n    \"C1\",\n    \"E1\"\n  ]\n}\n```",
       "repeat_idx": 0,
-      "right_answer_wrong_route": true,
+      "right_answer_wrong_route": false,
+      "route_extra_tokens": [
+        "RAMP",
+        "ELEVATOR",
+        "RAMP"
+      ],
+      "route_format_compliant": false,
       "route_lenient_valid": false,
       "route_strict_valid": false,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0010",
       "task_id": "suite_0010_restyle",
       "unparseable": false,
@@ -2079,7 +2410,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -2113,8 +2446,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"E1\",\n  \"blocking_barrier\": {\n    \"E2\": {\n      \"barrier_type\": \"Barrier\",\n      \"location_id\": \"C8\"\n    }\n  },\n  \"route\": [\n    \"S\",\n    \"J3\",\n    \"J4\",\n    \"J5\",\n    \"J2\",\n    \"J1\",\n    \"E1\"\n  ]\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0010",
       "task_id": "suite_0010_rotation",
       "unparseable": false,
@@ -2122,7 +2459,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -2152,8 +2491,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"E1\",\n  \"blocking_barrier\": {\n    \"E2\": {\n      \"barrier_type\": \"Stairs\",\n      \"location_id\": \"C5\"\n    }\n  },\n  \"route\": [\n    \"S\",\n    \"J4\",\n    \"J5\",\n    \"J2\",\n    \"E1\"\n  ]\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0011",
       "task_id": "suite_0011_baseline",
       "unparseable": false,
@@ -2161,7 +2504,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -2197,8 +2542,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"E2\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Stairs\",\n      \"location_id\": \"C1\"\n    }\n  },\n  \"route\": [\n    \"S\",\n    \"J4\",\n    \"J5\",\n    \"J2\",\n    \"J3\",\n    \"J6\",\n    \"J7\",\n    \"E2\"\n  ]\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0011",
       "task_id": "suite_0011_flip",
       "unparseable": false,
@@ -2206,7 +2555,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [],
       "expected_verdict": "Neither",
@@ -2228,8 +2579,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"Neither\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Stairs\",\n      \"location_id\": \"C1\"\n    },\n    \"E2\": {\n      \"barrier_type\": \"Stairs\",\n      \"location_id\": \"C5\"\n    }\n  },\n  \"route\": []\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0011",
       "task_id": "suite_0011_none_reachable",
       "unparseable": false,
@@ -2237,7 +2592,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -2267,8 +2624,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"E1\",\n  \"blocking_barrier\": {\n    \"E2\": {\n      \"barrier_type\": \"Stairs\",\n      \"location_id\": \"C5\"\n    }\n  },\n  \"route\": [\n    \"S\",\n    \"J4\",\n    \"J5\",\n    \"J2\",\n    \"E1\"\n  ]\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0011",
       "task_id": "suite_0011_restyle",
       "unparseable": false,
@@ -2276,7 +2637,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": true,
       "blocking_barrier_correct": false,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -2310,8 +2673,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"E1\",\n  \"blocking_barrier\": {\n    \"E2\": {\n      \"barrier_type\": \"Stairs\",\n      \"location_id\": null\n    }\n  },\n  \"route\": [\n    \"S\",\n    \"C6\",\n    \"J4\",\n    \"C7\",\n    \"J5\",\n    \"C4\",\n    \"J2\",\n    \"C1\",\n    \"E1\"\n  ]\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0011",
       "task_id": "suite_0011_rotation",
       "unparseable": false,
@@ -2319,7 +2686,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -2349,8 +2718,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"E1\",\n  \"blocking_barrier\": {\n    \"E2\": {\n      \"barrier_type\": \"Stairs\",\n      \"location_id\": \"C6\"\n    }\n  },\n  \"route\": [\n    \"S\",\n    \"J3\",\n    \"J1\",\n    \"J2\",\n    \"E1\"\n  ]\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0012",
       "task_id": "suite_0012_baseline",
       "unparseable": false,
@@ -2358,7 +2731,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -2386,8 +2761,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"E2\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Stairs\",\n      \"location_id\": \"C3\"\n    }\n  },\n  \"route\": [\n    \"S\",\n    \"J3\",\n    \"J5\",\n    \"E2\"\n  ]\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0012",
       "task_id": "suite_0012_flip",
       "unparseable": false,
@@ -2395,7 +2774,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": true,
       "blocking_barrier_correct": false,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [],
       "expected_verdict": "Neither",
@@ -2417,8 +2798,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"Neither\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Stairs\",\n      \"location_id\": null\n    },\n    \"E2\": {\n      \"barrier_type\": \"Stairs\",\n      \"location_id\": null\n    }\n  },\n  \"route\": []\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0012",
       "task_id": "suite_0012_none_reachable",
       "unparseable": false,
@@ -2426,7 +2811,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -2456,8 +2843,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"E1\",\n  \"blocking_barrier\": {\n    \"E2\": {\n      \"barrier_type\": \"Stairs\",\n      \"location_id\": \"C6\"\n    }\n  },\n  \"route\": [\n    \"S\",\n    \"J3\",\n    \"J1\",\n    \"J2\",\n    \"E1\"\n  ]\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0012",
       "task_id": "suite_0012_restyle",
       "unparseable": false,
@@ -2465,7 +2856,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -2495,8 +2888,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"E1\",\n  \"blocking_barrier\": {\n    \"E2\": {\n      \"barrier_type\": \"Stairs\",\n      \"location_id\": \"C6\"\n    }\n  },\n  \"route\": [\n    \"S\",\n    \"J3\",\n    \"J1\",\n    \"J2\",\n    \"E1\"\n  ]\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0012",
       "task_id": "suite_0012_rotation",
       "unparseable": false,
@@ -2504,7 +2901,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -2536,8 +2935,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"E2\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Stairs\",\n      \"location_id\": \"C1\"\n    }\n  },\n  \"route\": [\n    \"S\",\n    \"J1\",\n    \"J5\",\n    \"J6\",\n    \"J7\",\n    \"E2\"\n  ]\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0013",
       "task_id": "suite_0013_baseline",
       "unparseable": false,
@@ -2545,7 +2948,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -2575,8 +2980,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"E1\",\n  \"blocking_barrier\": {\n    \"E2\": {\n      \"barrier_type\": \"Narrow Door\",\n      \"location_id\": \"C9\"\n    }\n  },\n  \"route\": [\n    \"S\",\n    \"J1\",\n    \"J2\",\n    \"J3\",\n    \"E1\"\n  ]\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0013",
       "task_id": "suite_0013_flip",
       "unparseable": false,
@@ -2584,7 +2993,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [],
       "expected_verdict": "Neither",
@@ -2606,8 +3017,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"Neither\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Stairs\",\n      \"location_id\": \"C1\"\n    },\n    \"E2\": {\n      \"barrier_type\": \"Narrow Door\",\n      \"location_id\": \"C9\"\n    }\n  },\n  \"route\": []\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0013",
       "task_id": "suite_0013_none_reachable",
       "unparseable": false,
@@ -2615,7 +3030,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -2647,8 +3064,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"E2\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Stairs\",\n      \"location_id\": \"C1\"\n    }\n  },\n  \"route\": [\n    \"S\",\n    \"J1\",\n    \"J5\",\n    \"J6\",\n    \"J7\",\n    \"E2\"\n  ]\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0013",
       "task_id": "suite_0013_restyle",
       "unparseable": false,
@@ -2656,7 +3077,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -2688,8 +3111,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"E2\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Stairs\",\n      \"location_id\": \"C1\"\n    }\n  },\n  \"route\": [\n    \"S\",\n    \"J1\",\n    \"J5\",\n    \"J6\",\n    \"J7\",\n    \"E2\"\n  ]\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0013",
       "task_id": "suite_0013_rotation",
       "unparseable": false,
@@ -2697,7 +3124,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -2725,8 +3154,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"E1\",\n  \"blocking_barrier\": {\n    \"E2\": {\n      \"barrier_type\": \"Narrow Door\",\n      \"location_id\": \"C6\"\n    }\n  },\n  \"route\": [\n    \"S\",\n    \"J1\",\n    \"J2\",\n    \"E1\"\n  ]\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0014",
       "task_id": "suite_0014_baseline",
       "unparseable": false,
@@ -2734,7 +3167,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -2764,8 +3199,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"E2\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Narrow Door\",\n      \"location_id\": \"C1\"\n    }\n  },\n  \"route\": [\n    \"S\",\n    \"J1\",\n    \"J2\",\n    \"J4\",\n    \"E2\"\n  ]\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0014",
       "task_id": "suite_0014_flip",
       "unparseable": false,
@@ -2773,7 +3212,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": true,
       "blocking_barrier_correct": false,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [],
       "expected_verdict": "Neither",
@@ -2795,8 +3236,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"Neither\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Narrow Door\",\n      \"location_id\": null\n    },\n    \"E2\": {\n      \"barrier_type\": \"Narrow Door\",\n      \"location_id\": null\n    }\n  },\n  \"route\": []\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0014",
       "task_id": "suite_0014_none_reachable",
       "unparseable": false,
@@ -2804,7 +3249,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -2832,8 +3279,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"E1\",\n  \"blocking_barrier\": {\n    \"E2\": {\n      \"barrier_type\": \"Narrow Door\",\n      \"location_id\": \"C6\"\n    }\n  },\n  \"route\": [\n    \"S\",\n    \"J1\",\n    \"J2\",\n    \"E1\"\n  ]\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0014",
       "task_id": "suite_0014_restyle",
       "unparseable": false,
@@ -2841,7 +3292,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -2869,8 +3322,12 @@
       "raw_response": "```json\n{\n  \"verdict\": \"E1\",\n  \"blocking_barrier\": {\n    \"E2\": {\n      \"barrier_type\": \"Narrow Door\",\n      \"location_id\": \"C6\"\n    }\n  },\n  \"route\": [\"S\", \"J1\", \"J2\", \"E1\"]\n}\n```",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0014",
       "task_id": "suite_0014_rotation",
       "unparseable": false,
@@ -2880,7 +3337,9 @@
   ],
   "gpt-6.2-sol": [
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -2911,8 +3370,12 @@
       "raw_response": "{\n  \"verdict\": \"E2\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Narrow Door\",\n      \"location_id\": \"C4\"\n    }\n  },\n  \"route\": [\"S\", \"C5\", \"J4\", \"C6\", \"J5\", \"C7\", \"E2\"]\n}",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0000",
       "task_id": "suite_0000_baseline",
       "unparseable": false,
@@ -2920,7 +3383,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -2954,8 +3419,12 @@
       "raw_response": "{\n  \"verdict\": \"E1\",\n  \"blocking_barrier\": {\n    \"E2\": {\n      \"barrier_type\": \"Barrier\",\n      \"location_id\": \"C7\"\n    }\n  },\n  \"route\": [\"S\", \"C5\", \"J4\", \"C4\", \"J3\", \"C2\", \"J1\", \"C1\", \"E1\"]\n}",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0000",
       "task_id": "suite_0000_flip",
       "unparseable": false,
@@ -2963,7 +3432,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [],
       "expected_verdict": "Neither",
@@ -2985,8 +3456,12 @@
       "raw_response": "{\n  \"verdict\": \"Neither\",\n  \"blocking_barrier\": {\n    \"E1\": {\"barrier_type\": \"Narrow Door\", \"location_id\": \"C4\"},\n    \"E2\": {\"barrier_type\": \"Barrier\", \"location_id\": \"C7\"}\n  },\n  \"route\": []\n}",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0000",
       "task_id": "suite_0000_none_reachable",
       "unparseable": false,
@@ -2994,7 +3469,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -3025,8 +3502,12 @@
       "raw_response": "{\n  \"verdict\": \"E2\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Narrow Door\",\n      \"location_id\": \"C4\"\n    }\n  },\n  \"route\": [\"S\", \"C5\", \"J4\", \"C6\", \"J5\", \"C7\", \"E2\"]\n}",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0000",
       "task_id": "suite_0000_restyle",
       "unparseable": false,
@@ -3034,7 +3515,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -3065,8 +3548,12 @@
       "raw_response": "{\n  \"verdict\": \"E2\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Narrow Door\",\n      \"location_id\": \"C4\"\n    }\n  },\n  \"route\": [\"S\", \"C5\", \"J4\", \"C6\", \"J5\", \"C7\", \"E2\"]\n}",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0000",
       "task_id": "suite_0000_rotation",
       "unparseable": false,
@@ -3074,7 +3561,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -3108,9 +3597,15 @@
       "predicted_verdict": "E2",
       "raw_response": "{\n  \"verdict\": \"E2\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Narrow Door\",\n      \"location_id\": \"C2\"\n    }\n  },\n  \"route\": [\"S\", \"C3\", \"J2\", \"C4\", \"J3\", \"C5\", \"J4\", \"C6\", \"Elevator\", \"E2\"]\n}",
       "repeat_idx": 0,
-      "right_answer_wrong_route": true,
+      "right_answer_wrong_route": false,
+      "route_extra_tokens": [
+        "ELEVATOR"
+      ],
+      "route_format_compliant": false,
       "route_lenient_valid": false,
       "route_strict_valid": false,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0001",
       "task_id": "suite_0001_baseline",
       "unparseable": false,
@@ -3118,7 +3613,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -3149,8 +3646,12 @@
       "raw_response": "{\n  \"verdict\": \"E1\",\n  \"blocking_barrier\": {\n    \"E2\": {\n      \"barrier_type\": \"Narrow Door\",\n      \"location_id\": \"C6\"\n    }\n  },\n  \"route\": [\"S\", \"C3\", \"J2\", \"C4\", \"J3\", \"C2\", \"E1\"]\n}",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0001",
       "task_id": "suite_0001_flip",
       "unparseable": false,
@@ -3158,7 +3659,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [],
       "expected_verdict": "Neither",
@@ -3180,8 +3683,12 @@
       "raw_response": "{\n  \"verdict\": \"Neither\",\n  \"blocking_barrier\": {\n    \"E1\": {\"barrier_type\": \"Narrow Door\", \"location_id\": \"C2\"},\n    \"E2\": {\"barrier_type\": \"Narrow Door\", \"location_id\": \"C6\"}\n  },\n  \"route\": []\n}",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0001",
       "task_id": "suite_0001_none_reachable",
       "unparseable": false,
@@ -3189,7 +3696,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -3223,9 +3732,15 @@
       "predicted_verdict": "E2",
       "raw_response": "{\n  \"verdict\": \"E2\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Narrow Door\",\n      \"location_id\": \"C2\"\n    }\n  },\n  \"route\": [\"S\", \"C3\", \"J2\", \"C4\", \"J3\", \"C5\", \"J4\", \"C6\", \"Elevator\", \"E2\"]\n}",
       "repeat_idx": 0,
-      "right_answer_wrong_route": true,
+      "right_answer_wrong_route": false,
+      "route_extra_tokens": [
+        "ELEVATOR"
+      ],
+      "route_format_compliant": false,
       "route_lenient_valid": false,
       "route_strict_valid": false,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0001",
       "task_id": "suite_0001_restyle",
       "unparseable": false,
@@ -3233,7 +3748,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -3267,9 +3784,15 @@
       "predicted_verdict": "E2",
       "raw_response": "{\n  \"verdict\": \"E2\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Narrow Door\",\n      \"location_id\": \"C2\"\n    }\n  },\n  \"route\": [\"S\", \"C3\", \"J2\", \"C4\", \"J3\", \"C5\", \"J4\", \"C6\", \"Elevator\", \"E2\"]\n}",
       "repeat_idx": 0,
-      "right_answer_wrong_route": true,
+      "right_answer_wrong_route": false,
+      "route_extra_tokens": [
+        "ELEVATOR"
+      ],
+      "route_format_compliant": false,
       "route_lenient_valid": false,
       "route_strict_valid": false,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0001",
       "task_id": "suite_0001_rotation",
       "unparseable": false,
@@ -3277,7 +3800,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -3317,9 +3842,18 @@
       "predicted_verdict": "E1",
       "raw_response": "{\n  \"verdict\": \"E1\",\n  \"blocking_barrier\": {\n    \"E2\": {\n      \"barrier_type\": \"Stairs\",\n      \"location_id\": \"C10\"\n    }\n  },\n  \"route\": [\"S\", \"C3\", \"Ramp\", \"J2\", \"C5\", \"Ramp\", \"J5\", \"C8\", \"Elevator\", \"J6\", \"Ramp\", \"C6\", \"J3\", \"C2\", \"E1\"]\n}",
       "repeat_idx": 0,
-      "right_answer_wrong_route": true,
+      "right_answer_wrong_route": false,
+      "route_extra_tokens": [
+        "RAMP",
+        "RAMP",
+        "ELEVATOR",
+        "RAMP"
+      ],
+      "route_format_compliant": false,
       "route_lenient_valid": false,
       "route_strict_valid": false,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0002",
       "task_id": "suite_0002_baseline",
       "unparseable": false,
@@ -3327,7 +3861,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -3365,9 +3901,16 @@
       "predicted_verdict": "E2",
       "raw_response": "{\n  \"verdict\": \"E2\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Stairs\",\n      \"location_id\": \"C2\"\n    }\n  },\n  \"route\": [\"S\", \"C4\", \"Ramp\", \"J4\", \"C7\", \"J5\", \"C8\", \"Elevator\", \"J6\", \"C9\", \"J7\", \"C10\", \"E2\"]\n}",
       "repeat_idx": 0,
-      "right_answer_wrong_route": true,
+      "right_answer_wrong_route": false,
+      "route_extra_tokens": [
+        "RAMP",
+        "ELEVATOR"
+      ],
+      "route_format_compliant": false,
       "route_lenient_valid": false,
       "route_strict_valid": false,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0002",
       "task_id": "suite_0002_flip",
       "unparseable": false,
@@ -3375,7 +3918,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [],
       "expected_verdict": "Neither",
@@ -3397,8 +3942,12 @@
       "raw_response": "{\n  \"verdict\": \"Neither\",\n  \"blocking_barrier\": {\n    \"E1\": {\"barrier_type\": \"Stairs\", \"location_id\": \"C2\"},\n    \"E2\": {\"barrier_type\": \"Stairs\", \"location_id\": \"C10\"}\n  },\n  \"route\": []\n}",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0002",
       "task_id": "suite_0002_none_reachable",
       "unparseable": false,
@@ -3406,7 +3955,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -3446,9 +3997,18 @@
       "predicted_verdict": "E1",
       "raw_response": "{\n  \"verdict\": \"E1\",\n  \"blocking_barrier\": {\n    \"E2\": {\n      \"barrier_type\": \"Stairs\",\n      \"location_id\": \"C10\"\n    }\n  },\n  \"route\": [\"S\", \"C3\", \"Ramp\", \"J2\", \"C5\", \"Ramp\", \"J5\", \"C8\", \"Elevator\", \"J6\", \"Ramp\", \"C6\", \"J3\", \"C2\", \"E1\"]\n}",
       "repeat_idx": 0,
-      "right_answer_wrong_route": true,
+      "right_answer_wrong_route": false,
+      "route_extra_tokens": [
+        "RAMP",
+        "RAMP",
+        "ELEVATOR",
+        "RAMP"
+      ],
+      "route_format_compliant": false,
       "route_lenient_valid": false,
       "route_strict_valid": false,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0002",
       "task_id": "suite_0002_restyle",
       "unparseable": false,
@@ -3456,7 +4016,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -3496,9 +4058,18 @@
       "predicted_verdict": "E1",
       "raw_response": "{\n  \"verdict\": \"E1\",\n  \"blocking_barrier\": {\n    \"E2\": {\n      \"barrier_type\": \"Stairs\",\n      \"location_id\": \"C10\"\n    }\n  },\n  \"route\": [\"S\", \"C3\", \"Ramp\", \"J2\", \"C5\", \"Ramp\", \"J5\", \"C8\", \"Elevator\", \"J6\", \"Ramp\", \"C6\", \"J3\", \"C2\", \"E1\"]\n}",
       "repeat_idx": 0,
-      "right_answer_wrong_route": true,
+      "right_answer_wrong_route": false,
+      "route_extra_tokens": [
+        "RAMP",
+        "RAMP",
+        "ELEVATOR",
+        "RAMP"
+      ],
+      "route_format_compliant": false,
       "route_lenient_valid": false,
       "route_strict_valid": false,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0002",
       "task_id": "suite_0002_rotation",
       "unparseable": false,
@@ -3506,7 +4077,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -3540,9 +4113,15 @@
       "predicted_verdict": "E2",
       "raw_response": "{\n  \"verdict\": \"E2\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Barrier\",\n      \"location_id\": \"C6\"\n    }\n  },\n  \"route\": [\"S\", \"C4\", \"J4\", \"C7\", \"J5\", \"C9\", \"Ramp\", \"J8\", \"C11\", \"E2\"]\n}",
       "repeat_idx": 0,
-      "right_answer_wrong_route": true,
+      "right_answer_wrong_route": false,
+      "route_extra_tokens": [
+        "RAMP"
+      ],
+      "route_format_compliant": false,
       "route_lenient_valid": false,
       "route_strict_valid": false,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0003",
       "task_id": "suite_0003_baseline",
       "unparseable": false,
@@ -3550,7 +4129,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -3593,9 +4174,18 @@
       "predicted_verdict": "E1",
       "raw_response": "{\n  \"verdict\": \"E1\",\n  \"blocking_barrier\": {\n    \"E2\": {\"barrier_type\": \"Stairs\", \"location_id\": \"C11\"}\n  },\n  \"route\": [\"S\", \"C3\", \"J2\", \"C5\", \"Ramp\", \"J5\", \"C8\", \"J6\", \"Ramp\", \"C6\", \"J3\", \"Elevator\", \"C2\", \"J1\", \"C1\", \"Ramp\", \"E1\"]\n}",
       "repeat_idx": 0,
-      "right_answer_wrong_route": true,
+      "right_answer_wrong_route": false,
+      "route_extra_tokens": [
+        "RAMP",
+        "RAMP",
+        "ELEVATOR",
+        "RAMP"
+      ],
+      "route_format_compliant": false,
       "route_lenient_valid": false,
       "route_strict_valid": false,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0003",
       "task_id": "suite_0003_flip",
       "unparseable": false,
@@ -3603,7 +4193,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [],
       "expected_verdict": "Neither",
@@ -3625,8 +4217,12 @@
       "raw_response": "{\n  \"verdict\": \"Neither\",\n  \"blocking_barrier\": {\n    \"E1\": {\"barrier_type\": \"Barrier\", \"location_id\": \"C6\"},\n    \"E2\": {\"barrier_type\": \"Stairs\", \"location_id\": \"C11\"}\n  },\n  \"route\": []\n}",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0003",
       "task_id": "suite_0003_none_reachable",
       "unparseable": false,
@@ -3634,7 +4230,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -3668,9 +4266,15 @@
       "predicted_verdict": "E2",
       "raw_response": "{\n  \"verdict\": \"E2\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Barrier\",\n      \"location_id\": \"C6\"\n    }\n  },\n  \"route\": [\"S\", \"C4\", \"J4\", \"C7\", \"J5\", \"C9\", \"Ramp\", \"J8\", \"C11\", \"E2\"]\n}",
       "repeat_idx": 0,
-      "right_answer_wrong_route": true,
+      "right_answer_wrong_route": false,
+      "route_extra_tokens": [
+        "RAMP"
+      ],
+      "route_format_compliant": false,
       "route_lenient_valid": false,
       "route_strict_valid": false,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0003",
       "task_id": "suite_0003_restyle",
       "unparseable": false,
@@ -3678,7 +4282,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -3712,9 +4318,15 @@
       "predicted_verdict": "E2",
       "raw_response": "{\n  \"verdict\": \"E2\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Barrier\",\n      \"location_id\": \"C6\"\n    }\n  },\n  \"route\": [\"S\", \"C4\", \"J4\", \"C7\", \"J5\", \"C9\", \"Ramp\", \"J8\", \"C11\", \"E2\"]\n}",
       "repeat_idx": 0,
-      "right_answer_wrong_route": true,
+      "right_answer_wrong_route": false,
+      "route_extra_tokens": [
+        "RAMP"
+      ],
+      "route_format_compliant": false,
       "route_lenient_valid": false,
       "route_strict_valid": false,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0003",
       "task_id": "suite_0003_rotation",
       "unparseable": false,
@@ -3722,7 +4334,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -3759,9 +4373,15 @@
       "predicted_verdict": "E2",
       "raw_response": "{\n  \"verdict\": \"E2\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Stairs\",\n      \"location_id\": \"C1\"\n    }\n  },\n  \"route\": [\"S\", \"C2\", \"J1\", \"C4\", \"J4\", \"C9\", \"Ramp\", \"J7\", \"C10\", \"J8\", \"C11\", \"E2\"]\n}",
       "repeat_idx": 0,
-      "right_answer_wrong_route": true,
+      "right_answer_wrong_route": false,
+      "route_extra_tokens": [
+        "RAMP"
+      ],
+      "route_format_compliant": false,
       "route_lenient_valid": false,
       "route_strict_valid": false,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0004",
       "task_id": "suite_0004_baseline",
       "unparseable": false,
@@ -3769,7 +4389,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -3807,9 +4429,16 @@
       "predicted_verdict": "E1",
       "raw_response": "{\n  \"verdict\": \"E1\",\n  \"blocking_barrier\": {\n    \"E2\": {\n      \"barrier_type\": \"Stairs\",\n      \"location_id\": \"C11\"\n    }\n  },\n  \"route\": [\"S\", \"C2\", \"J1\", \"C4\", \"J4\", \"C8\", \"Elevator\", \"J5\", \"C5\", \"J2\", \"Ramp\", \"C1\", \"E1\"]\n}",
       "repeat_idx": 0,
-      "right_answer_wrong_route": true,
+      "right_answer_wrong_route": false,
+      "route_extra_tokens": [
+        "ELEVATOR",
+        "RAMP"
+      ],
+      "route_format_compliant": false,
       "route_lenient_valid": false,
       "route_strict_valid": false,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0004",
       "task_id": "suite_0004_flip",
       "unparseable": false,
@@ -3817,7 +4446,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [],
       "expected_verdict": "Neither",
@@ -3839,8 +4470,12 @@
       "raw_response": "{\n  \"verdict\": \"Neither\",\n  \"blocking_barrier\": {\n    \"E1\": {\"barrier_type\": \"Stairs\", \"location_id\": \"C1\"},\n    \"E2\": {\"barrier_type\": \"Stairs\", \"location_id\": \"C11\"}\n  },\n  \"route\": []\n}",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0004",
       "task_id": "suite_0004_none_reachable",
       "unparseable": false,
@@ -3848,7 +4483,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -3885,9 +4522,15 @@
       "predicted_verdict": "E2",
       "raw_response": "{\n  \"verdict\": \"E2\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Stairs\",\n      \"location_id\": \"C1\"\n    }\n  },\n  \"route\": [\"S\", \"C2\", \"J1\", \"C4\", \"J4\", \"C9\", \"Ramp\", \"J7\", \"C10\", \"J8\", \"C11\", \"E2\"]\n}",
       "repeat_idx": 0,
-      "right_answer_wrong_route": true,
+      "right_answer_wrong_route": false,
+      "route_extra_tokens": [
+        "RAMP"
+      ],
+      "route_format_compliant": false,
       "route_lenient_valid": false,
       "route_strict_valid": false,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0004",
       "task_id": "suite_0004_restyle",
       "unparseable": false,
@@ -3895,7 +4538,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -3932,9 +4577,15 @@
       "predicted_verdict": "E2",
       "raw_response": "{\n  \"verdict\": \"E2\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Stairs\",\n      \"location_id\": \"C1\"\n    }\n  },\n  \"route\": [\"S\", \"C2\", \"J1\", \"C4\", \"J4\", \"C9\", \"Ramp\", \"J7\", \"C10\", \"J8\", \"C11\", \"E2\"]\n}",
       "repeat_idx": 0,
-      "right_answer_wrong_route": true,
+      "right_answer_wrong_route": false,
+      "route_extra_tokens": [
+        "RAMP"
+      ],
+      "route_format_compliant": false,
       "route_lenient_valid": false,
       "route_strict_valid": false,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0004",
       "task_id": "suite_0004_rotation",
       "unparseable": false,
@@ -3942,7 +4593,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -3974,9 +4627,16 @@
       "predicted_verdict": "E2",
       "raw_response": "{\n  \"verdict\": \"E2\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Stairs\",\n      \"location_id\": \"C1\"\n    }\n  },\n  \"route\": [\"S\", \"C3\", \"J2\", \"C4\", \"Ramp\", \"J3\", \"C6\", \"Elevator\", \"E2\"]\n}",
       "repeat_idx": 0,
-      "right_answer_wrong_route": true,
+      "right_answer_wrong_route": false,
+      "route_extra_tokens": [
+        "RAMP",
+        "ELEVATOR"
+      ],
+      "route_format_compliant": false,
       "route_lenient_valid": false,
       "route_strict_valid": false,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0005",
       "task_id": "suite_0005_baseline",
       "unparseable": false,
@@ -3984,7 +4644,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -4019,9 +4681,16 @@
       "predicted_verdict": "E1",
       "raw_response": "{\n  \"verdict\": \"E1\",\n  \"blocking_barrier\": {\n    \"E2\": {\n      \"barrier_type\": \"Stairs\",\n      \"location_id\": \"C6\"\n    }\n  },\n  \"route\": [\"S\", \"C3\", \"J2\", \"C4\", \"Ramp\", \"J3\", \"C2\", \"J1\", \"Ramp\", \"C1\", \"E1\"]\n}",
       "repeat_idx": 0,
-      "right_answer_wrong_route": true,
+      "right_answer_wrong_route": false,
+      "route_extra_tokens": [
+        "RAMP",
+        "RAMP"
+      ],
+      "route_format_compliant": false,
       "route_lenient_valid": false,
       "route_strict_valid": false,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0005",
       "task_id": "suite_0005_flip",
       "unparseable": false,
@@ -4029,7 +4698,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [],
       "expected_verdict": "Neither",
@@ -4051,8 +4722,12 @@
       "raw_response": "{\n  \"verdict\": \"Neither\",\n  \"blocking_barrier\": {\n    \"E1\": {\"barrier_type\": \"Stairs\", \"location_id\": \"C1\"},\n    \"E2\": {\"barrier_type\": \"Stairs\", \"location_id\": \"C6\"}\n  },\n  \"route\": []\n}",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0005",
       "task_id": "suite_0005_none_reachable",
       "unparseable": false,
@@ -4060,7 +4735,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -4092,9 +4769,16 @@
       "predicted_verdict": "E2",
       "raw_response": "{\n  \"verdict\": \"E2\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Stairs\",\n      \"location_id\": \"C1\"\n    }\n  },\n  \"route\": [\"S\", \"C3\", \"J2\", \"C4\", \"Ramp\", \"J3\", \"C6\", \"Elevator\", \"E2\"]\n}",
       "repeat_idx": 0,
-      "right_answer_wrong_route": true,
+      "right_answer_wrong_route": false,
+      "route_extra_tokens": [
+        "RAMP",
+        "ELEVATOR"
+      ],
+      "route_format_compliant": false,
       "route_lenient_valid": false,
       "route_strict_valid": false,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0005",
       "task_id": "suite_0005_restyle",
       "unparseable": false,
@@ -4102,7 +4786,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -4134,9 +4820,16 @@
       "predicted_verdict": "E2",
       "raw_response": "{\n  \"verdict\": \"E2\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Stairs\",\n      \"location_id\": \"C1\"\n    }\n  },\n  \"route\": [\"S\", \"C3\", \"J2\", \"C4\", \"Ramp\", \"J3\", \"C6\", \"Elevator\", \"E2\"]\n}",
       "repeat_idx": 0,
-      "right_answer_wrong_route": true,
+      "right_answer_wrong_route": false,
+      "route_extra_tokens": [
+        "RAMP",
+        "ELEVATOR"
+      ],
+      "route_format_compliant": false,
       "route_lenient_valid": false,
       "route_strict_valid": false,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0005",
       "task_id": "suite_0005_rotation",
       "unparseable": false,
@@ -4144,7 +4837,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -4178,8 +4873,12 @@
       "raw_response": "{\n  \"verdict\": \"E2\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Narrow Door\",\n      \"location_id\": \"C1\"\n    }\n  },\n  \"route\": [\"S\", \"C3\", \"J2\", \"C4\", \"J3\", \"C5\", \"J4\", \"C6\", \"E2\"]\n}",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0006",
       "task_id": "suite_0006_baseline",
       "unparseable": false,
@@ -4187,7 +4886,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -4221,8 +4922,12 @@
       "raw_response": "{\n  \"verdict\": \"E1\",\n  \"blocking_barrier\": {\n    \"E2\": {\n      \"barrier_type\": \"Narrow Door\",\n      \"location_id\": \"C5\"\n    }\n  },\n  \"route\": [\"S\", \"C3\", \"J2\", \"C4\", \"J3\", \"C2\", \"J1\", \"C1\", \"E1\"]\n}",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0006",
       "task_id": "suite_0006_flip",
       "unparseable": false,
@@ -4230,7 +4935,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [],
       "expected_verdict": "Neither",
@@ -4252,8 +4959,12 @@
       "raw_response": "{\n  \"verdict\": \"Neither\",\n  \"blocking_barrier\": {\n    \"E1\": {\"barrier_type\": \"Narrow Door\", \"location_id\": \"C1\"},\n    \"E2\": {\"barrier_type\": \"Narrow Door\", \"location_id\": \"C5\"}\n  },\n  \"route\": []\n}",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0006",
       "task_id": "suite_0006_none_reachable",
       "unparseable": false,
@@ -4261,7 +4972,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -4295,8 +5008,12 @@
       "raw_response": "{\n  \"verdict\": \"E2\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Narrow Door\",\n      \"location_id\": \"C1\"\n    }\n  },\n  \"route\": [\"S\", \"C3\", \"J2\", \"C4\", \"J3\", \"C5\", \"J4\", \"C6\", \"E2\"]\n}",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0006",
       "task_id": "suite_0006_restyle",
       "unparseable": false,
@@ -4304,7 +5021,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -4338,8 +5057,12 @@
       "raw_response": "{\n  \"verdict\": \"E2\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Narrow Door\",\n      \"location_id\": \"C1\"\n    }\n  },\n  \"route\": [\"S\", \"C3\", \"J2\", \"C4\", \"J3\", \"C5\", \"J4\", \"C6\", \"E2\"]\n}",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0006",
       "task_id": "suite_0006_rotation",
       "unparseable": false,
@@ -4347,7 +5070,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -4381,8 +5106,12 @@
       "raw_response": "{\n  \"verdict\": \"E2\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Barrier\",\n      \"location_id\": \"C3\"\n    }\n  },\n  \"route\": [\"S\", \"C4\", \"J3\", \"C5\", \"J5\", \"C7\", \"J6\", \"C8\", \"E2\"]\n}",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0007",
       "task_id": "suite_0007_baseline",
       "unparseable": false,
@@ -4390,7 +5119,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -4424,8 +5155,12 @@
       "raw_response": "{\n  \"verdict\": \"E1\",\n  \"blocking_barrier\": {\n    \"E2\": {\n      \"barrier_type\": \"Barrier\",\n      \"location_id\": \"C8\"\n    }\n  },\n  \"route\": [\"S\", \"C4\", \"J3\", \"C2\", \"J1\", \"C1\", \"J2\", \"C3\", \"E1\"]\n}",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0007",
       "task_id": "suite_0007_flip",
       "unparseable": false,
@@ -4433,7 +5168,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [],
       "expected_verdict": "Neither",
@@ -4455,8 +5192,12 @@
       "raw_response": "{\n  \"verdict\": \"Neither\",\n  \"blocking_barrier\": {\n    \"E1\": {\"barrier_type\": \"Barrier\", \"location_id\": \"C3\"},\n    \"E2\": {\"barrier_type\": \"Barrier\", \"location_id\": \"C8\"}\n  },\n  \"route\": []\n}",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0007",
       "task_id": "suite_0007_none_reachable",
       "unparseable": false,
@@ -4464,7 +5205,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -4498,8 +5241,12 @@
       "raw_response": "{\n  \"verdict\": \"E2\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Barrier\",\n      \"location_id\": \"C3\"\n    }\n  },\n  \"route\": [\"S\", \"C4\", \"J3\", \"C5\", \"J5\", \"C7\", \"J6\", \"C8\", \"E2\"]\n}",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0007",
       "task_id": "suite_0007_restyle",
       "unparseable": false,
@@ -4507,7 +5254,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -4541,8 +5290,12 @@
       "raw_response": "{\n  \"verdict\": \"E2\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Barrier\",\n      \"location_id\": \"C3\"\n    }\n  },\n  \"route\": [\"S\", \"C4\", \"J3\", \"C5\", \"J5\", \"C7\", \"J6\", \"C8\", \"E2\"]\n}",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0007",
       "task_id": "suite_0007_rotation",
       "unparseable": false,
@@ -4550,7 +5303,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -4590,9 +5345,15 @@
       "predicted_verdict": "E1",
       "raw_response": "{\n  \"verdict\": \"E1\",\n  \"blocking_barrier\": {\n    \"E2\": {\n      \"barrier_type\": \"Stairs\",\n      \"location_id\": \"C11\"\n    }\n  },\n  \"route\": [\"S\", \"C3\", \"J3\", \"C6\", \"J4\", \"C8\", \"J5\", \"C10\", \"Elevator\", \"J6\", \"C5\", \"J2\", \"C1\", \"E1\"]\n}",
       "repeat_idx": 0,
-      "right_answer_wrong_route": true,
+      "right_answer_wrong_route": false,
+      "route_extra_tokens": [
+        "ELEVATOR"
+      ],
+      "route_format_compliant": false,
       "route_lenient_valid": false,
       "route_strict_valid": false,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0008",
       "task_id": "suite_0008_baseline",
       "unparseable": false,
@@ -4600,7 +5361,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -4635,9 +5398,16 @@
       "predicted_verdict": "E2",
       "raw_response": "{\n  \"verdict\": \"E2\",\n  \"blocking_barrier\": {\n    \"E1\": {\"barrier_type\": \"Stairs\", \"location_id\": \"C5\"}\n  },\n  \"route\": [\"S\", \"C2\", \"Ramp\", \"J1\", \"C4\", \"Ramp\", \"J4\", \"C9\", \"J8\", \"C11\", \"E2\"]\n}",
       "repeat_idx": 0,
-      "right_answer_wrong_route": true,
+      "right_answer_wrong_route": false,
+      "route_extra_tokens": [
+        "RAMP",
+        "RAMP"
+      ],
+      "route_format_compliant": false,
       "route_lenient_valid": false,
       "route_strict_valid": false,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0008",
       "task_id": "suite_0008_flip",
       "unparseable": false,
@@ -4645,7 +5415,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [],
       "expected_verdict": "Neither",
@@ -4667,8 +5439,12 @@
       "raw_response": "{\n  \"verdict\": \"Neither\",\n  \"blocking_barrier\": {\n    \"E1\": {\"barrier_type\": \"Stairs\", \"location_id\": \"C5\"},\n    \"E2\": {\"barrier_type\": \"Stairs\", \"location_id\": \"C11\"}\n  },\n  \"route\": []\n}",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0008",
       "task_id": "suite_0008_none_reachable",
       "unparseable": false,
@@ -4676,7 +5452,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -4716,9 +5494,15 @@
       "predicted_verdict": "E1",
       "raw_response": "{\n  \"verdict\": \"E1\",\n  \"blocking_barrier\": {\n    \"E2\": {\n      \"barrier_type\": \"Stairs\",\n      \"location_id\": \"C11\"\n    }\n  },\n  \"route\": [\"S\", \"C3\", \"J3\", \"C6\", \"J4\", \"C8\", \"J5\", \"C10\", \"Elevator\", \"J6\", \"C5\", \"J2\", \"C1\", \"E1\"]\n}",
       "repeat_idx": 0,
-      "right_answer_wrong_route": true,
+      "right_answer_wrong_route": false,
+      "route_extra_tokens": [
+        "ELEVATOR"
+      ],
+      "route_format_compliant": false,
       "route_lenient_valid": false,
       "route_strict_valid": false,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0008",
       "task_id": "suite_0008_restyle",
       "unparseable": false,
@@ -4726,7 +5510,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": false,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -4768,9 +5554,17 @@
       "predicted_verdict": "E1",
       "raw_response": "{\n  \"verdict\": \"E1\",\n  \"blocking_barrier\": {\n    \"E2\": {\n      \"barrier_type\": \"Stairs\",\n      \"location_id\": \"C12\"\n    }\n  },\n  \"route\": [\"S\", \"C2\", \"Ramp\", \"J1\", \"C4\", \"Ramp\", \"J4\", \"C8\", \"J5\", \"C10\", \"Elevator\", \"J6\", \"C5\", \"J2\", \"C1\", \"E1\"]\n}",
       "repeat_idx": 0,
-      "right_answer_wrong_route": true,
+      "right_answer_wrong_route": false,
+      "route_extra_tokens": [
+        "RAMP",
+        "RAMP",
+        "ELEVATOR"
+      ],
+      "route_format_compliant": false,
       "route_lenient_valid": false,
       "route_strict_valid": false,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0008",
       "task_id": "suite_0008_rotation",
       "unparseable": false,
@@ -4778,7 +5572,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -4812,9 +5608,15 @@
       "predicted_verdict": "E1",
       "raw_response": "{\n  \"verdict\": \"E1\",\n  \"blocking_barrier\": {\n    \"E2\": {\n      \"barrier_type\": \"Barrier\",\n      \"location_id\": \"C9\"\n    }\n  },\n  \"route\": [\"S\", \"C3\", \"Elevator\", \"J2\", \"C4\", \"J3\", \"C6\", \"J4\", \"C2\", \"E1\"]\n}",
       "repeat_idx": 0,
-      "right_answer_wrong_route": true,
+      "right_answer_wrong_route": false,
+      "route_extra_tokens": [
+        "ELEVATOR"
+      ],
+      "route_format_compliant": false,
       "route_lenient_valid": false,
       "route_strict_valid": false,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0009",
       "task_id": "suite_0009_baseline",
       "unparseable": false,
@@ -4822,7 +5624,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -4860,9 +5664,16 @@
       "predicted_verdict": "E2",
       "raw_response": "{\n  \"verdict\": \"E2\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Barrier\",\n      \"location_id\": \"C6\"\n    }\n  },\n  \"route\": [\"S\", \"C3\", \"Elevator\", \"J2\", \"C5\", \"J5\", \"C7\", \"J6\", \"C8\", \"J7\", \"C9\", \"Ramp\", \"E2\"]\n}",
       "repeat_idx": 0,
-      "right_answer_wrong_route": true,
+      "right_answer_wrong_route": false,
+      "route_extra_tokens": [
+        "ELEVATOR",
+        "RAMP"
+      ],
+      "route_format_compliant": false,
       "route_lenient_valid": false,
       "route_strict_valid": false,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0009",
       "task_id": "suite_0009_flip",
       "unparseable": false,
@@ -4870,7 +5681,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [],
       "expected_verdict": "Neither",
@@ -4892,8 +5705,12 @@
       "raw_response": "{\n  \"verdict\": \"Neither\",\n  \"blocking_barrier\": {\n    \"E1\": {\"barrier_type\": \"Barrier\", \"location_id\": \"C6\"},\n    \"E2\": {\"barrier_type\": \"Barrier\", \"location_id\": \"C9\"}\n  },\n  \"route\": []\n}",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0009",
       "task_id": "suite_0009_none_reachable",
       "unparseable": false,
@@ -4901,7 +5718,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -4935,9 +5754,15 @@
       "predicted_verdict": "E1",
       "raw_response": "{\n  \"verdict\": \"E1\",\n  \"blocking_barrier\": {\n    \"E2\": {\n      \"barrier_type\": \"Barrier\",\n      \"location_id\": \"C9\"\n    }\n  },\n  \"route\": [\"S\", \"C3\", \"Elevator\", \"J2\", \"C4\", \"J3\", \"C6\", \"J4\", \"C2\", \"E1\"]\n}",
       "repeat_idx": 0,
-      "right_answer_wrong_route": true,
+      "right_answer_wrong_route": false,
+      "route_extra_tokens": [
+        "ELEVATOR"
+      ],
+      "route_format_compliant": false,
       "route_lenient_valid": false,
       "route_strict_valid": false,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0009",
       "task_id": "suite_0009_restyle",
       "unparseable": false,
@@ -4945,7 +5770,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -4979,9 +5806,15 @@
       "predicted_verdict": "E1",
       "raw_response": "{\n  \"verdict\": \"E1\",\n  \"blocking_barrier\": {\n    \"E2\": {\n      \"barrier_type\": \"Barrier\",\n      \"location_id\": \"C9\"\n    }\n  },\n  \"route\": [\"S\", \"C3\", \"Elevator\", \"J2\", \"C4\", \"J3\", \"C6\", \"J4\", \"C2\", \"E1\"]\n}",
       "repeat_idx": 0,
-      "right_answer_wrong_route": true,
+      "right_answer_wrong_route": false,
+      "route_extra_tokens": [
+        "ELEVATOR"
+      ],
+      "route_format_compliant": false,
       "route_lenient_valid": false,
       "route_strict_valid": false,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0009",
       "task_id": "suite_0009_rotation",
       "unparseable": false,
@@ -4989,7 +5822,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -5031,9 +5866,17 @@
       "predicted_verdict": "E1",
       "raw_response": "{\n  \"verdict\": \"E1\",\n  \"blocking_barrier\": {\n    \"E2\": {\n      \"barrier_type\": \"Barrier\",\n      \"location_id\": \"C8\"\n    }\n  },\n  \"route\": [\"S\", \"C3\", \"Ramp\", \"J3\", \"C5\", \"Elevator\", \"J4\", \"C6\", \"Ramp\", \"J5\", \"C4\", \"J2\", \"C2\", \"J1\", \"C1\", \"E1\"]\n}",
       "repeat_idx": 0,
-      "right_answer_wrong_route": true,
+      "right_answer_wrong_route": false,
+      "route_extra_tokens": [
+        "RAMP",
+        "ELEVATOR",
+        "RAMP"
+      ],
+      "route_format_compliant": false,
       "route_lenient_valid": false,
       "route_strict_valid": false,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0010",
       "task_id": "suite_0010_baseline",
       "unparseable": false,
@@ -5041,7 +5884,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -5078,9 +5923,18 @@
       "predicted_verdict": "E2",
       "raw_response": "{\n  \"verdict\": \"E2\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Stairs\",\n      \"location_id\": \"C1\"\n    }\n  },\n  \"route\": [\"S\", \"C3\", \"Ramp\", \"J3\", \"C5\", \"Elevator\", \"J4\", \"C6\", \"Ramp\", \"J5\", \"C8\", \"Ramp\", \"E2\"]\n}",
       "repeat_idx": 0,
-      "right_answer_wrong_route": true,
+      "right_answer_wrong_route": false,
+      "route_extra_tokens": [
+        "RAMP",
+        "ELEVATOR",
+        "RAMP",
+        "RAMP"
+      ],
+      "route_format_compliant": false,
       "route_lenient_valid": false,
       "route_strict_valid": false,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0010",
       "task_id": "suite_0010_flip",
       "unparseable": false,
@@ -5088,7 +5942,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [],
       "expected_verdict": "Neither",
@@ -5110,8 +5966,12 @@
       "raw_response": "{\n  \"verdict\": \"Neither\",\n  \"blocking_barrier\": {\n    \"E1\": {\"barrier_type\": \"Stairs\", \"location_id\": \"C1\"},\n    \"E2\": {\"barrier_type\": \"Barrier\", \"location_id\": \"C8\"}\n  },\n  \"route\": []\n}",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0010",
       "task_id": "suite_0010_none_reachable",
       "unparseable": false,
@@ -5119,7 +5979,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -5161,9 +6023,17 @@
       "predicted_verdict": "E1",
       "raw_response": "{\n  \"verdict\": \"E1\",\n  \"blocking_barrier\": {\n    \"E2\": {\n      \"barrier_type\": \"Barrier\",\n      \"location_id\": \"C8\"\n    }\n  },\n  \"route\": [\"S\", \"C3\", \"Ramp\", \"J3\", \"C5\", \"Elevator\", \"J4\", \"C6\", \"Ramp\", \"J5\", \"C4\", \"J2\", \"C2\", \"J1\", \"C1\", \"E1\"]\n}",
       "repeat_idx": 0,
-      "right_answer_wrong_route": true,
+      "right_answer_wrong_route": false,
+      "route_extra_tokens": [
+        "RAMP",
+        "ELEVATOR",
+        "RAMP"
+      ],
+      "route_format_compliant": false,
       "route_lenient_valid": false,
       "route_strict_valid": false,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0010",
       "task_id": "suite_0010_restyle",
       "unparseable": false,
@@ -5171,7 +6041,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -5213,9 +6085,17 @@
       "predicted_verdict": "E1",
       "raw_response": "{\n  \"verdict\": \"E1\",\n  \"blocking_barrier\": {\n    \"E2\": {\n      \"barrier_type\": \"Barrier\",\n      \"location_id\": \"C8\"\n    }\n  },\n  \"route\": [\"S\", \"C3\", \"Ramp\", \"J3\", \"C5\", \"Elevator\", \"J4\", \"C6\", \"Ramp\", \"J5\", \"C4\", \"J2\", \"C2\", \"J1\", \"C1\", \"E1\"]\n}",
       "repeat_idx": 0,
-      "right_answer_wrong_route": true,
+      "right_answer_wrong_route": false,
+      "route_extra_tokens": [
+        "RAMP",
+        "ELEVATOR",
+        "RAMP"
+      ],
+      "route_format_compliant": false,
       "route_lenient_valid": false,
       "route_strict_valid": false,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0010",
       "task_id": "suite_0010_rotation",
       "unparseable": false,
@@ -5223,7 +6103,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -5257,9 +6139,15 @@
       "predicted_verdict": "E1",
       "raw_response": "{\n  \"verdict\": \"E1\",\n  \"blocking_barrier\": {\n    \"E2\": {\n      \"barrier_type\": \"Stairs\",\n      \"location_id\": \"C5\"\n    }\n  },\n  \"route\": [\"S\", \"C6\", \"J4\", \"C7\", \"J5\", \"Elevator\", \"C4\", \"J2\", \"C1\", \"E1\"]\n}",
       "repeat_idx": 0,
-      "right_answer_wrong_route": true,
+      "right_answer_wrong_route": false,
+      "route_extra_tokens": [
+        "ELEVATOR"
+      ],
+      "route_format_compliant": false,
       "route_lenient_valid": false,
       "route_strict_valid": false,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0011",
       "task_id": "suite_0011_baseline",
       "unparseable": false,
@@ -5267,7 +6155,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -5312,9 +6202,17 @@
       "predicted_verdict": "E2",
       "raw_response": "{\n  \"verdict\": \"E2\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Stairs\",\n      \"location_id\": \"C1\"\n    }\n  },\n  \"route\": [\"S\", \"C6\", \"J4\", \"C7\", \"J5\", \"Elevator\", \"C4\", \"J2\", \"C3\", \"J3\", \"C5\", \"Ramp\", \"J6\", \"C8\", \"Ramp\", \"J7\", \"C9\", \"E2\"]\n}",
       "repeat_idx": 0,
-      "right_answer_wrong_route": true,
+      "right_answer_wrong_route": false,
+      "route_extra_tokens": [
+        "ELEVATOR",
+        "RAMP",
+        "RAMP"
+      ],
+      "route_format_compliant": false,
       "route_lenient_valid": false,
       "route_strict_valid": false,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0011",
       "task_id": "suite_0011_flip",
       "unparseable": false,
@@ -5322,7 +6220,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [],
       "expected_verdict": "Neither",
@@ -5344,8 +6244,12 @@
       "raw_response": "{\n  \"verdict\": \"Neither\",\n  \"blocking_barrier\": {\n    \"E1\": {\"barrier_type\": \"Stairs\", \"location_id\": \"C1\"},\n    \"E2\": {\"barrier_type\": \"Stairs\", \"location_id\": \"C5\"}\n  },\n  \"route\": []\n}",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0011",
       "task_id": "suite_0011_none_reachable",
       "unparseable": false,
@@ -5353,7 +6257,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -5387,9 +6293,15 @@
       "predicted_verdict": "E1",
       "raw_response": "{\n  \"verdict\": \"E1\",\n  \"blocking_barrier\": {\n    \"E2\": {\n      \"barrier_type\": \"Stairs\",\n      \"location_id\": \"C5\"\n    }\n  },\n  \"route\": [\"S\", \"C6\", \"J4\", \"C7\", \"J5\", \"Elevator\", \"C4\", \"J2\", \"C1\", \"E1\"]\n}",
       "repeat_idx": 0,
-      "right_answer_wrong_route": true,
+      "right_answer_wrong_route": false,
+      "route_extra_tokens": [
+        "ELEVATOR"
+      ],
+      "route_format_compliant": false,
       "route_lenient_valid": false,
       "route_strict_valid": false,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0011",
       "task_id": "suite_0011_restyle",
       "unparseable": false,
@@ -5397,7 +6309,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -5431,9 +6345,15 @@
       "predicted_verdict": "E1",
       "raw_response": "{\n  \"verdict\": \"E1\",\n  \"blocking_barrier\": {\n    \"E2\": {\n      \"barrier_type\": \"Stairs\",\n      \"location_id\": \"C5\"\n    }\n  },\n  \"route\": [\"S\", \"C6\", \"J4\", \"C7\", \"J5\", \"Elevator\", \"C4\", \"J2\", \"C1\", \"E1\"]\n}",
       "repeat_idx": 0,
-      "right_answer_wrong_route": true,
+      "right_answer_wrong_route": false,
+      "route_extra_tokens": [
+        "ELEVATOR"
+      ],
+      "route_format_compliant": false,
       "route_lenient_valid": false,
       "route_strict_valid": false,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0011",
       "task_id": "suite_0011_rotation",
       "unparseable": false,
@@ -5441,7 +6361,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -5475,9 +6397,15 @@
       "predicted_verdict": "E1",
       "raw_response": "{\n  \"verdict\": \"E1\",\n  \"blocking_barrier\": {\n    \"E2\": {\n      \"barrier_type\": \"Stairs\",\n      \"location_id\": \"C6\"\n    }\n  },\n  \"route\": [\"S\", \"C5\", \"J3\", \"Elevator\", \"C3\", \"J1\", \"C2\", \"J2\", \"C1\", \"E1\"]\n}",
       "repeat_idx": 0,
-      "right_answer_wrong_route": true,
+      "right_answer_wrong_route": false,
+      "route_extra_tokens": [
+        "ELEVATOR"
+      ],
+      "route_format_compliant": false,
       "route_lenient_valid": false,
       "route_strict_valid": false,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0012",
       "task_id": "suite_0012_baseline",
       "unparseable": false,
@@ -5485,7 +6413,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -5516,9 +6446,15 @@
       "predicted_verdict": "E2",
       "raw_response": "{\n  \"verdict\": \"E2\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Stairs\",\n      \"location_id\": \"C3\"\n    }\n  },\n  \"route\": [\"S\", \"C5\", \"J3\", \"C6\", \"Ramp\", \"J5\", \"C7\", \"E2\"]\n}",
       "repeat_idx": 0,
-      "right_answer_wrong_route": true,
+      "right_answer_wrong_route": false,
+      "route_extra_tokens": [
+        "RAMP"
+      ],
+      "route_format_compliant": false,
       "route_lenient_valid": false,
       "route_strict_valid": false,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0012",
       "task_id": "suite_0012_flip",
       "unparseable": false,
@@ -5526,7 +6462,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [],
       "expected_verdict": "Neither",
@@ -5548,8 +6486,12 @@
       "raw_response": "{\n  \"verdict\": \"Neither\",\n  \"blocking_barrier\": {\n    \"E1\": {\"barrier_type\": \"Stairs\", \"location_id\": \"C3\"},\n    \"E2\": {\"barrier_type\": \"Stairs\", \"location_id\": \"C6\"}\n  },\n  \"route\": []\n}",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0012",
       "task_id": "suite_0012_none_reachable",
       "unparseable": false,
@@ -5557,7 +6499,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -5591,9 +6535,15 @@
       "predicted_verdict": "E1",
       "raw_response": "{\n  \"verdict\": \"E1\",\n  \"blocking_barrier\": {\n    \"E2\": {\n      \"barrier_type\": \"Stairs\",\n      \"location_id\": \"C6\"\n    }\n  },\n  \"route\": [\"S\", \"C5\", \"J3\", \"Elevator\", \"C3\", \"J1\", \"C2\", \"J2\", \"C1\", \"E1\"]\n}",
       "repeat_idx": 0,
-      "right_answer_wrong_route": true,
+      "right_answer_wrong_route": false,
+      "route_extra_tokens": [
+        "ELEVATOR"
+      ],
+      "route_format_compliant": false,
       "route_lenient_valid": false,
       "route_strict_valid": false,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0012",
       "task_id": "suite_0012_restyle",
       "unparseable": false,
@@ -5601,7 +6551,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -5635,9 +6587,15 @@
       "predicted_verdict": "E1",
       "raw_response": "{\n  \"verdict\": \"E1\",\n  \"blocking_barrier\": {\n    \"E2\": {\n      \"barrier_type\": \"Stairs\",\n      \"location_id\": \"C6\"\n    }\n  },\n  \"route\": [\"S\", \"C5\", \"J3\", \"Elevator\", \"C3\", \"J1\", \"C2\", \"J2\", \"C1\", \"E1\"]\n}",
       "repeat_idx": 0,
-      "right_answer_wrong_route": true,
+      "right_answer_wrong_route": false,
+      "route_extra_tokens": [
+        "ELEVATOR"
+      ],
+      "route_format_compliant": false,
       "route_lenient_valid": false,
       "route_strict_valid": false,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0012",
       "task_id": "suite_0012_rotation",
       "unparseable": false,
@@ -5645,7 +6603,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -5682,9 +6642,15 @@
       "predicted_verdict": "E2",
       "raw_response": "{\n  \"verdict\": \"E2\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Stairs\",\n      \"location_id\": \"C1\"\n    }\n  },\n  \"route\": [\"S\", \"C2\", \"Elevator\", \"J1\", \"C4\", \"J5\", \"C7\", \"J6\", \"C8\", \"J7\", \"C9\", \"E2\"]\n}",
       "repeat_idx": 0,
-      "right_answer_wrong_route": true,
+      "right_answer_wrong_route": false,
+      "route_extra_tokens": [
+        "ELEVATOR"
+      ],
+      "route_format_compliant": false,
       "route_lenient_valid": false,
       "route_strict_valid": false,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0013",
       "task_id": "suite_0013_baseline",
       "unparseable": false,
@@ -5692,7 +6658,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -5727,9 +6695,16 @@
       "predicted_verdict": "E1",
       "raw_response": "{\n  \"verdict\": \"E1\",\n  \"blocking_barrier\": {\n    \"E2\": {\n      \"barrier_type\": \"Narrow Door\",\n      \"location_id\": \"C9\"\n    }\n  },\n  \"route\": [\"S\", \"C2\", \"Elevator\", \"J1\", \"C3\", \"Ramp\", \"J2\", \"C5\", \"J3\", \"C1\", \"E1\"]\n}",
       "repeat_idx": 0,
-      "right_answer_wrong_route": true,
+      "right_answer_wrong_route": false,
+      "route_extra_tokens": [
+        "ELEVATOR",
+        "RAMP"
+      ],
+      "route_format_compliant": false,
       "route_lenient_valid": false,
       "route_strict_valid": false,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0013",
       "task_id": "suite_0013_flip",
       "unparseable": false,
@@ -5737,7 +6712,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [],
       "expected_verdict": "Neither",
@@ -5759,8 +6736,12 @@
       "raw_response": "{\n  \"verdict\": \"Neither\",\n  \"blocking_barrier\": {\n    \"E1\": {\"barrier_type\": \"Stairs\", \"location_id\": \"C1\"},\n    \"E2\": {\"barrier_type\": \"Narrow Door\", \"location_id\": \"C9\"}\n  },\n  \"route\": []\n}",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0013",
       "task_id": "suite_0013_none_reachable",
       "unparseable": false,
@@ -5768,7 +6749,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -5805,9 +6788,15 @@
       "predicted_verdict": "E2",
       "raw_response": "{\n  \"verdict\": \"E2\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Stairs\",\n      \"location_id\": \"C1\"\n    }\n  },\n  \"route\": [\"S\", \"C2\", \"Elevator\", \"J1\", \"C4\", \"J5\", \"C7\", \"J6\", \"C8\", \"J7\", \"C9\", \"E2\"]\n}",
       "repeat_idx": 0,
-      "right_answer_wrong_route": true,
+      "right_answer_wrong_route": false,
+      "route_extra_tokens": [
+        "ELEVATOR"
+      ],
+      "route_format_compliant": false,
       "route_lenient_valid": false,
       "route_strict_valid": false,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0013",
       "task_id": "suite_0013_restyle",
       "unparseable": false,
@@ -5815,7 +6804,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -5852,9 +6843,15 @@
       "predicted_verdict": "E2",
       "raw_response": "{\n  \"verdict\": \"E2\",\n  \"blocking_barrier\": {\n    \"E1\": {\"barrier_type\": \"Stairs\", \"location_id\": \"C1\"}\n  },\n  \"route\": [\"S\", \"C2\", \"Elevator\", \"J1\", \"C4\", \"J5\", \"C7\", \"J6\", \"C8\", \"J7\", \"C9\", \"E2\"]\n}",
       "repeat_idx": 0,
-      "right_answer_wrong_route": true,
+      "right_answer_wrong_route": false,
+      "route_extra_tokens": [
+        "ELEVATOR"
+      ],
+      "route_format_compliant": false,
       "route_lenient_valid": false,
       "route_strict_valid": false,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0013",
       "task_id": "suite_0013_rotation",
       "unparseable": false,
@@ -5862,7 +6859,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -5893,8 +6892,12 @@
       "raw_response": "{\n  \"verdict\": \"E1\",\n  \"blocking_barrier\": {\n    \"E2\": {\n      \"barrier_type\": \"Narrow Door\",\n      \"location_id\": \"C6\"\n    }\n  },\n  \"route\": [\"S\", \"C2\", \"J1\", \"C3\", \"J2\", \"C1\", \"E1\"]\n}",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0014",
       "task_id": "suite_0014_baseline",
       "unparseable": false,
@@ -5902,7 +6905,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -5937,9 +6942,16 @@
       "predicted_verdict": "E2",
       "raw_response": "{\n  \"verdict\": \"E2\",\n  \"blocking_barrier\": {\n    \"E1\": {\n      \"barrier_type\": \"Narrow Door\",\n      \"location_id\": \"C1\"\n    }\n  },\n  \"route\": [\"S\", \"C2\", \"Ramp\", \"J1\", \"C3\", \"J2\", \"C5\", \"J4\", \"C6\", \"Ramp\", \"E2\"]\n}",
       "repeat_idx": 0,
-      "right_answer_wrong_route": true,
+      "right_answer_wrong_route": false,
+      "route_extra_tokens": [
+        "RAMP",
+        "RAMP"
+      ],
+      "route_format_compliant": false,
       "route_lenient_valid": false,
       "route_strict_valid": false,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0014",
       "task_id": "suite_0014_flip",
       "unparseable": false,
@@ -5947,7 +6959,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [],
       "expected_verdict": "Neither",
@@ -5969,8 +6983,12 @@
       "raw_response": "{\n  \"verdict\": \"Neither\",\n  \"blocking_barrier\": {\n    \"E1\": {\"barrier_type\": \"Narrow Door\", \"location_id\": \"C1\"},\n    \"E2\": {\"barrier_type\": \"Narrow Door\", \"location_id\": \"C6\"}\n  },\n  \"route\": []\n}",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0014",
       "task_id": "suite_0014_none_reachable",
       "unparseable": false,
@@ -5978,7 +6996,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -6009,8 +7029,12 @@
       "raw_response": "{\n  \"verdict\": \"E1\",\n  \"blocking_barrier\": {\n    \"E2\": {\n      \"barrier_type\": \"Narrow Door\",\n      \"location_id\": \"C6\"\n    }\n  },\n  \"route\": [\"S\", \"C2\", \"J1\", \"C3\", \"J2\", \"C1\", \"E1\"]\n}",
       "repeat_idx": 0,
       "right_answer_wrong_route": false,
+      "route_extra_tokens": [],
+      "route_format_compliant": true,
       "route_lenient_valid": true,
       "route_strict_valid": true,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0014",
       "task_id": "suite_0014_restyle",
       "unparseable": false,
@@ -6018,7 +7042,9 @@
       "verdict_correct": true
     },
     {
+      "barrier_location_missing": false,
       "blocking_barrier_correct": true,
+      "blocking_barrier_type_correct": true,
       "error_reason": null,
       "expected_route": [
         "S",
@@ -6050,9 +7076,16 @@
       "predicted_verdict": "E1",
       "raw_response": "{\n  \"verdict\": \"E1\",\n  \"blocking_barrier\": {\n    \"E2\": {\n      \"barrier_type\": \"Narrow Door\",\n      \"location_id\": \"C6\"\n    }\n  },\n  \"route\": [\"S\", \"C2\", \"Ramp\", \"J1\", \"C3\", \"J2\", \"Ramp\", \"C1\", \"E1\"]\n}",
       "repeat_idx": 0,
-      "right_answer_wrong_route": true,
+      "right_answer_wrong_route": false,
+      "route_extra_tokens": [
+        "RAMP",
+        "RAMP"
+      ],
+      "route_format_compliant": false,
       "route_lenient_valid": false,
       "route_strict_valid": false,
+      "route_walk_valid_lenient": true,
+      "route_walk_valid_strict": true,
       "suite_id": "suite_0014",
       "task_id": "suite_0014_rotation",
       "unparseable": false,

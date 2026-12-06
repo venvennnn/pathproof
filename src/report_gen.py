@@ -20,31 +20,37 @@ def _reproducibility_strip(output_dir: Path, tasks: List[TaskSpec]) -> str:
     manifest_path = output_dir / "manifest.json"
     seed = "Unavailable"
     suites = len({task.suite_id for task in tasks})
-    ocr_status = determinism_status = "Unverified"
+    ocr_status = determinism_status = pixel_status = "Unverified"
     if manifest_path.is_file():
         manifest = Manifest.model_validate_json(manifest_path.read_text(encoding="utf-8"))
         seed = str(manifest.seed)
-        if verify_determinism(manifest_path, output_dir)[0]:
-            digest = sha256_file(manifest_path)
-            for check, field, expected in (
-                ("pixel_ocr_check", "tasks_verified", len(tasks)),
-                ("determinism_check", "files_verified", len(manifest.files)),
-            ):
-                path = output_dir / f"{check}.json"
-                if not path.is_file():
-                    continue
-                record = json.loads(path.read_text(encoding="utf-8"))
-                if record.get("manifest_sha256") != digest or not expected or record.get(field) != expected:
-                    continue
-                if check == "pixel_ocr_check":
-                    ocr_status = f"100% Pass ({expected}/{expected})"
-                else:
-                    determinism_status = f"Verified ({expected}/{expected} files)"
+        files_match, _ = verify_determinism(manifest_path, output_dir)
+        pixels_match = files_match or verify_determinism(manifest_path, output_dir, compare_pixels=True)[0]
+        digest = sha256_file(manifest_path)
+        for check in ("pixel_ocr_check", "determinism_check"):
+            path = output_dir / f"{check}.json"
+            if not path.is_file():
+                continue
+            record = json.loads(path.read_text(encoding="utf-8"))
+            if record.get("manifest_sha256") != digest:
+                continue
+            if check == "pixel_ocr_check":
+                count = len(tasks)
+                if pixels_match and count and record.get("tasks_verified") == count:
+                    ocr_status = f"100% Pass ({count}/{count})"
+            else:
+                count = len(manifest.files)
+                if files_match and count and record.get("files_verified") == count:
+                    determinism_status = f"Verified ({count}/{count} files)"
+                png_count = sum(entry.pixel_sha256 is not None for entry in manifest.files)
+                if pixels_match and png_count and record.get("pngs_verified") == png_count:
+                    pixel_status = f"Verified ({png_count}/{png_count} PNGs)"
     return (
         f'<div class="repro-strip"><span><b>Master Seed:</b> {seed}</span>'
         f'<span><b>Total Suites:</b> {suites}</span>'
         f'<span><b>Pixel + OCR Verification:</b> {ocr_status}</span>'
-        f'<span><b>Manifest SHA-256 Determinism:</b> {determinism_status}</span></div>'
+        f'<span><b>File SHA-256 Determinism:</b> {determinism_status}</span>'
+        f'<span><b>Pixel SHA-256 Determinism:</b> {pixel_status}</span></div>'
     )
 
 
@@ -149,6 +155,8 @@ def render_overlay_base64(
         vlm_pts: List[Tuple[int, int]] = []
         missing_ids: List[str] = []
         for nid in grade.predicted_route:
+            if nid in grade.route_extra_tokens:
+                continue
             c_pt = _node_pixel_center(task, nid)
             if c_pt is not None:
                 vlm_pts.append((c_pt[0] + 5, c_pt[1] + 5))
@@ -160,7 +168,7 @@ def render_overlay_base64(
             draw.ellipse([px - 5, py - 5, px + 5, py + 5], fill=(220, 38, 38, 240))
         if missing_ids:
             draw.rectangle([20, 52, 340, 80], fill=(220, 38, 38, 230))
-            draw.text((28, 59), f"Hallucinated IDs: {','.join(missing_ids)}", fill=(255, 255, 255, 255))
+            draw.text((28, 59), f"Unknown IDs: {','.join(missing_ids)}", fill=(255, 255, 255, 255))
 
     # Keep the verified label pixels legible wherever route strokes cross a label.
     if task.render_meta is not None:
@@ -171,6 +179,89 @@ def render_overlay_base64(
     buf = io.BytesIO()
     combined.save(buf, format="PNG")
     return base64.b64encode(buf.getvalue()).decode("ascii")
+
+
+SCORECARD_RATES = (
+    ("Verdict accuracy", "raw_verdict_accuracy"),
+    ("Strict walk validity", "route_walk_strict_accuracy"),
+    ("Lenient walk validity", "route_walk_lenient_accuracy"),
+    ("Strict format + walk accuracy", "route_strict_accuracy"),
+    ("Strict format + lenient walk accuracy", "route_lenient_accuracy"),
+    ("Route format violation rate", "route_format_violation_rate"),
+    ("Barrier type accuracy", "blocking_barrier_type_accuracy"),
+    ("Full barrier accuracy", "blocking_barrier_accuracy"),
+    ("Verdict flip rate", "verdict_flip_rate"),
+    ("Verdict invariance under restyling", "verdict_style_invariance"),
+    ("Verdict invariance under rotation", "verdict_rotation_invariance"),
+    ("False reachability", "false_reachability_rate"),
+    ("Unparseable", "unparseable_rate"),
+    ("Correct verdict with invalid walk", "right_answer_wrong_route_rate"),
+    ("Strict suite pass rate", "strict_suite_pass_rate"),
+    ("Flip variant pass given baseline pass", "flip_variant_pass_given_baseline_pass"),
+    ("Style variant pass given baseline pass", "style_variant_pass_given_baseline_pass"),
+    ("Rotation variant pass given baseline pass", "rotation_variant_pass_given_baseline_pass"),
+    ("Style and rotation variant pass given baseline pass", "style_rotation_variant_pass_given_baseline_pass"),
+)
+
+
+def _format_rate(rate: Dict[str, Any]) -> str:
+    numerator, denominator = rate["numerator"], rate["denominator"]
+    fraction = f"({numerator}/{denominator})"
+    return f"{numerator / denominator:.1%} {fraction}" if denominator else f"Undefined {fraction}"
+
+
+def _render_scorecard(metrics: Dict[str, Any]) -> str:
+    if not metrics:
+        return '<p class="muted">No evaluation results found.</p>'
+    columns = "".join(
+        f"<th>{html.escape(name)}{' (synthetic)' if name == 'demo_baseline' else ''}</th>"
+        for name in metrics
+    )
+    rows = ["<tr><th>Scope</th>" + "".join(
+        f"<td>{m['total_tasks']} tasks, {m['total_suites']} suites</td>" for m in metrics.values()
+    ) + "</tr>"]
+    for label, key in SCORECARD_RATES:
+        cells = []
+        for model in metrics.values():
+            cell = _format_rate(model[key])
+            if key == "blocking_barrier_accuracy":
+                cell += f"<br>{model['barrier_location_missing_count']} tasks with missing location"
+            cells.append(f"<td>{cell}</td>")
+        rows.append(f"<tr><th>{label}</th>{''.join(cells)}</tr>")
+    return f"<table><thead><tr><th>Metric</th>{columns}</tr></thead><tbody>{''.join(rows)}</tbody></table>"
+
+
+def _render_findings(metrics: Dict[str, Any]) -> str:
+    if not metrics:
+        return "<p>No real-model runs were available.</p>"
+    findings = []
+    if len(metrics) >= 2 and all(
+        (m[key]["value"] or 0) >= 0.95
+        for m in metrics.values() for key in ("raw_verdict_accuracy", "route_walk_strict_accuracy")
+    ):
+        findings.append("<p>The current difficulty tier is saturated for these models on verdict accuracy "
+                        "and strict walk validity.</p>")
+        sources = []
+        if any(m["route_format_violation_rate"]["numerator"] for m in metrics.values()):
+            sources.append("route format violations")
+        if any(m["barrier_location_missing_count"] for m in metrics.values()):
+            sources.append("incomplete barrier attribution")
+        if sources:
+            findings.append(f"<p>Remaining strict-score failures include {' and '.join(sources)}.</p>")
+    findings.append("<ul>")
+    for name, model in metrics.items():
+        full = model["blocking_barrier_accuracy"]
+        other = full["denominator"] - full["numerator"] - model["barrier_location_missing_count"]
+        findings.append(
+            f"<li><strong>{html.escape(name)}</strong> scored "
+            f"{_format_rate(model['raw_verdict_accuracy'])} on verdicts and "
+            f"{_format_rate(model['route_walk_strict_accuracy'])} on strict walks. "
+            f"Route format violations were {_format_rate(model['route_format_violation_rate'])}. "
+            f"Barrier locations were missing on {model['barrier_location_missing_count']} tasks "
+            f"with a correct barrier type, with {other} other full-attribution misses.</li>"
+        )
+    findings.append("</ul>")
+    return "".join(findings)
 
 
 def generate_html_report(
@@ -224,32 +315,15 @@ def generate_html_report(
         suites_map.setdefault(t.suite_id, {})[t.variant] = t
 
     # Build HTML fragments
-    show_gauge = bool(metrics_data) and all(m.get("gauge_rr") for m in metrics_data.values())
-    gauge_header = "<th>Gauge R&amp;R (Within / Phrasing)</th>" if show_gauge else ""
-    scorecard_rows = []
-    for m_name, m in sorted(metrics_data.items()):
-        gauge_cell = ""
-        if show_gauge:
-            grr = m["gauge_rr"]
-            gauge_cell = (
-                f"<td>{grr['within_prompt_consistency']*100:.1f}% / "
-                f"{grr['phrasing_invariance']*100:.1f}%</td>"
-            )
-        scorecard_rows.append(
-            f"<tr>"
-            f"<td><strong>{html.escape(m_name)}</strong>{' (synthetic)' if m_name == 'demo_baseline' else ''}</td>"
-            f"<td>{m['total_tasks']} ({m['total_suites']} suites)</td>"
-            f"<td>{m['raw_verdict_accuracy']*100:.1f}%</td>"
-            f"<td>{m['route_strict_accuracy']*100:.1f}%</td>"
-            f"<td>{m['strict_suite_pass_rate']*100:.1f}%</td>"
-            f"<td>{m['counterfactual_flip_rate']*100:.1f}%</td>"
-            f"<td>{m['style_invariance']*100:.1f}% / {m['rotation_invariance']*100:.1f}%</td>"
-            f"<td>{m['false_reachability_rate']*100:.1f}%</td>"
-            f"<td>{m['right_answer_wrong_route_rate']*100:.1f}%</td>"
-            f"<td>{m['unparseable_rate']*100:.1f}%</td>"
-            f"{gauge_cell}"
-            f"</tr>"
-        )
+    real_metrics = {name: m for name, m in sorted(metrics_data.items()) if name != "demo_baseline"}
+    scorecard = _render_scorecard(dict(sorted(metrics_data.items())))
+    findings = _render_findings(real_metrics)
+    gauge_items = [
+        f"<li>{html.escape(name)}: within-prompt {_format_rate(gauge['within_prompt_consistency'])}, "
+        f"phrasing {_format_rate(gauge['phrasing_invariance'])}, route {_format_rate(gauge['route_consistency'])}</li>"
+        for name, model in real_metrics.items() if (gauge := model.get("gauge_rr"))
+    ]
+    gauge_text = f"<ul>{''.join(gauge_items)}</ul>" if gauge_items else "<p>Not run on real models.</p>"
 
     mutation_rows = []
     for mr in mutation_data:
@@ -283,11 +357,17 @@ def generate_html_report(
         (suite_id, primary_model, None)
         for suite_id in sorted(suites_map)[:max_suites_in_inspector]
     ]
-    featured_model = "gpt-6.2-sol"
-    featured_task = "suite_0003_baseline"
-    featured_grade = grades_by_model.get(featured_model, {}).get(featured_task)
-    if featured_grade and featured_grade.right_answer_wrong_route and featured_grade.suite_id in suites_map:
-        inspector_entries.insert(0, (featured_grade.suite_id, featured_model, featured_task))
+    real_grades = [
+        grade for model in sorted(real_metrics) for grade in grades_by_model.get(model, {}).values()
+        if not grade.unparseable and grade.suite_id in suites_map
+    ]
+    featured_grade = next((grade for grade in real_grades if not grade.route_walk_valid_strict), None)
+    feature_note = ""
+    if real_grades and featured_grade is None:
+        feature_note = "<p>No invalid walks were found among parsed real-model responses.</p>"
+        featured_grade = next((grade for grade in real_grades if not grade.route_format_compliant), None)
+    if featured_grade:
+        inspector_entries.insert(0, (featured_grade.suite_id, featured_grade.model_name, featured_grade.task_id))
 
     for suite_id, model, featured in inspector_entries:
         grade_lookup = grades_by_model.get(model, {})
@@ -316,11 +396,14 @@ def generate_html_report(
             elif gr.right_answer_wrong_route:
                 status_html = "<span class='badge warn'>RIGHT ANSWER / WRONG ROUTE</span>"
                 pred_txt = f"{gr.predicted_verdict} | {' -> '.join(gr.predicted_route) or '[]'}"
+            elif gr.route_walk_valid_strict and not gr.route_format_compliant:
+                status_html = "<span class='badge warn'>FORMAT VIOLATION (walk valid)</span>"
+                pred_txt = f"{gr.predicted_verdict} | {' -> '.join(gr.predicted_route) or '[]'}"
             else:
                 status_html = "<span class='badge fail'>FAIL</span>"
                 pred_txt = f"{gr.predicted_verdict} | {' -> '.join(gr.predicted_route) or '[]'}"
 
-            anchor = " id='gpt-route-failure'" if t.task_id == featured else ""
+            anchor = " id='featured-route-example'" if t.task_id == featured else ""
             cols_html.append(
                 f"<div class='variant-card'{anchor}>"
                 f"<div class='variant-title'>{var.value} {status_html}</div>"
@@ -330,7 +413,7 @@ def generate_html_report(
                 f"</div>"
             )
         model_label = f" &mdash; {html.escape(model)}" if model else ""
-        highlight = "Featured route failure &middot; " if featured else ""
+        highlight = "Featured example &middot; " if featured else ""
         suite_cards_html.append(
             f"<div class='suite-box'>"
             f"<h3>{highlight}Suite <code>{html.escape(suite_id)}</code>{model_label}</h3>"
@@ -378,25 +461,11 @@ def generate_html_report(
   {reproducibility_strip}
 
   <h2>1. Model Diagnostic Scorecard</h2>
-  <table>
-    <thead>
-      <tr>
-        <th>Model</th>
-        <th>Scope</th>
-        <th>Raw Verdict Acc</th>
-        <th>Strict Route Acc</th>
-        <th>Strict Suite-Pass</th>
-        <th>Counterfactual Flip</th>
-        <th>Style / Rot Invariance</th>
-        <th>False-Reachability</th>
-        <th>Right-Ans Wrong-Route</th>
-        <th>Unparseable</th>{gauge_header}
-      </tr>
-    </thead>
-    <tbody>
-      {''.join(scorecard_rows) or '<tr><td colspan="11" class="muted">No evaluation results found.</td></tr>'}
-    </tbody>
-  </table>
+  {scorecard}
+  <h3>Gauge R&amp;R</h3>
+  {gauge_text}
+  <h3>Findings</h3>
+  {findings}
 
   <div class="two-col">
     <div>
@@ -409,7 +478,7 @@ def generate_html_report(
       </table>
     </div>
     <div>
-      <h2>3. Automated Legibility Gate (Rejected: {rejection_data.get('total_rejected', 0)})</h2>
+      <h2>3. Automated Legibility Gate ({rejection_data.get('total_rejected', 0)} real candidate variants rejected)</h2>
       <table>
         <thead><tr><th>Suite</th><th>Variant</th><th>Rejection Reasons</th></tr></thead>
         <tbody>{rej_rows}</tbody>
@@ -423,6 +492,7 @@ def generate_html_report(
   </div>
 
   <h2>4. Suite Inspector</h2>
+  {feature_note}
   <div class="legend-bar">
     <span><span class="dot-green"></span><strong>Verified Ground-Truth Route (Green)</strong></span>
     <span><span class="dot-red"></span><strong>VLM Traced Route (Red Dashed)</strong></span>

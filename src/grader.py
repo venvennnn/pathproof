@@ -268,44 +268,38 @@ def score_route(
     return strict_valid, lenient_valid
 
 
-def score_blocking_barrier(
+def score_barrier_details(
     pred_bb: Optional[Dict[str, Any]],
     task: TaskSpec,
-) -> bool:
-    """Check whether predicted blocking_barrier matches ground-truth barriers."""
+) -> Tuple[bool, bool, bool]:
+    """Return full accuracy, type accuracy, and missing-location status."""
     gt_bbs = task.ground_truth.blocking_barriers
     if not gt_bbs:
-        return pred_bb is None or len(pred_bb) == 0
-    if not pred_bb or not isinstance(pred_bb, dict):
-        return False
+        correct = not pred_bb
+        return correct, correct, False
+    if not pred_bb:
+        return False, False, False
 
-    # Case 1: Flat single-barrier dict {"barrier_type": ..., "location_id": ...}
     if "barrier_type" in pred_bb or "location_id" in pred_bb:
-        if len(gt_bbs) != 1:
-            return False
-        gt_only = next(iter(gt_bbs.values()))
-        return (
-            normalize_barrier_type(pred_bb.get("barrier_type")) == gt_only.barrier_type
-            and normalize_id(pred_bb.get("location_id")) == gt_only.location_id
-        )
+        predictions = {next(iter(gt_bbs)): pred_bb} if len(gt_bbs) == 1 else {}
+    else:
+        predictions = {normalize_id(key): value for key, value in pred_bb.items() if isinstance(value, dict)}
 
-    # Case 2: Entrance-keyed dict {"E1": {...}, "E2": {...}}
-    norm_pred: Dict[str, Dict[str, Any]] = {}
-    for k, v in pred_bb.items():
-        nk = normalize_id(k)
-        if isinstance(v, dict):
-            norm_pred[nk] = v
+    full_correct = type_correct = True
+    location_missing = False
+    for entrance, expected in gt_bbs.items():
+        prediction = predictions.get(entrance, {})
+        correct_type = normalize_barrier_type(prediction.get("barrier_type")) == expected.barrier_type
+        location = prediction.get("location_id")
+        type_correct &= correct_type
+        full_correct &= correct_type and normalize_id(location) == expected.location_id
+        location_missing |= correct_type and location is None
+    return full_correct, type_correct, location_missing
 
-    for ent, gt_b in gt_bbs.items():
-        if ent not in norm_pred:
-            return False
-        sub = norm_pred[ent]
-        if (
-            normalize_barrier_type(sub.get("barrier_type")) != gt_b.barrier_type
-            or normalize_id(sub.get("location_id")) != gt_b.location_id
-        ):
-            return False
-    return True
+
+def score_blocking_barrier(pred_bb: Optional[Dict[str, Any]], task: TaskSpec) -> bool:
+    """Check whether the predicted types and locations match."""
+    return score_barrier_details(pred_bb, task)[0]
 
 
 def grade_response(
@@ -339,8 +333,13 @@ def grade_response(
         )
 
     verdict_correct = parsed.verdict == expected_verdict
-    bb_correct = score_blocking_barrier(parsed.blocking_barrier, task)
-    route_strict, route_lenient = score_route(parsed.route, task)
+    bb_correct, bb_type_correct, bb_location_missing = score_barrier_details(parsed.blocking_barrier, task)
+    route_ids, extra_tokens = [], []
+    for token in parsed.route:
+        target = route_ids if re.fullmatch(r"(?:S|[EJC]\d+)", token) else extra_tokens
+        target.append(token)
+    route_strict, route_lenient = score_route(route_ids, task)
+    format_compliant = not extra_tokens
 
     false_reachability = (
         gt.reachable_verdict == VerdictType.NEITHER
@@ -358,8 +357,14 @@ def grade_response(
         unparseable=False,
         verdict_correct=verdict_correct,
         blocking_barrier_correct=bb_correct,
-        route_strict_valid=route_strict,
-        route_lenient_valid=route_lenient,
+        blocking_barrier_type_correct=bb_type_correct,
+        barrier_location_missing=bb_location_missing,
+        route_format_compliant=format_compliant,
+        route_extra_tokens=extra_tokens,
+        route_walk_valid_strict=route_strict,
+        route_walk_valid_lenient=route_lenient,
+        route_strict_valid=format_compliant and route_strict,
+        route_lenient_valid=format_compliant and route_lenient,
         right_answer_wrong_route=right_answer_wrong_route,
         false_reachability=false_reachability,
         predicted_verdict=parsed.verdict,

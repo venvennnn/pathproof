@@ -8,6 +8,8 @@ import subprocess
 from pathlib import Path
 from typing import List, Tuple
 
+from PIL import Image
+
 from src.schema import Manifest, ManifestEntry
 
 DATASET_PATTERNS = (
@@ -26,6 +28,15 @@ def sha256_file(path: Path) -> str:
         for chunk in iter(lambda: f.read(65536), b""):
             h.update(chunk)
     return h.hexdigest()
+
+
+def sha256_pixels(path: Path) -> str:
+    """Hash RGB dimensions and pixels independently of PNG encoding."""
+    with Image.open(path) as image:
+        rgb = image.convert("RGB")
+        digest = hashlib.sha256(f"{rgb.width}x{rgb.height}".encode())
+        digest.update(rgb.tobytes())
+    return digest.hexdigest()
 
 
 def record_dataset_check(output_dir: Path, check: str, **counts: int) -> None:
@@ -72,6 +83,7 @@ def build_manifest(
                 path=rel,
                 sha256=sha256_file(p),
                 size_bytes=p.stat().st_size,
+                pixel_sha256=sha256_pixels(p) if p.suffix == ".png" else None,
             )
         )
     manifest = Manifest(
@@ -92,6 +104,8 @@ def build_manifest(
 def verify_determinism(
     expected_manifest_path: Path,
     regenerated_dir: Path,
+    *,
+    compare_pixels: bool = False,
 ) -> Tuple[bool, List[str]]:
     """Compare every file in regenerated_dir against expected_manifest.json SHA-256 hashes."""
     expected = Manifest.model_validate_json(
@@ -99,17 +113,25 @@ def verify_determinism(
     )
     mismatches: List[str] = []
 
-    expected_map = {e.path: e.sha256 for e in expected.files}
+    expected_map = {entry.path: entry for entry in expected.files}
     regen_files = {
         p.relative_to(regenerated_dir).as_posix(): p
         for p in _collect_dataset_files(regenerated_dir)
     }
 
-    for rel, exp_hash in sorted(expected_map.items()):
+    for rel, entry in sorted(expected_map.items()):
         if rel not in regen_files:
             mismatches.append(f"missing:{rel}")
             continue
-        got_hash = sha256_file(regen_files[rel])
+        if compare_pixels and rel.endswith(".png"):
+            if entry.pixel_sha256 is None:
+                mismatches.append(f"missing_pixel_hash:{rel}")
+                continue
+            exp_hash = entry.pixel_sha256
+            got_hash = sha256_pixels(regen_files[rel])
+        else:
+            exp_hash = entry.sha256
+            got_hash = sha256_file(regen_files[rel])
         if got_hash != exp_hash:
             mismatches.append(f"hash_mismatch:{rel}:expected={exp_hash[:12]}:got={got_hash[:12]}")
 

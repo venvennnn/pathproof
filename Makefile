@@ -1,6 +1,6 @@
 PYTHON ?= python
 SEED ?= 42
-NUM_SUITES ?= 6
+NUM_SUITES ?= 15
 OUTPUT_DIR ?= output
 RUNS_DIR ?= runs
 
