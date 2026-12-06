@@ -208,12 +208,15 @@ def generate_html_report(
 
     # Pick primary model for suite inspector overlays
     primary_model = sorted(metrics_data.keys())[0] if metrics_data else None
-    grade_lookup: Dict[str, GradeResult] = {}
-    if primary_model and primary_model in grades_data:
-        for gd in grades_data[primary_model]:
-            gr = GradeResult.model_validate(gd)
-            if gr.phrasing_id == "default" and gr.repeat_idx == 0:
-                grade_lookup[gr.task_id] = gr
+    grades_by_model = {
+        model: {
+            grade.task_id: grade
+            for row in rows
+            if (grade := GradeResult.model_validate(row)).phrasing_id == "default"
+            and grade.repeat_idx == 0
+        }
+        for model, rows in grades_data.items()
+    }
 
     # Group tasks by suite_id
     suites_map: Dict[str, Dict[VariantType, TaskSpec]] = {}
@@ -221,15 +224,17 @@ def generate_html_report(
         suites_map.setdefault(t.suite_id, {})[t.variant] = t
 
     # Build HTML fragments
+    show_gauge = bool(metrics_data) and all(m.get("gauge_rr") for m in metrics_data.values())
+    gauge_header = "<th>Gauge R&amp;R (Within / Phrasing)</th>" if show_gauge else ""
     scorecard_rows = []
     for m_name, m in sorted(metrics_data.items()):
-        grr = m.get("gauge_rr") or {}
-        grr_txt = (
-            f"{grr.get('within_prompt_consistency', 0.0)*100:.1f}% / "
-            f"{grr.get('phrasing_invariance', 0.0)*100:.1f}%"
-            if grr
-            else "N/A"
-        )
+        gauge_cell = ""
+        if show_gauge:
+            grr = m["gauge_rr"]
+            gauge_cell = (
+                f"<td>{grr['within_prompt_consistency']*100:.1f}% / "
+                f"{grr['phrasing_invariance']*100:.1f}%</td>"
+            )
         scorecard_rows.append(
             f"<tr>"
             f"<td><strong>{html.escape(m_name)}</strong>{' (synthetic)' if m_name == 'demo_baseline' else ''}</td>"
@@ -242,7 +247,7 @@ def generate_html_report(
             f"<td>{m['false_reachability_rate']*100:.1f}%</td>"
             f"<td>{m['right_answer_wrong_route_rate']*100:.1f}%</td>"
             f"<td>{m['unparseable_rate']*100:.1f}%</td>"
-            f"<td>{grr_txt}</td>"
+            f"{gauge_cell}"
             f"</tr>"
         )
 
@@ -274,7 +279,18 @@ def generate_html_report(
         VariantType.RESTYLE,
         VariantType.ROTATION,
     ]
-    for suite_id in sorted(suites_map.keys())[:max_suites_in_inspector]:
+    inspector_entries = [
+        (suite_id, primary_model, None)
+        for suite_id in sorted(suites_map)[:max_suites_in_inspector]
+    ]
+    featured_model = "gpt-6.2-sol"
+    featured_task = "suite_0003_baseline"
+    featured_grade = grades_by_model.get(featured_model, {}).get(featured_task)
+    if featured_grade and featured_grade.right_answer_wrong_route and featured_grade.suite_id in suites_map:
+        inspector_entries.insert(0, (featured_grade.suite_id, featured_model, featured_task))
+
+    for suite_id, model, featured in inspector_entries:
+        grade_lookup = grades_by_model.get(model, {})
         vmap = suites_map[suite_id]
         cols_html: List[str] = []
         for var in variant_order:
@@ -298,23 +314,26 @@ def generate_html_report(
                 status_html = "<span class='badge pass'>STRICT PASS</span>"
                 pred_txt = f"{gr.predicted_verdict} | {' -> '.join(gr.predicted_route) or '[]'}"
             elif gr.right_answer_wrong_route:
-                status_html = "<span class='badge warn'>RIGHT VERDICT / WRONG ROUTE</span>"
+                status_html = "<span class='badge warn'>RIGHT ANSWER / WRONG ROUTE</span>"
                 pred_txt = f"{gr.predicted_verdict} | {' -> '.join(gr.predicted_route) or '[]'}"
             else:
                 status_html = "<span class='badge fail'>FAIL</span>"
                 pred_txt = f"{gr.predicted_verdict} | {' -> '.join(gr.predicted_route) or '[]'}"
 
+            anchor = " id='gpt-route-failure'" if t.task_id == featured else ""
             cols_html.append(
-                f"<div class='variant-card'>"
+                f"<div class='variant-card'{anchor}>"
                 f"<div class='variant-title'>{var.value} {status_html}</div>"
                 f"<img src='data:image/png;base64,{b64}' alt='{html.escape(t.task_id)}'/>"
                 f"<div class='meta'><b>GT:</b> {html.escape(gt_v)} | <code>{html.escape(gt_r)}</code></div>"
                 f"<div class='meta'><b>VLM:</b> <code>{html.escape(pred_txt)}</code></div>"
                 f"</div>"
             )
+        model_label = f" &mdash; {html.escape(model)}" if model else ""
+        highlight = "Featured route failure &middot; " if featured else ""
         suite_cards_html.append(
             f"<div class='suite-box'>"
-            f"<h3>Suite <code>{html.escape(suite_id)}</code> (Seed {next(iter(vmap.values())).seed})</h3>"
+            f"<h3>{highlight}Suite <code>{html.escape(suite_id)}</code>{model_label}</h3>"
             f"<div class='variant-grid'>{''.join(cols_html)}</div>"
             f"</div>"
         )
@@ -358,7 +377,7 @@ def generate_html_report(
   <p class="subtitle">Zero-annotation clinic wheelchair routing benchmark &bull; 3-level anti-shortcut grading &bull; Offline reproducible</p>
   {reproducibility_strip}
 
-  <h2>1. Model Diagnostic Scorecard &amp; Gauge R&amp;R</h2>
+  <h2>1. Model Diagnostic Scorecard</h2>
   <table>
     <thead>
       <tr>
@@ -371,8 +390,7 @@ def generate_html_report(
         <th>Style / Rot Invariance</th>
         <th>False-Reachability</th>
         <th>Right-Ans Wrong-Route</th>
-        <th>Unparseable</th>
-        <th>Gauge R&amp;R (Within / Phrasing)</th>
+        <th>Unparseable</th>{gauge_header}
       </tr>
     </thead>
     <tbody>
@@ -404,7 +422,7 @@ def generate_html_report(
     </div>
   </div>
 
-  <h2>4. Suite Inspector (Showing {min(len(suites_map), max_suites_in_inspector)} of {len(suites_map)} Suites &mdash; Model: {html.escape(primary_model or 'N/A')})</h2>
+  <h2>4. Suite Inspector</h2>
   <div class="legend-bar">
     <span><span class="dot-green"></span><strong>Verified Ground-Truth Route (Green)</strong></span>
     <span><span class="dot-red"></span><strong>VLM Traced Route (Red Dashed)</strong></span>

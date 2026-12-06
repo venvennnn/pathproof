@@ -86,5 +86,9 @@ python cli.py eval --live --adapter gemini --model gemini-2.5-flash --gauge-rr
 
 ```bash
 docker build -t pathproof .
-docker run --rm pathproof
+docker run --rm --network none pathproof
 ```
+
+The container reproduces the 15-suite report from the bundled response caches.
+If your build network uses a private CA, pass its trusted CA bundle with
+`docker build --secret id=pip_ca,src=/path/to/ca-bundle.pem -t pathproof .`.
