@@ -52,24 +52,20 @@ def _closest_class(
 
 def _ocr_read_label(
     img: Image.Image,
-    cell_bbox: Tuple[int, int, int, int],
+    label_bbox: Tuple[int, int, int, int],
     dark_bg: bool,
 ) -> str:
-    """Crop the label cell interior (excluding grid borders) and run Tesseract OCR."""
-    x0, y0, x1, y1 = cell_bbox
-    # Crop inside the 3px border of start/entrance/corridor cells
-    crop = img.crop((x0 + 4, y0 + 4, x1 - 4, y1 - 4)).convert("L")
+    """Read a single line of text from the rendered label pixels."""
+    crop = img.crop(label_bbox).convert("L")
     if dark_bg:
         crop = ImageOps.invert(crop)
-    # Threshold to crisp black text on pure white background
-    crop = crop.point(lambda p: 255 if p > 145 else 0)
-    # Upscale 3x and pad with white quiet zone for reliable single-word PSM 8 recognition
-    w, h = crop.size
-    crop = crop.resize((w * 3, h * 3), Image.Resampling.NEAREST)
-    crop = ImageOps.expand(crop, border=20, fill=255)
+    # Preserve antialiased strokes while normalizing the background across styles.
+    crop = ImageOps.autocontrast(crop)
+    crop = crop.resize((crop.width * 2, crop.height * 2), Image.Resampling.BICUBIC)
+    crop = ImageOps.expand(crop, border=16, fill=255)
     raw = pytesseract.image_to_string(
         crop,
-        config="--psm 8 -c tessedit_char_whitelist=0123456789JCES",
+        config="--psm 7 -c tessedit_char_whitelist=0123456789JCES",
     )
     return "".join(ch for ch in raw.strip() if ch.isalnum())
 
@@ -318,6 +314,9 @@ def verify_task_from_pixels(
         if pm is None:
             raise VerificationError(f"{task.task_id}: missing cell mapping for label {nid}")
         x0, y0, x1, y1 = pm.bbox
+        lx0, ly0, lx1, ly1 = rm.label_boxes[nid].bbox
+        if run_ocr and not (x0 <= lx0 < lx1 <= x1 and y0 <= ly0 < ly1 <= y1):
+            raise VerificationError(f"{task.task_id}: OCR label box for {nid} is outside its cell")
         crop_bytes = img.crop((x0 + 6, y0 + 6, x1 - 6, y1 - 6)).tobytes()
         if crop_bytes in seen_crop_hashes:
             raise VerificationError(
@@ -330,10 +329,7 @@ def verify_task_from_pixels(
         dark_bg = rm.style.value == "cad"
         seen_texts: Dict[str, str] = {}
         for nid, lb in rm.label_boxes.items():
-            pm = node_to_pm.get(nid)
-            if pm is None:
-                raise VerificationError(f"{task.task_id}: missing cell mapping for label {nid}")
-            ocr_txt = _ocr_read_label(img, pm.bbox, dark_bg=dark_bg)
+            ocr_txt = _ocr_read_label(img, lb.bbox, dark_bg=dark_bg)
             ocr_results[nid] = ocr_txt
             if ocr_txt != lb.text:
                 raise VerificationError(
