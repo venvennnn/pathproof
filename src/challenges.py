@@ -356,12 +356,12 @@ def generate_advanced(output_dir: Path) -> None:
 @challenge.command("generate-tracing")
 @click.option("--output-dir", type=Path, default=Path("output-tracing"))
 def generate_tracing(output_dir: Path) -> None:
-    """Generate and pixel-verify five maps per tracing mechanic."""
+    """Generate and pixel-verify 15 serpentine and five wayfinding maps."""
     maps = output_dir / "images"
     maps.mkdir(parents=True, exist_ok=True)
     tasks = []
     for mechanic in tracing_challenges.TYPES:
-        for index in range(5):
+        for index in range(15 if mechanic == "serpentine" else 5):
             task_id = f"{mechanic}_{index:02}"
             path = maps / f"{task_id}.png"
             try:

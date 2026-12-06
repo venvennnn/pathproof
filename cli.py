@@ -255,9 +255,12 @@ def eval_cmd(
 
 @cli.command()
 @click.option("--output-dir", type=Path, default=Path("output"), show_default=True)
-def report(output_dir: Path) -> None:
+@click.option("--tracing-dir", type=Path, help="Include scores and an image from this tracing dataset.")
+def report(output_dir: Path, tracing_dir: Optional[Path]) -> None:
     """Generate static HTML diagnostic report with green vs red route overlays."""
-    out = generate_html_report(output_dir)
+    if tracing_dir is None and output_dir == Path("output"):
+        tracing_dir = Path("output-tracing")
+    out = generate_html_report(output_dir, tracing_dir=tracing_dir)
     click.echo(f"Generated static HTML report: {out}")
 
 

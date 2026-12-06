@@ -39,3 +39,38 @@ def test_wayfinding_counts_wrong_exits_and_barriers_independently():
     graded = grade(task, json.dumps(response))
     assert graded["format_compliant"]
     assert graded["line_exits_correct"] == graded["line_barriers_correct"] == 6
+
+
+def test_report_embeds_example_and_excludes_incomplete_tracing_scores(tmp_path):
+    import base64
+
+    from src.manifest import sha256_pixels
+    from src.report_gen import _render_serpentine
+
+    image = Image.new("RGB", (3, 2), "white")
+    sample = tmp_path / "serpentine_00.png"
+    image.save(sample)
+    tasks = [{
+        "id": f"serpentine_{index:02}", "mechanic": "serpentine", "image": sample.name,
+        "pixel_sha256": sha256_pixels(sample), "expected_exit": "E2",
+        "expected_checkpoints": ["blue", "orange"],
+    } for index in range(2)]
+    (tmp_path / "tasks.json").write_text(json.dumps(tasks))
+    results = tmp_path / "results"
+    results.mkdir()
+
+    def score(name, n):
+        (results / f"{name}.json").write_text(json.dumps({
+            "model": name,
+            "metrics": {"serpentine": {
+                "tasks": n, "verdict_correct": n, "checkpoint_correct": 1, "strict_pass": 1,
+            }},
+            "grades": tasks[:n],
+        }))
+
+    score("partial-model", 1)
+    score("complete-model", 2)
+    rendered = _render_serpentine(tmp_path)
+    assert "partial-model" not in rendered
+    assert "complete-model" in rendered and "1/2 (50.0%)" in rendered
+    assert base64.b64encode(sample.read_bytes()).decode() in rendered

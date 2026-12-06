@@ -93,6 +93,187 @@
       "walk_valid": false
     },
     {
+      "checkpoint_correct": false,
+      "format_compliant": true,
+      "id": "serpentine_05",
+      "mechanic": "serpentine",
+      "predicted_checkpoints": [
+        "green",
+        "red",
+        "teal",
+        "red",
+        "purple",
+        "purple",
+        "blue",
+        "green",
+        "blue",
+        "purple"
+      ],
+      "predicted_exit": "E1",
+      "verdict_correct": false,
+      "walk_valid": false
+    },
+    {
+      "checkpoint_correct": false,
+      "format_compliant": true,
+      "id": "serpentine_06",
+      "mechanic": "serpentine",
+      "predicted_checkpoints": [
+        "orange",
+        "red",
+        "blue",
+        "green",
+        "red",
+        "purple"
+      ],
+      "predicted_exit": "E4",
+      "verdict_correct": true,
+      "walk_valid": false
+    },
+    {
+      "checkpoint_correct": false,
+      "format_compliant": true,
+      "id": "serpentine_07",
+      "mechanic": "serpentine",
+      "predicted_checkpoints": [
+        "red",
+        "blue",
+        "purple",
+        "green",
+        "orange"
+      ],
+      "predicted_exit": "E3",
+      "verdict_correct": false,
+      "walk_valid": false
+    },
+    {
+      "checkpoint_correct": false,
+      "format_compliant": true,
+      "id": "serpentine_08",
+      "mechanic": "serpentine",
+      "predicted_checkpoints": [
+        "blue",
+        "red",
+        "green",
+        "blue",
+        "teal",
+        "green",
+        "green",
+        "teal",
+        "teal"
+      ],
+      "predicted_exit": "E3",
+      "verdict_correct": false,
+      "walk_valid": false
+    },
+    {
+      "checkpoint_correct": false,
+      "format_compliant": true,
+      "id": "serpentine_09",
+      "mechanic": "serpentine",
+      "predicted_checkpoints": [
+        "teal",
+        "purple",
+        "purple",
+        "green",
+        "blue"
+      ],
+      "predicted_exit": "E2",
+      "verdict_correct": false,
+      "walk_valid": false
+    },
+    {
+      "checkpoint_correct": false,
+      "format_compliant": true,
+      "id": "serpentine_10",
+      "mechanic": "serpentine",
+      "predicted_checkpoints": [
+        "teal",
+        "orange",
+        "green",
+        "purple",
+        "green",
+        "red",
+        "orange",
+        "red",
+        "blue"
+      ],
+      "predicted_exit": "E1",
+      "verdict_correct": false,
+      "walk_valid": false
+    },
+    {
+      "checkpoint_correct": false,
+      "format_compliant": true,
+      "id": "serpentine_11",
+      "mechanic": "serpentine",
+      "predicted_checkpoints": [
+        "teal",
+        "purple",
+        "red",
+        "red",
+        "green",
+        "orange",
+        "red",
+        "blue",
+        "teal",
+        "green"
+      ],
+      "predicted_exit": "E4",
+      "verdict_correct": false,
+      "walk_valid": false
+    },
+    {
+      "checkpoint_correct": false,
+      "format_compliant": true,
+      "id": "serpentine_12",
+      "mechanic": "serpentine",
+      "predicted_checkpoints": [
+        "red",
+        "purple",
+        "orange",
+        "blue",
+        "red"
+      ],
+      "predicted_exit": "E4",
+      "verdict_correct": false,
+      "walk_valid": false
+    },
+    {
+      "checkpoint_correct": false,
+      "format_compliant": true,
+      "id": "serpentine_13",
+      "mechanic": "serpentine",
+      "predicted_checkpoints": [
+        "red",
+        "orange",
+        "red",
+        "red",
+        "blue",
+        "red"
+      ],
+      "predicted_exit": "E5",
+      "verdict_correct": false,
+      "walk_valid": false
+    },
+    {
+      "checkpoint_correct": false,
+      "format_compliant": true,
+      "id": "serpentine_14",
+      "mechanic": "serpentine",
+      "predicted_checkpoints": [
+        "orange",
+        "green",
+        "purple",
+        "orange",
+        "red",
+        "teal"
+      ],
+      "predicted_exit": "E5",
+      "verdict_correct": false,
+      "walk_valid": false
+    },
+    {
       "barrier_correct": true,
       "format_compliant": true,
       "id": "wayfinding_00",
@@ -301,10 +482,10 @@
   "metrics": {
     "serpentine": {
       "checkpoint_correct": 0,
-      "format_compliant": 5,
+      "format_compliant": 15,
       "strict_pass": 0,
-      "tasks": 5,
-      "verdict_correct": 3,
+      "tasks": 15,
+      "verdict_correct": 4,
       "walk_valid": 0
     },
     "wayfinding": {

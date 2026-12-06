@@ -81,6 +81,167 @@
       "walk_valid": true
     },
     {
+      "checkpoint_correct": false,
+      "format_compliant": true,
+      "id": "serpentine_05",
+      "mechanic": "serpentine",
+      "predicted_checkpoints": [
+        "red",
+        "green",
+        "purple",
+        "blue",
+        "orange"
+      ],
+      "predicted_exit": "E5",
+      "verdict_correct": false,
+      "walk_valid": false
+    },
+    {
+      "checkpoint_correct": true,
+      "format_compliant": true,
+      "id": "serpentine_06",
+      "mechanic": "serpentine",
+      "predicted_checkpoints": [
+        "teal",
+        "orange",
+        "red",
+        "green",
+        "blue"
+      ],
+      "predicted_exit": "E4",
+      "verdict_correct": true,
+      "walk_valid": true
+    },
+    {
+      "checkpoint_correct": true,
+      "format_compliant": true,
+      "id": "serpentine_07",
+      "mechanic": "serpentine",
+      "predicted_checkpoints": [
+        "green",
+        "purple",
+        "blue",
+        "teal",
+        "orange"
+      ],
+      "predicted_exit": "E4",
+      "verdict_correct": true,
+      "walk_valid": true
+    },
+    {
+      "checkpoint_correct": true,
+      "format_compliant": true,
+      "id": "serpentine_08",
+      "mechanic": "serpentine",
+      "predicted_checkpoints": [
+        "blue",
+        "red",
+        "orange",
+        "purple",
+        "teal"
+      ],
+      "predicted_exit": "E5",
+      "verdict_correct": true,
+      "walk_valid": true
+    },
+    {
+      "checkpoint_correct": true,
+      "format_compliant": true,
+      "id": "serpentine_09",
+      "mechanic": "serpentine",
+      "predicted_checkpoints": [
+        "blue",
+        "orange",
+        "red",
+        "purple",
+        "green"
+      ],
+      "predicted_exit": "E3",
+      "verdict_correct": true,
+      "walk_valid": true
+    },
+    {
+      "checkpoint_correct": true,
+      "format_compliant": true,
+      "id": "serpentine_10",
+      "mechanic": "serpentine",
+      "predicted_checkpoints": [
+        "orange",
+        "green",
+        "purple",
+        "teal",
+        "red"
+      ],
+      "predicted_exit": "E5",
+      "verdict_correct": true,
+      "walk_valid": true
+    },
+    {
+      "checkpoint_correct": true,
+      "format_compliant": true,
+      "id": "serpentine_11",
+      "mechanic": "serpentine",
+      "predicted_checkpoints": [
+        "teal",
+        "red",
+        "orange",
+        "blue",
+        "green"
+      ],
+      "predicted_exit": "E2",
+      "verdict_correct": true,
+      "walk_valid": true
+    },
+    {
+      "checkpoint_correct": true,
+      "format_compliant": true,
+      "id": "serpentine_12",
+      "mechanic": "serpentine",
+      "predicted_checkpoints": [
+        "red",
+        "green",
+        "purple",
+        "blue",
+        "orange"
+      ],
+      "predicted_exit": "E1",
+      "verdict_correct": true,
+      "walk_valid": true
+    },
+    {
+      "checkpoint_correct": false,
+      "format_compliant": true,
+      "id": "serpentine_13",
+      "mechanic": "serpentine",
+      "predicted_checkpoints": [
+        "blue",
+        "purple",
+        "red",
+        "green",
+        "orange",
+        "blue"
+      ],
+      "predicted_exit": "E2",
+      "verdict_correct": false,
+      "walk_valid": false
+    },
+    {
+      "checkpoint_correct": true,
+      "format_compliant": true,
+      "id": "serpentine_14",
+      "mechanic": "serpentine",
+      "predicted_checkpoints": [
+        "red",
+        "green",
+        "teal",
+        "blue",
+        "purple"
+      ],
+      "predicted_exit": "E1",
+      "verdict_correct": true,
+      "walk_valid": true
+    },
+    {
       "barrier_correct": true,
       "format_compliant": true,
       "id": "wayfinding_00",
@@ -288,12 +449,12 @@
   ],
   "metrics": {
     "serpentine": {
-      "checkpoint_correct": 5,
-      "format_compliant": 5,
-      "strict_pass": 5,
-      "tasks": 5,
-      "verdict_correct": 5,
-      "walk_valid": 5
+      "checkpoint_correct": 13,
+      "format_compliant": 15,
+      "strict_pass": 13,
+      "tasks": 15,
+      "verdict_correct": 13,
+      "walk_valid": 13
     },
     "wayfinding": {
       "barrier_correct": 5,

@@ -113,7 +113,7 @@ docker build -t pathproof .
 docker run --rm --network none pathproof
 ```
 
-The container reproduces the 15-suite report from the bundled response caches.
+The container regrades the bundled tracing caches, then regenerates the 15-suite main report with the embedded serpentine scorecard and map.
 If your build network uses a private CA, pass its trusted CA bundle with
 `docker build --secret id=pip_ca,src=/path/to/ca-bundle.pem -t pathproof .`.
 
@@ -185,7 +185,7 @@ See [advanced challenge results](output-advanced/comparison.md).
 
 ### Unlabeled tracing challenges
 
-Five serpentine maps use 12 hairpins, five tightly packed corridors, and
+15 serpentine maps use 12 hairpins, five tightly packed corridors, and
 colored dots as the only intermediate markers. A four-neighbor raster walk
 checks that S reaches exactly one labeled exit and recovers the dot order.
 

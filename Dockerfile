@@ -18,4 +18,4 @@ RUN --mount=type=secret,id=pip_ca \
 
 COPY . .
 
-CMD ["make", "reproduce", "NUM_SUITES=15"]
+CMD ["make", "reproduce-tracing", "reproduce", "NUM_SUITES=15"]

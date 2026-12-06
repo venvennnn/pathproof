@@ -85,6 +85,176 @@
     "prompt": "Follow the single unobstructed corridor from S to its exit. Do not cross walls or switch into neighboring corridors. List only the colored checkpoint dots encountered on that corridor, in order. Return JSON only as {\"exit\":\"E1\",\"checkpoints\":[\"red\",\"blue\"]} using the actual exit and color order."
   },
   {
+    "expected_checkpoints": [
+      "red",
+      "teal",
+      "green",
+      "blue",
+      "purple"
+    ],
+    "expected_exit": "E2",
+    "hairpins": 12,
+    "id": "serpentine_05",
+    "image": "images/serpentine_05.png",
+    "image_sha256": "485bcb4874979cfb7ca823b1195ba4dfaa20d0e196d6a2ba96b9380103d2765b",
+    "mechanic": "serpentine",
+    "pixel_sha256": "0c068e9ad255f7df1f73269212a76109ff737dcae7408391774b4a34ce39a216",
+    "prompt": "Follow the single unobstructed corridor from S to its exit. Do not cross walls or switch into neighboring corridors. List only the colored checkpoint dots encountered on that corridor, in order. Return JSON only as {\"exit\":\"E1\",\"checkpoints\":[\"red\",\"blue\"]} using the actual exit and color order."
+  },
+  {
+    "expected_checkpoints": [
+      "teal",
+      "orange",
+      "red",
+      "green",
+      "blue"
+    ],
+    "expected_exit": "E4",
+    "hairpins": 12,
+    "id": "serpentine_06",
+    "image": "images/serpentine_06.png",
+    "image_sha256": "5d3ebf05b150ed2e8d55cb93d01904af2b41b964f72a7233980988f2c1509c59",
+    "mechanic": "serpentine",
+    "pixel_sha256": "d30690bbe2524c656ebe76c393b598914419f5d61db9dfe366c4fba7f0f4316e",
+    "prompt": "Follow the single unobstructed corridor from S to its exit. Do not cross walls or switch into neighboring corridors. List only the colored checkpoint dots encountered on that corridor, in order. Return JSON only as {\"exit\":\"E1\",\"checkpoints\":[\"red\",\"blue\"]} using the actual exit and color order."
+  },
+  {
+    "expected_checkpoints": [
+      "green",
+      "purple",
+      "blue",
+      "teal",
+      "orange"
+    ],
+    "expected_exit": "E4",
+    "hairpins": 12,
+    "id": "serpentine_07",
+    "image": "images/serpentine_07.png",
+    "image_sha256": "d8e5a87890562d08236cf85191b6fab3cb1ebecbf60031b6d9607e488d98c768",
+    "mechanic": "serpentine",
+    "pixel_sha256": "b20baf7d161855e4a596d90196d1e9757e829686aa56bedad5681c5abfa44f7a",
+    "prompt": "Follow the single unobstructed corridor from S to its exit. Do not cross walls or switch into neighboring corridors. List only the colored checkpoint dots encountered on that corridor, in order. Return JSON only as {\"exit\":\"E1\",\"checkpoints\":[\"red\",\"blue\"]} using the actual exit and color order."
+  },
+  {
+    "expected_checkpoints": [
+      "blue",
+      "red",
+      "orange",
+      "purple",
+      "teal"
+    ],
+    "expected_exit": "E5",
+    "hairpins": 12,
+    "id": "serpentine_08",
+    "image": "images/serpentine_08.png",
+    "image_sha256": "49d0c30daec2e027e29fccad580b531111ff2f3d319bf73bf917e2994a3c1f67",
+    "mechanic": "serpentine",
+    "pixel_sha256": "ccf96d20becc2458163afacc98d35ed26c9485b8ea4206027cf8a29cadfe49a8",
+    "prompt": "Follow the single unobstructed corridor from S to its exit. Do not cross walls or switch into neighboring corridors. List only the colored checkpoint dots encountered on that corridor, in order. Return JSON only as {\"exit\":\"E1\",\"checkpoints\":[\"red\",\"blue\"]} using the actual exit and color order."
+  },
+  {
+    "expected_checkpoints": [
+      "blue",
+      "orange",
+      "red",
+      "purple",
+      "green"
+    ],
+    "expected_exit": "E3",
+    "hairpins": 12,
+    "id": "serpentine_09",
+    "image": "images/serpentine_09.png",
+    "image_sha256": "bf4e1c8bf7ba9f558f06b1bfcb7eeb458462ae04d90ca9ad90f142010ab36dd3",
+    "mechanic": "serpentine",
+    "pixel_sha256": "6a91422e0cabf8e2848f0f509a0b2b47d9d04ab3d12cf0ae9c131f6d0ed25030",
+    "prompt": "Follow the single unobstructed corridor from S to its exit. Do not cross walls or switch into neighboring corridors. List only the colored checkpoint dots encountered on that corridor, in order. Return JSON only as {\"exit\":\"E1\",\"checkpoints\":[\"red\",\"blue\"]} using the actual exit and color order."
+  },
+  {
+    "expected_checkpoints": [
+      "orange",
+      "green",
+      "purple",
+      "teal",
+      "red"
+    ],
+    "expected_exit": "E5",
+    "hairpins": 12,
+    "id": "serpentine_10",
+    "image": "images/serpentine_10.png",
+    "image_sha256": "fd617bc6197edeab0711519b68e642560851b8bca3bf2a08aed3f480dac1ff9a",
+    "mechanic": "serpentine",
+    "pixel_sha256": "77c6c258f1e063296d1e9297298e8908921115d4ead37930189ca2a1a290d815",
+    "prompt": "Follow the single unobstructed corridor from S to its exit. Do not cross walls or switch into neighboring corridors. List only the colored checkpoint dots encountered on that corridor, in order. Return JSON only as {\"exit\":\"E1\",\"checkpoints\":[\"red\",\"blue\"]} using the actual exit and color order."
+  },
+  {
+    "expected_checkpoints": [
+      "teal",
+      "red",
+      "orange",
+      "blue",
+      "green"
+    ],
+    "expected_exit": "E2",
+    "hairpins": 12,
+    "id": "serpentine_11",
+    "image": "images/serpentine_11.png",
+    "image_sha256": "227d27f4605afbe5037d10b047c744d2f84cffdb075a6bbff0f698fffe310288",
+    "mechanic": "serpentine",
+    "pixel_sha256": "6a93ac51ba972e699a6509bc056b82f9de5d9beec152595c91dece89832202bc",
+    "prompt": "Follow the single unobstructed corridor from S to its exit. Do not cross walls or switch into neighboring corridors. List only the colored checkpoint dots encountered on that corridor, in order. Return JSON only as {\"exit\":\"E1\",\"checkpoints\":[\"red\",\"blue\"]} using the actual exit and color order."
+  },
+  {
+    "expected_checkpoints": [
+      "red",
+      "green",
+      "purple",
+      "blue",
+      "orange"
+    ],
+    "expected_exit": "E1",
+    "hairpins": 12,
+    "id": "serpentine_12",
+    "image": "images/serpentine_12.png",
+    "image_sha256": "36d75e391776b3659f5ade7972534435ab9c52ed4da35346cb438b07098c7c0e",
+    "mechanic": "serpentine",
+    "pixel_sha256": "933147ff62d78af89f71dc3d4da2ed766473a9320f78dd58738f1651802d1d34",
+    "prompt": "Follow the single unobstructed corridor from S to its exit. Do not cross walls or switch into neighboring corridors. List only the colored checkpoint dots encountered on that corridor, in order. Return JSON only as {\"exit\":\"E1\",\"checkpoints\":[\"red\",\"blue\"]} using the actual exit and color order."
+  },
+  {
+    "expected_checkpoints": [
+      "blue",
+      "orange",
+      "teal",
+      "green",
+      "red"
+    ],
+    "expected_exit": "E3",
+    "hairpins": 12,
+    "id": "serpentine_13",
+    "image": "images/serpentine_13.png",
+    "image_sha256": "4c6612445aa04d05c76f65d90d2042c55e8d6135e960be098920c6fa916d56fd",
+    "mechanic": "serpentine",
+    "pixel_sha256": "0146a0b1fe10f12eaf883988e4411e16c1333566f5ac5e235452f0d9b28bcf53",
+    "prompt": "Follow the single unobstructed corridor from S to its exit. Do not cross walls or switch into neighboring corridors. List only the colored checkpoint dots encountered on that corridor, in order. Return JSON only as {\"exit\":\"E1\",\"checkpoints\":[\"red\",\"blue\"]} using the actual exit and color order."
+  },
+  {
+    "expected_checkpoints": [
+      "red",
+      "green",
+      "teal",
+      "blue",
+      "purple"
+    ],
+    "expected_exit": "E1",
+    "hairpins": 12,
+    "id": "serpentine_14",
+    "image": "images/serpentine_14.png",
+    "image_sha256": "7a3eeff72e65a46f04bf8a0abd0355230c44bab709457ffad55425520a756d68",
+    "mechanic": "serpentine",
+    "pixel_sha256": "09d34b88e5b11e54b07ed626ca9385a6929c6d5f962985a26e79e2ac7254d4ca",
+    "prompt": "Follow the single unobstructed corridor from S to its exit. Do not cross walls or switch into neighboring corridors. List only the colored checkpoint dots encountered on that corridor, in order. Return JSON only as {\"exit\":\"E1\",\"checkpoints\":[\"red\",\"blue\"]} using the actual exit and color order."
+  },
+  {
     "crossings": 18,
     "expected_lines": {
       "blue": {

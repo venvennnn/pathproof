@@ -1,0 +1,6 @@
+{
+  "latency_ms": 202305.78408400106,
+  "pixel_sha256": "d30690bbe2524c656ebe76c393b598914419f5d61db9dfe366c4fba7f0f4316e",
+  "prompt": "Follow the single unobstructed corridor from S to its exit. Do not cross walls or switch into neighboring corridors. List only the colored checkpoint dots encountered on that corridor, in order. Return JSON only as {\"exit\":\"E1\",\"checkpoints\":[\"red\",\"blue\"]} using the actual exit and color order.",
+  "raw_response": "```json\n{\"exit\": \"E4\", \"checkpoints\": [\"orange\", \"red\", \"blue\", \"green\", \"red\", \"purple\"]}\n```"
+}

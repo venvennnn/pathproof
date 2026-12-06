@@ -12,7 +12,7 @@ from typing import Any, Dict, List, Optional, Tuple
 from PIL import Image, ImageDraw
 
 from src.legibility_gate import check_task_legibility
-from src.manifest import sha256_file, verify_determinism
+from src.manifest import sha256_file, sha256_pixels, verify_determinism
 from src.schema import GradeResult, Manifest, TaskSpec, VariantType
 
 
@@ -267,9 +267,64 @@ def _render_findings(metrics: Dict[str, Any]) -> str:
     return "".join(findings)
 
 
+def _render_serpentine(tracing_dir: Path | None) -> str:
+    if tracing_dir is None or not (tracing_dir / "tasks.json").is_file():
+        return ""
+    tasks = {
+        task["id"]: task
+        for task in json.loads((tracing_dir / "tasks.json").read_text(encoding="utf-8"))
+        if task["mechanic"] == "serpentine"
+    }
+    if not tasks:
+        return ""
+    keys = ("verdict_correct", "checkpoint_correct", "strict_pass")
+    rows = []
+    for path in sorted((tracing_dir / "results").glob("*.json")):
+        result = json.loads(path.read_text(encoding="utf-8"))
+        grades = [g for g in result["grades"] if g["mechanic"] == "serpentine"]
+        metrics = result["metrics"].get("serpentine", {})
+        if (
+            len(grades) != len(tasks)
+            or {g["id"] for g in grades} != tasks.keys()
+            or metrics.get("tasks") != len(tasks)
+        ):
+            continue
+        cells = "".join(
+            f"<td>{metrics[key]}/{len(tasks)} ({metrics[key] / len(tasks):.1%})</td>"
+            for key in keys
+        )
+        rows.append(f"<tr><th scope='row'>{html.escape(result['model'])}</th>{cells}</tr>")
+    if not rows:
+        return '<h2 id="serpentine">Serpentine tracing</h2><p>No complete scores for this task set.</p>'
+
+    example = tasks.get("serpentine_00")
+    figure = ""
+    if example:
+        image_path = tracing_dir / example["image"]
+        if sha256_pixels(image_path) != example["pixel_sha256"]:
+            raise ValueError("The serpentine report example differs from the verified image")
+        image = base64.b64encode(image_path.read_bytes()).decode("ascii")
+        dots = html.escape(" → ".join(example["expected_checkpoints"]))
+        exit_name = html.escape(example["expected_exit"])
+        figure = (
+            f"<figure class='serpentine-example'><img src='data:image/png;base64,{image}' "
+            "alt='serpentine_00, unlabeled corridors with checkpoint dots'/>"
+            f"<figcaption><code>serpentine_00</code> &middot; Verified exit <b>{exit_name}</b> "
+            f"&middot; Checkpoints <b>{dots}</b></figcaption></figure>"
+        )
+    return (
+        '<h2 id="serpentine">Serpentine tracing</h2>'
+        f"<p>{len(tasks)} maps with 12 hairpins and no intermediate route labels. A strict pass requires "
+        "the correct exit and exact checkpoint order in the requested format.</p>"
+        "<table><thead><tr><th>Model</th><th>Correct exit</th><th>Exact checkpoint order</th>"
+        f"<th>Strict passes</th></tr></thead><tbody>{''.join(rows)}</tbody></table>{figure}"
+    )
+
+
 def generate_html_report(
     output_dir: Path,
     max_suites_in_inspector: int = 4,
+    tracing_dir: Path | None = None,
 ) -> Path:
     """Build static minimalist HTML report at output/report.html with zero CDN dependencies."""
     metrics_data: Dict[str, Any] = {}
@@ -451,6 +506,9 @@ def generate_html_report(
   .variant-card {{ border: 1px solid #e2e8f0; border-radius: 6px; padding: 8px; background: #ffffff; }}
   .variant-title {{ font-size: 12px; font-weight: 700; margin-bottom: 6px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 4px; }}
   .variant-card img {{ width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 4px; }}
+  .serpentine-example {{ margin: 0; }}
+  .serpentine-example img {{ display: block; max-width: 100%; height: auto; }}
+  .serpentine-example figcaption {{ margin-top: 6px; }}
   .meta {{ font-size: 11px; margin-top: 5px; word-break: break-word; }}
   .legend-bar {{ display: flex; gap: 18px; font-size: 13px; margin-bottom: 14px; padding: 8px 12px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 6px; }}
   .dot-green {{ display: inline-block; width: 12px; height: 12px; background: #16a34a; border-radius: 2px; margin-right: 5px; vertical-align: middle; }}
@@ -469,6 +527,7 @@ def generate_html_report(
   {gauge_text}
   <h3>Findings</h3>
   {findings}
+  {_render_serpentine(tracing_dir)}
 
   <div class="two-col">
     <div>
