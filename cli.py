@@ -14,7 +14,7 @@ import click
 from src.eval_runner import load_tasks_from_dir, run_evaluation
 from src.generator import generate_suite
 from src.legibility_gate import check_task_legibility, save_rejection_log
-from src.manifest import build_manifest, verify_determinism
+from src.manifest import build_manifest, record_dataset_check, verify_determinism
 from src.pixel_verify import VerificationError, verify_task_from_pixels
 from src.renderer import render_task_png
 from src.report_gen import generate_html_report
@@ -137,6 +137,7 @@ def generate(seed: int, num_suites: int, output_dir: Path) -> None:
 )
 def verify(output_dir: Path, ocr: Optional[bool]) -> None:
     """Verify every generated PNG via pixel read-back + Tesseract OCR + networkx re-solve."""
+    (output_dir / "pixel_ocr_check.json").unlink(missing_ok=True)
     tasks = load_tasks_from_dir(output_dir / "tasks")
     if not tasks:
         raise click.ClickException(f"No tasks found under {output_dir / 'tasks'}")
@@ -159,7 +160,9 @@ def verify(output_dir: Path, ocr: Optional[bool]) -> None:
             click.echo(f"FAIL: {f}", err=True)
         sys.exit(1)
 
-    ocr_note = "with Tesseract OCR" if run_ocr else "pixel read-back (tesseract binary not found on host)"
+    if run_ocr:
+        record_dataset_check(output_dir, "pixel_ocr_check", tasks_verified=len(tasks))
+    ocr_note = "with Tesseract OCR" if run_ocr else "with pixel read-back only"
     click.echo(f"Verified {len(tasks)}/{len(tasks)} tasks {ocr_note}.")
 
 
@@ -202,6 +205,8 @@ def mutate_test(output_dir: Path) -> None:
 @click.option("--api-key-env", type=str, default=None)
 @click.option("--gauge-rr/--no-gauge-rr", default=False, show_default=True)
 @click.option("--gauge-subset", type=int, default=20, show_default=True)
+@click.option("--limit", type=click.IntRange(min=1), help="Run a live smoke test on the first N tasks.")
+@click.option("--workers", type=click.IntRange(min=1), default=1, show_default=True, help="Concurrent tasks in live evaluation.")
 def eval_cmd(
     output_dir: Path,
     runs_dir: Path,
@@ -212,8 +217,14 @@ def eval_cmd(
     api_key_env: Optional[str],
     gauge_rr: bool,
     gauge_subset: int,
+    limit: Optional[int],
+    workers: int,
 ) -> None:
     """Evaluate VLM responses (cached or live) with 3-level anti-shortcut grader."""
+    if limit is not None and from_cache:
+        raise click.UsageError("--limit requires --live.")
+    if workers != 1 and from_cache:
+        raise click.UsageError("--workers requires --live.")
     metrics_by_model = run_evaluation(
         tasks_dir=output_dir / "tasks",
         runs_dir=runs_dir,
@@ -225,6 +236,8 @@ def eval_cmd(
         api_key_env=api_key_env,
         gauge_rr=gauge_rr,
         gauge_subset_size=gauge_subset,
+        task_limit=limit,
+        workers=workers,
     )
     for m_name, m in sorted(metrics_by_model.items()):
         click.echo(
@@ -251,6 +264,7 @@ def report(output_dir: Path) -> None:
 def check_determinism(output_dir: Path) -> None:
     """Regenerate into a temp directory and assert every SHA-256 hash matches manifest.json."""
     manifest_path = output_dir / "manifest.json"
+    (output_dir / "determinism_check.json").unlink(missing_ok=True)
     if not manifest_path.exists():
         raise click.ClickException(f"Missing manifest: {manifest_path}")
     manifest = Manifest.model_validate_json(manifest_path.read_text(encoding="utf-8"))
@@ -259,12 +273,14 @@ def check_determinism(output_dir: Path) -> None:
         tmp_out = Path(tmp) / "output"
         _generate_dataset(seed=manifest.seed, num_suites=manifest.num_suites, output_dir=tmp_out)
         ok, mismatches = verify_determinism(manifest_path, tmp_out)
+        current_ok, current_mismatches = verify_determinism(manifest_path, output_dir)
 
-    if not ok:
-        for m in mismatches:
+    if not ok or not current_ok:
+        for m in mismatches + current_mismatches:
             click.echo(f"DETERMINISM MISMATCH: {m}", err=True)
         sys.exit(1)
 
+    record_dataset_check(output_dir, "determinism_check", files_verified=len(manifest.files))
     click.echo(
         f"Determinism check PASSED: {len(manifest.files)}/{len(manifest.files)} files match SHA-256 manifest."
     )

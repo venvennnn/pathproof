@@ -1,16 +1,21 @@
 PYTHON ?= python
+SEED ?= 42
+NUM_SUITES ?= 6
+OUTPUT_DIR ?= output
+RUNS_DIR ?= runs
 
 .PHONY: reproduce check-determinism test clean
 
 reproduce:
-	$(PYTHON) cli.py generate --seed 42 --num-suites 6 --output-dir output
-	$(PYTHON) cli.py verify --output-dir output
-	$(PYTHON) cli.py mutate-test --output-dir output
-	$(PYTHON) cli.py eval --output-dir output --runs-dir runs --from-cache
-	$(PYTHON) cli.py report --output-dir output
+	$(PYTHON) cli.py generate --seed $(SEED) --num-suites $(NUM_SUITES) --output-dir "$(OUTPUT_DIR)"
+	$(PYTHON) cli.py verify --ocr --output-dir "$(OUTPUT_DIR)"
+	$(PYTHON) cli.py mutate-test --output-dir "$(OUTPUT_DIR)"
+	$(PYTHON) cli.py eval --output-dir "$(OUTPUT_DIR)" --runs-dir "$(RUNS_DIR)" --from-cache
+	$(MAKE) check-determinism
+	$(PYTHON) cli.py report --output-dir "$(OUTPUT_DIR)"
 
 check-determinism:
-	$(PYTHON) cli.py check-determinism --output-dir output
+	$(PYTHON) cli.py check-determinism --output-dir "$(OUTPUT_DIR)"
 
 test:
 	$(PYTHON) -m pytest -v -s tests/test_mutations.py

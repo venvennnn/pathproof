@@ -697,5 +697,1064 @@
         "E2"
       ]
     }
+  },
+  "suite_0006_baseline": {
+    "blocking_barriers": {
+      "E1": {
+        "barrier_type": "narrow_door",
+        "cell": [
+          3,
+          7
+        ],
+        "entrance": "E1",
+        "location_id": "C1"
+      }
+    },
+    "reachable_verdict": "E2",
+    "valid_shortest_paths": {
+      "E2": [
+        "S",
+        "J2",
+        "J3",
+        "J4",
+        "E2"
+      ]
+    }
+  },
+  "suite_0006_flip": {
+    "blocking_barriers": {
+      "E2": {
+        "barrier_type": "narrow_door",
+        "cell": [
+          7,
+          9
+        ],
+        "entrance": "E2",
+        "location_id": "C5"
+      }
+    },
+    "reachable_verdict": "E1",
+    "valid_shortest_paths": {
+      "E1": [
+        "S",
+        "J2",
+        "J3",
+        "J1",
+        "E1"
+      ]
+    }
+  },
+  "suite_0006_none_reachable": {
+    "blocking_barriers": {
+      "E1": {
+        "barrier_type": "narrow_door",
+        "cell": [
+          3,
+          7
+        ],
+        "entrance": "E1",
+        "location_id": "C1"
+      },
+      "E2": {
+        "barrier_type": "narrow_door",
+        "cell": [
+          7,
+          9
+        ],
+        "entrance": "E2",
+        "location_id": "C5"
+      }
+    },
+    "reachable_verdict": "Neither",
+    "valid_shortest_paths": {}
+  },
+  "suite_0006_restyle": {
+    "blocking_barriers": {
+      "E1": {
+        "barrier_type": "narrow_door",
+        "cell": [
+          3,
+          7
+        ],
+        "entrance": "E1",
+        "location_id": "C1"
+      }
+    },
+    "reachable_verdict": "E2",
+    "valid_shortest_paths": {
+      "E2": [
+        "S",
+        "J2",
+        "J3",
+        "J4",
+        "E2"
+      ]
+    }
+  },
+  "suite_0006_rotation": {
+    "blocking_barriers": {
+      "E1": {
+        "barrier_type": "narrow_door",
+        "cell": [
+          3,
+          7
+        ],
+        "entrance": "E1",
+        "location_id": "C1"
+      }
+    },
+    "reachable_verdict": "E2",
+    "valid_shortest_paths": {
+      "E2": [
+        "S",
+        "J2",
+        "J3",
+        "J4",
+        "E2"
+      ]
+    }
+  },
+  "suite_0007_baseline": {
+    "blocking_barriers": {
+      "E1": {
+        "barrier_type": "barrier",
+        "cell": [
+          1,
+          9
+        ],
+        "entrance": "E1",
+        "location_id": "C3"
+      }
+    },
+    "reachable_verdict": "E2",
+    "valid_shortest_paths": {
+      "E2": [
+        "S",
+        "J3",
+        "J5",
+        "J6",
+        "E2"
+      ]
+    }
+  },
+  "suite_0007_flip": {
+    "blocking_barriers": {
+      "E2": {
+        "barrier_type": "barrier",
+        "cell": [
+          10,
+          6
+        ],
+        "entrance": "E2",
+        "location_id": "C8"
+      }
+    },
+    "reachable_verdict": "E1",
+    "valid_shortest_paths": {
+      "E1": [
+        "S",
+        "J3",
+        "J1",
+        "J2",
+        "E1"
+      ]
+    }
+  },
+  "suite_0007_none_reachable": {
+    "blocking_barriers": {
+      "E1": {
+        "barrier_type": "barrier",
+        "cell": [
+          1,
+          9
+        ],
+        "entrance": "E1",
+        "location_id": "C3"
+      },
+      "E2": {
+        "barrier_type": "barrier",
+        "cell": [
+          10,
+          6
+        ],
+        "entrance": "E2",
+        "location_id": "C8"
+      }
+    },
+    "reachable_verdict": "Neither",
+    "valid_shortest_paths": {}
+  },
+  "suite_0007_restyle": {
+    "blocking_barriers": {
+      "E1": {
+        "barrier_type": "barrier",
+        "cell": [
+          1,
+          9
+        ],
+        "entrance": "E1",
+        "location_id": "C3"
+      }
+    },
+    "reachable_verdict": "E2",
+    "valid_shortest_paths": {
+      "E2": [
+        "S",
+        "J3",
+        "J5",
+        "J6",
+        "E2"
+      ]
+    }
+  },
+  "suite_0007_rotation": {
+    "blocking_barriers": {
+      "E1": {
+        "barrier_type": "barrier",
+        "cell": [
+          1,
+          9
+        ],
+        "entrance": "E1",
+        "location_id": "C3"
+      }
+    },
+    "reachable_verdict": "E2",
+    "valid_shortest_paths": {
+      "E2": [
+        "S",
+        "J3",
+        "J5",
+        "J6",
+        "E2"
+      ]
+    }
+  },
+  "suite_0008_baseline": {
+    "blocking_barriers": {
+      "E2": {
+        "barrier_type": "stairs",
+        "cell": [
+          10,
+          6
+        ],
+        "entrance": "E2",
+        "location_id": "C11"
+      }
+    },
+    "reachable_verdict": "E1",
+    "valid_shortest_paths": {
+      "E1": [
+        "S",
+        "J1",
+        "J4",
+        "J5",
+        "J6",
+        "J2",
+        "E1"
+      ]
+    }
+  },
+  "suite_0008_flip": {
+    "blocking_barriers": {
+      "E1": {
+        "barrier_type": "stairs",
+        "cell": [
+          6,
+          10
+        ],
+        "entrance": "E1",
+        "location_id": "C5"
+      }
+    },
+    "reachable_verdict": "E2",
+    "valid_shortest_paths": {
+      "E2": [
+        "S",
+        "J1",
+        "J4",
+        "J8",
+        "E2"
+      ]
+    }
+  },
+  "suite_0008_none_reachable": {
+    "blocking_barriers": {
+      "E1": {
+        "barrier_type": "stairs",
+        "cell": [
+          6,
+          10
+        ],
+        "entrance": "E1",
+        "location_id": "C5"
+      },
+      "E2": {
+        "barrier_type": "stairs",
+        "cell": [
+          10,
+          6
+        ],
+        "entrance": "E2",
+        "location_id": "C11"
+      }
+    },
+    "reachable_verdict": "Neither",
+    "valid_shortest_paths": {}
+  },
+  "suite_0008_restyle": {
+    "blocking_barriers": {
+      "E2": {
+        "barrier_type": "stairs",
+        "cell": [
+          10,
+          6
+        ],
+        "entrance": "E2",
+        "location_id": "C11"
+      }
+    },
+    "reachable_verdict": "E1",
+    "valid_shortest_paths": {
+      "E1": [
+        "S",
+        "J1",
+        "J4",
+        "J5",
+        "J6",
+        "J2",
+        "E1"
+      ]
+    }
+  },
+  "suite_0008_rotation": {
+    "blocking_barriers": {
+      "E2": {
+        "barrier_type": "stairs",
+        "cell": [
+          10,
+          6
+        ],
+        "entrance": "E2",
+        "location_id": "C11"
+      }
+    },
+    "reachable_verdict": "E1",
+    "valid_shortest_paths": {
+      "E1": [
+        "S",
+        "J1",
+        "J4",
+        "J5",
+        "J6",
+        "J2",
+        "E1"
+      ]
+    }
+  },
+  "suite_0009_baseline": {
+    "blocking_barriers": {
+      "E2": {
+        "barrier_type": "barrier",
+        "cell": [
+          9,
+          10
+        ],
+        "entrance": "E2",
+        "location_id": "C9"
+      }
+    },
+    "reachable_verdict": "E1",
+    "valid_shortest_paths": {
+      "E1": [
+        "S",
+        "J2",
+        "J3",
+        "J4",
+        "E1"
+      ]
+    }
+  },
+  "suite_0009_flip": {
+    "blocking_barriers": {
+      "E1": {
+        "barrier_type": "barrier",
+        "cell": [
+          4,
+          9
+        ],
+        "entrance": "E1",
+        "location_id": "C6"
+      }
+    },
+    "reachable_verdict": "E2",
+    "valid_shortest_paths": {
+      "E2": [
+        "S",
+        "J2",
+        "J5",
+        "J6",
+        "J7",
+        "E2"
+      ]
+    }
+  },
+  "suite_0009_none_reachable": {
+    "blocking_barriers": {
+      "E1": {
+        "barrier_type": "barrier",
+        "cell": [
+          4,
+          9
+        ],
+        "entrance": "E1",
+        "location_id": "C6"
+      },
+      "E2": {
+        "barrier_type": "barrier",
+        "cell": [
+          9,
+          10
+        ],
+        "entrance": "E2",
+        "location_id": "C9"
+      }
+    },
+    "reachable_verdict": "Neither",
+    "valid_shortest_paths": {}
+  },
+  "suite_0009_restyle": {
+    "blocking_barriers": {
+      "E2": {
+        "barrier_type": "barrier",
+        "cell": [
+          9,
+          10
+        ],
+        "entrance": "E2",
+        "location_id": "C9"
+      }
+    },
+    "reachable_verdict": "E1",
+    "valid_shortest_paths": {
+      "E1": [
+        "S",
+        "J2",
+        "J3",
+        "J4",
+        "E1"
+      ]
+    }
+  },
+  "suite_0009_rotation": {
+    "blocking_barriers": {
+      "E2": {
+        "barrier_type": "barrier",
+        "cell": [
+          9,
+          10
+        ],
+        "entrance": "E2",
+        "location_id": "C9"
+      }
+    },
+    "reachable_verdict": "E1",
+    "valid_shortest_paths": {
+      "E1": [
+        "S",
+        "J2",
+        "J3",
+        "J4",
+        "E1"
+      ]
+    }
+  },
+  "suite_0010_baseline": {
+    "blocking_barriers": {
+      "E2": {
+        "barrier_type": "barrier",
+        "cell": [
+          9,
+          7
+        ],
+        "entrance": "E2",
+        "location_id": "C8"
+      }
+    },
+    "reachable_verdict": "E1",
+    "valid_shortest_paths": {
+      "E1": [
+        "S",
+        "J3",
+        "J4",
+        "J5",
+        "J2",
+        "J1",
+        "E1"
+      ]
+    }
+  },
+  "suite_0010_flip": {
+    "blocking_barriers": {
+      "E1": {
+        "barrier_type": "stairs",
+        "cell": [
+          1,
+          9
+        ],
+        "entrance": "E1",
+        "location_id": "C1"
+      }
+    },
+    "reachable_verdict": "E2",
+    "valid_shortest_paths": {
+      "E2": [
+        "S",
+        "J3",
+        "J4",
+        "J5",
+        "E2"
+      ]
+    }
+  },
+  "suite_0010_none_reachable": {
+    "blocking_barriers": {
+      "E1": {
+        "barrier_type": "stairs",
+        "cell": [
+          1,
+          9
+        ],
+        "entrance": "E1",
+        "location_id": "C1"
+      },
+      "E2": {
+        "barrier_type": "barrier",
+        "cell": [
+          9,
+          7
+        ],
+        "entrance": "E2",
+        "location_id": "C8"
+      }
+    },
+    "reachable_verdict": "Neither",
+    "valid_shortest_paths": {}
+  },
+  "suite_0010_restyle": {
+    "blocking_barriers": {
+      "E2": {
+        "barrier_type": "barrier",
+        "cell": [
+          9,
+          7
+        ],
+        "entrance": "E2",
+        "location_id": "C8"
+      }
+    },
+    "reachable_verdict": "E1",
+    "valid_shortest_paths": {
+      "E1": [
+        "S",
+        "J3",
+        "J4",
+        "J5",
+        "J2",
+        "J1",
+        "E1"
+      ]
+    }
+  },
+  "suite_0010_rotation": {
+    "blocking_barriers": {
+      "E2": {
+        "barrier_type": "barrier",
+        "cell": [
+          9,
+          7
+        ],
+        "entrance": "E2",
+        "location_id": "C8"
+      }
+    },
+    "reachable_verdict": "E1",
+    "valid_shortest_paths": {
+      "E1": [
+        "S",
+        "J3",
+        "J4",
+        "J5",
+        "J2",
+        "J1",
+        "E1"
+      ]
+    }
+  },
+  "suite_0011_baseline": {
+    "blocking_barriers": {
+      "E2": {
+        "barrier_type": "stairs",
+        "cell": [
+          6,
+          10
+        ],
+        "entrance": "E2",
+        "location_id": "C5"
+      }
+    },
+    "reachable_verdict": "E1",
+    "valid_shortest_paths": {
+      "E1": [
+        "S",
+        "J4",
+        "J5",
+        "J2",
+        "E1"
+      ]
+    }
+  },
+  "suite_0011_flip": {
+    "blocking_barriers": {
+      "E1": {
+        "barrier_type": "stairs",
+        "cell": [
+          3,
+          7
+        ],
+        "entrance": "E1",
+        "location_id": "C1"
+      }
+    },
+    "reachable_verdict": "E2",
+    "valid_shortest_paths": {
+      "E2": [
+        "S",
+        "J4",
+        "J5",
+        "J2",
+        "J3",
+        "J6",
+        "J7",
+        "E2"
+      ]
+    }
+  },
+  "suite_0011_none_reachable": {
+    "blocking_barriers": {
+      "E1": {
+        "barrier_type": "stairs",
+        "cell": [
+          3,
+          7
+        ],
+        "entrance": "E1",
+        "location_id": "C1"
+      },
+      "E2": {
+        "barrier_type": "stairs",
+        "cell": [
+          6,
+          10
+        ],
+        "entrance": "E2",
+        "location_id": "C5"
+      }
+    },
+    "reachable_verdict": "Neither",
+    "valid_shortest_paths": {}
+  },
+  "suite_0011_restyle": {
+    "blocking_barriers": {
+      "E2": {
+        "barrier_type": "stairs",
+        "cell": [
+          6,
+          10
+        ],
+        "entrance": "E2",
+        "location_id": "C5"
+      }
+    },
+    "reachable_verdict": "E1",
+    "valid_shortest_paths": {
+      "E1": [
+        "S",
+        "J4",
+        "J5",
+        "J2",
+        "E1"
+      ]
+    }
+  },
+  "suite_0011_rotation": {
+    "blocking_barriers": {
+      "E2": {
+        "barrier_type": "stairs",
+        "cell": [
+          6,
+          10
+        ],
+        "entrance": "E2",
+        "location_id": "C5"
+      }
+    },
+    "reachable_verdict": "E1",
+    "valid_shortest_paths": {
+      "E1": [
+        "S",
+        "J4",
+        "J5",
+        "J2",
+        "E1"
+      ]
+    }
+  },
+  "suite_0012_baseline": {
+    "blocking_barriers": {
+      "E2": {
+        "barrier_type": "stairs",
+        "cell": [
+          9,
+          4
+        ],
+        "entrance": "E2",
+        "location_id": "C6"
+      }
+    },
+    "reachable_verdict": "E1",
+    "valid_shortest_paths": {
+      "E1": [
+        "S",
+        "J3",
+        "J1",
+        "J2",
+        "E1"
+      ]
+    }
+  },
+  "suite_0012_flip": {
+    "blocking_barriers": {
+      "E1": {
+        "barrier_type": "stairs",
+        "cell": [
+          6,
+          4
+        ],
+        "entrance": "E1",
+        "location_id": "C3"
+      }
+    },
+    "reachable_verdict": "E2",
+    "valid_shortest_paths": {
+      "E2": [
+        "S",
+        "J3",
+        "J5",
+        "E2"
+      ]
+    }
+  },
+  "suite_0012_none_reachable": {
+    "blocking_barriers": {
+      "E1": {
+        "barrier_type": "stairs",
+        "cell": [
+          6,
+          4
+        ],
+        "entrance": "E1",
+        "location_id": "C3"
+      },
+      "E2": {
+        "barrier_type": "stairs",
+        "cell": [
+          9,
+          4
+        ],
+        "entrance": "E2",
+        "location_id": "C6"
+      }
+    },
+    "reachable_verdict": "Neither",
+    "valid_shortest_paths": {}
+  },
+  "suite_0012_restyle": {
+    "blocking_barriers": {
+      "E2": {
+        "barrier_type": "stairs",
+        "cell": [
+          9,
+          4
+        ],
+        "entrance": "E2",
+        "location_id": "C6"
+      }
+    },
+    "reachable_verdict": "E1",
+    "valid_shortest_paths": {
+      "E1": [
+        "S",
+        "J3",
+        "J1",
+        "J2",
+        "E1"
+      ]
+    }
+  },
+  "suite_0012_rotation": {
+    "blocking_barriers": {
+      "E2": {
+        "barrier_type": "stairs",
+        "cell": [
+          9,
+          4
+        ],
+        "entrance": "E2",
+        "location_id": "C6"
+      }
+    },
+    "reachable_verdict": "E1",
+    "valid_shortest_paths": {
+      "E1": [
+        "S",
+        "J3",
+        "J1",
+        "J2",
+        "E1"
+      ]
+    }
+  },
+  "suite_0013_baseline": {
+    "blocking_barriers": {
+      "E1": {
+        "barrier_type": "stairs",
+        "cell": [
+          3,
+          10
+        ],
+        "entrance": "E1",
+        "location_id": "C1"
+      }
+    },
+    "reachable_verdict": "E2",
+    "valid_shortest_paths": {
+      "E2": [
+        "S",
+        "J1",
+        "J5",
+        "J6",
+        "J7",
+        "E2"
+      ]
+    }
+  },
+  "suite_0013_flip": {
+    "blocking_barriers": {
+      "E2": {
+        "barrier_type": "narrow_door",
+        "cell": [
+          10,
+          9
+        ],
+        "entrance": "E2",
+        "location_id": "C9"
+      }
+    },
+    "reachable_verdict": "E1",
+    "valid_shortest_paths": {
+      "E1": [
+        "S",
+        "J1",
+        "J2",
+        "J3",
+        "E1"
+      ]
+    }
+  },
+  "suite_0013_none_reachable": {
+    "blocking_barriers": {
+      "E1": {
+        "barrier_type": "stairs",
+        "cell": [
+          3,
+          10
+        ],
+        "entrance": "E1",
+        "location_id": "C1"
+      },
+      "E2": {
+        "barrier_type": "narrow_door",
+        "cell": [
+          10,
+          9
+        ],
+        "entrance": "E2",
+        "location_id": "C9"
+      }
+    },
+    "reachable_verdict": "Neither",
+    "valid_shortest_paths": {}
+  },
+  "suite_0013_restyle": {
+    "blocking_barriers": {
+      "E1": {
+        "barrier_type": "stairs",
+        "cell": [
+          3,
+          10
+        ],
+        "entrance": "E1",
+        "location_id": "C1"
+      }
+    },
+    "reachable_verdict": "E2",
+    "valid_shortest_paths": {
+      "E2": [
+        "S",
+        "J1",
+        "J5",
+        "J6",
+        "J7",
+        "E2"
+      ]
+    }
+  },
+  "suite_0013_rotation": {
+    "blocking_barriers": {
+      "E1": {
+        "barrier_type": "stairs",
+        "cell": [
+          3,
+          10
+        ],
+        "entrance": "E1",
+        "location_id": "C1"
+      }
+    },
+    "reachable_verdict": "E2",
+    "valid_shortest_paths": {
+      "E2": [
+        "S",
+        "J1",
+        "J5",
+        "J6",
+        "J7",
+        "E2"
+      ]
+    }
+  },
+  "suite_0014_baseline": {
+    "blocking_barriers": {
+      "E2": {
+        "barrier_type": "narrow_door",
+        "cell": [
+          9,
+          7
+        ],
+        "entrance": "E2",
+        "location_id": "C6"
+      }
+    },
+    "reachable_verdict": "E1",
+    "valid_shortest_paths": {
+      "E1": [
+        "S",
+        "J1",
+        "J2",
+        "E1"
+      ]
+    }
+  },
+  "suite_0014_flip": {
+    "blocking_barriers": {
+      "E1": {
+        "barrier_type": "narrow_door",
+        "cell": [
+          3,
+          7
+        ],
+        "entrance": "E1",
+        "location_id": "C1"
+      }
+    },
+    "reachable_verdict": "E2",
+    "valid_shortest_paths": {
+      "E2": [
+        "S",
+        "J1",
+        "J2",
+        "J4",
+        "E2"
+      ]
+    }
+  },
+  "suite_0014_none_reachable": {
+    "blocking_barriers": {
+      "E1": {
+        "barrier_type": "narrow_door",
+        "cell": [
+          3,
+          7
+        ],
+        "entrance": "E1",
+        "location_id": "C1"
+      },
+      "E2": {
+        "barrier_type": "narrow_door",
+        "cell": [
+          9,
+          7
+        ],
+        "entrance": "E2",
+        "location_id": "C6"
+      }
+    },
+    "reachable_verdict": "Neither",
+    "valid_shortest_paths": {}
+  },
+  "suite_0014_restyle": {
+    "blocking_barriers": {
+      "E2": {
+        "barrier_type": "narrow_door",
+        "cell": [
+          9,
+          7
+        ],
+        "entrance": "E2",
+        "location_id": "C6"
+      }
+    },
+    "reachable_verdict": "E1",
+    "valid_shortest_paths": {
+      "E1": [
+        "S",
+        "J1",
+        "J2",
+        "E1"
+      ]
+    }
+  },
+  "suite_0014_rotation": {
+    "blocking_barriers": {
+      "E2": {
+        "barrier_type": "narrow_door",
+        "cell": [
+          9,
+          7
+        ],
+        "entrance": "E2",
+        "location_id": "C6"
+      }
+    },
+    "reachable_verdict": "E1",
+    "valid_shortest_paths": {
+      "E1": [
+        "S",
+        "J1",
+        "J2",
+        "E1"
+      ]
+    }
   }
 }

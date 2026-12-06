@@ -67,10 +67,12 @@ class OpenAICompatibleAdapter(VisionAdapter):
 
     def predict(self, image_path: Path, prompt: str) -> Tuple[str, float]:
         img_b64 = base64.b64encode(image_path.read_bytes()).decode("ascii")
+        # GPT-6.2 accepts only the provider's default sampling temperature.
+        sampling = {} if self.model_name == "gpt-6.2-sol" else {"temperature": 0.0}
         t0 = time.perf_counter()
         resp = self.client.chat.completions.create(
             model=self.model_name,
-            temperature=0.0,
+            **sampling,
             messages=[
                 {
                     "role": "user",

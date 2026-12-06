@@ -28,6 +28,14 @@ def sha256_file(path: Path) -> str:
     return h.hexdigest()
 
 
+def record_dataset_check(output_dir: Path, check: str, **counts: int) -> None:
+    """Bind a successful check to the dataset manifest it covered."""
+    manifest_path = output_dir / "manifest.json"
+    if manifest_path.is_file() and verify_determinism(manifest_path, output_dir)[0]:
+        evidence = {"manifest_sha256": sha256_file(manifest_path), **counts}
+        (output_dir / f"{check}.json").write_text(json.dumps(evidence), encoding="utf-8")
+
+
 def get_git_commit() -> str:
     """Return short git commit hash if inside a git repo, else 'uncommitted'."""
     try:

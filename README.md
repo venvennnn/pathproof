@@ -50,6 +50,24 @@ python cli.py check-determinism --output-dir output
 
 ## Live Model Evaluation
 
+For a 15-suite comparison, generate one dataset and use the same seed and
+output directory for both providers. Set the API keys via your shell or Cloud
+environment secret settings. The smoke test covers the first five tasks.
+
+```bash
+python cli.py generate --seed 42 --num-suites 15 --output-dir output
+python cli.py eval --live --adapter openai --model gpt-6.2-sol --limit 5
+python cli.py eval --live --adapter gemini --model gemini-3.8-flash --limit 5
+python cli.py eval --live --adapter openai --model gpt-6.2-sol
+python cli.py eval --live --adapter gemini --model gemini-3.8-flash --workers 5
+make reproduce NUM_SUITES=15
+```
+
+The full runs reuse matching smoke-test responses from `runs/<model>/`.
+Lower `--workers` if the provider limits concurrent requests.
+The final scorecard drops the synthetic demo once a real model has responses
+for the full generated dataset.
+
 OpenAI-compatible endpoint (OpenAI / OpenRouter / vLLM):
 
 ```bash

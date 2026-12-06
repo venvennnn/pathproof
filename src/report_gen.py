@@ -11,7 +11,66 @@ from typing import Any, Dict, List, Optional, Tuple
 
 from PIL import Image, ImageDraw
 
-from src.schema import GradeResult, TaskSpec, VariantType
+from src.legibility_gate import check_task_legibility
+from src.manifest import sha256_file, verify_determinism
+from src.schema import GradeResult, Manifest, TaskSpec, VariantType
+
+
+def _reproducibility_strip(output_dir: Path, tasks: List[TaskSpec]) -> str:
+    manifest_path = output_dir / "manifest.json"
+    seed = "Unavailable"
+    suites = len({task.suite_id for task in tasks})
+    ocr_status = determinism_status = "Unverified"
+    if manifest_path.is_file():
+        manifest = Manifest.model_validate_json(manifest_path.read_text(encoding="utf-8"))
+        seed = str(manifest.seed)
+        if verify_determinism(manifest_path, output_dir)[0]:
+            digest = sha256_file(manifest_path)
+            for check, field, expected in (
+                ("pixel_ocr_check", "tasks_verified", len(tasks)),
+                ("determinism_check", "files_verified", len(manifest.files)),
+            ):
+                path = output_dir / f"{check}.json"
+                if not path.is_file():
+                    continue
+                record = json.loads(path.read_text(encoding="utf-8"))
+                if record.get("manifest_sha256") != digest or not expected or record.get(field) != expected:
+                    continue
+                if check == "pixel_ocr_check":
+                    ocr_status = f"100% Pass ({expected}/{expected})"
+                else:
+                    determinism_status = f"Verified ({expected}/{expected} files)"
+    return (
+        f'<div class="repro-strip"><span><b>Master Seed:</b> {seed}</span>'
+        f'<span><b>Total Suites:</b> {suites}</span>'
+        f'<span><b>Pixel + OCR Verification:</b> {ocr_status}</span>'
+        f'<span><b>Manifest SHA-256 Determinism:</b> {determinism_status}</span></div>'
+    )
+
+
+def _legibility_probe_rows(tasks: List[TaskSpec], output_dir: Path) -> str:
+    """Run the production gate against two injected label-metadata defects."""
+    task = next((task for task in tasks if task.render_meta and task.image_path
+                 and len(task.render_meta.label_boxes) >= 2), None)
+    if task is None or not check_task_legibility(task, output_dir / task.image_path)[0]:
+        return ""
+    first, second = list(task.render_meta.label_boxes)[:2]
+    overlap = task.model_copy(deep=True)
+    overlap.render_meta.label_boxes[second].bbox = overlap.render_meta.label_boxes[first].bbox
+    contrast = task.model_copy(deep=True)
+    label = contrast.render_meta.label_boxes[first]
+    label.fg_rgb = label.bg_rgb
+
+    rows = []
+    for title, sample, prefix in (
+        ("Overlapping label boxes", overlap, "label_overlap:"),
+        ("Low label contrast (1:1)", contrast, "low_label_contrast:"),
+    ):
+        accepted, reasons, _ = check_task_legibility(sample, output_dir / task.image_path)
+        signal = next((reason for reason in reasons if reason.startswith(prefix)), None)
+        status = "Rejected" if not accepted and signal else "Check failed"
+        rows.append(f"<tr><td>{title}</td><td>{status}</td><td><code>{html.escape(signal or '—')}</code></td></tr>")
+    return "".join(rows)
 
 
 def _node_pixel_center(task: TaskSpec, node_id: str) -> Optional[Tuple[int, int]]:
@@ -103,9 +162,12 @@ def render_overlay_base64(
             draw.rectangle([20, 52, 340, 80], fill=(220, 38, 38, 230))
             draw.text((28, 59), f"Hallucinated IDs: {','.join(missing_ids)}", fill=(255, 255, 255, 255))
 
+    # Keep the verified label pixels legible wherever route strokes cross a label.
+    if task.render_meta is not None:
+        for label in task.render_meta.label_boxes.values():
+            overlay.paste((0, 0, 0, 0), label.bbox)
     combined = Image.alpha_composite(base, overlay).convert("RGB")
-    # Downscale slightly for compact fast HTML embedding while preserving crisp detail
-    combined.thumbnail((420, 480), Image.Resampling.LANCZOS)
+    combined.thumbnail((640, 720), Image.Resampling.LANCZOS)
     buf = io.BytesIO()
     combined.save(buf, format="PNG")
     return base64.b64encode(buf.getvalue()).decode("ascii")
@@ -141,6 +203,8 @@ def generate_html_report(
         TaskSpec.model_validate_json(p.read_text(encoding="utf-8"))
         for p in sorted(tasks_dir.glob("*.json"))
     ]
+    reproducibility_strip = _reproducibility_strip(output_dir, tasks)
+    probe_rows = _legibility_probe_rows(tasks, output_dir)
 
     # Pick primary model for suite inspector overlays
     primary_model = sorted(metrics_data.keys())[0] if metrics_data else None
@@ -168,9 +232,10 @@ def generate_html_report(
         )
         scorecard_rows.append(
             f"<tr>"
-            f"<td><strong>{html.escape(m_name)}</strong></td>"
+            f"<td><strong>{html.escape(m_name)}</strong>{' (synthetic)' if m_name == 'demo_baseline' else ''}</td>"
             f"<td>{m['total_tasks']} ({m['total_suites']} suites)</td>"
             f"<td>{m['raw_verdict_accuracy']*100:.1f}%</td>"
+            f"<td>{m['route_strict_accuracy']*100:.1f}%</td>"
             f"<td>{m['strict_suite_pass_rate']*100:.1f}%</td>"
             f"<td>{m['counterfactual_flip_rate']*100:.1f}%</td>"
             f"<td>{m['style_invariance']*100:.1f}% / {m['rotation_invariance']*100:.1f}%</td>"
@@ -265,6 +330,7 @@ def generate_html_report(
   h1 {{ font-size: 26px; border-bottom: 2px solid #e2e8f0; padding-bottom: 12px; margin-bottom: 20px; }}
   h2 {{ font-size: 19px; margin-top: 32px; margin-bottom: 12px; border-left: 4px solid #0f172a; padding-left: 10px; }}
   .subtitle {{ color: #475569; margin-top: -12px; margin-bottom: 24px; font-size: 14px; }}
+  .repro-strip {{ display: flex; flex-wrap: wrap; gap: 8px 20px; padding: 10px 14px; border: 1px solid #cbd5e1; border-radius: 8px; background: #f8fafc; font-size: 13px; }}
   table {{ width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 13px; }}
   th, td {{ border: 1px solid #e2e8f0; padding: 8px 10px; text-align: left; vertical-align: top; }}
   th {{ background: #f8fafc; font-weight: 600; color: #334155; }}
@@ -289,7 +355,8 @@ def generate_html_report(
 </head>
 <body>
   <h1>PathProof &mdash; Deterministic Spatial-Constraint Visual Benchmark Report</h1>
-  <p class="subtitle">Zero-annotation clinic wheelchair routing benchmark &bull; Pixel-verified + OCR-checked &bull; 3-level anti-shortcut grading &bull; Offline reproducible</p>
+  <p class="subtitle">Zero-annotation clinic wheelchair routing benchmark &bull; 3-level anti-shortcut grading &bull; Offline reproducible</p>
+  {reproducibility_strip}
 
   <h2>1. Model Diagnostic Scorecard &amp; Gauge R&amp;R</h2>
   <table>
@@ -298,6 +365,7 @@ def generate_html_report(
         <th>Model</th>
         <th>Scope</th>
         <th>Raw Verdict Acc</th>
+        <th>Strict Route Acc</th>
         <th>Strict Suite-Pass</th>
         <th>Counterfactual Flip</th>
         <th>Style / Rot Invariance</th>
@@ -308,7 +376,7 @@ def generate_html_report(
       </tr>
     </thead>
     <tbody>
-      {''.join(scorecard_rows) or '<tr><td colspan="10" class="muted">No evaluation results found.</td></tr>'}
+      {''.join(scorecard_rows) or '<tr><td colspan="11" class="muted">No evaluation results found.</td></tr>'}
     </tbody>
   </table>
 
@@ -327,6 +395,11 @@ def generate_html_report(
       <table>
         <thead><tr><th>Suite</th><th>Variant</th><th>Rejection Reasons</th></tr></thead>
         <tbody>{rej_rows}</tbody>
+      </table>
+      <p class="muted">Synthetic label-metadata checks on a passing task</p>
+      <table>
+        <thead><tr><th>Injected defect</th><th>Gate result</th><th>Gate signal</th></tr></thead>
+        <tbody>{probe_rows or '<tr><td colspan="3">No passing task available for the checks.</td></tr>'}</tbody>
       </table>
     </div>
   </div>

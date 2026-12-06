@@ -1,0 +1,14 @@
+{
+  "task_id": "suite_0003_flip",
+  "suite_id": "suite_0003",
+  "variant": "flip",
+  "model_name": "gpt-6.2-sol",
+  "phrasing_id": "default",
+  "repeat_idx": 0,
+  "prompt": "You are inspecting a wheelchair clinic access floorplan.\nPassable cells: Start (S), Entrances (E1, E2), Corridors (C*), Junctions (J*), Ramp, and Elevator (working).\nImpassable obstacles: Stairs, Barrier, Narrow Door, and Wall.\n\nDetermine which entrance(s) (E1, E2, Both, or Neither) are wheelchair-accessible from S.\nReturn ONLY valid JSON with keys:\n  \"verdict\": \"E1\" | \"E2\" | \"Both\" | \"Neither\",\n  \"blocking_barrier\": {\"<entrance>\": {\"barrier_type\": \"<type>\", \"location_id\": \"<C_id>\"}} or null,\n  \"route\": [\"S\", \"J1\", ..., \"<reachable_entrance>\"] (empty [] if Neither).",
+  "raw_response": "{\n  \"verdict\": \"E1\",\n  \"blocking_barrier\": {\n    \"E2\": {\"barrier_type\": \"Stairs\", \"location_id\": \"C11\"}\n  },\n  \"route\": [\"S\", \"C3\", \"J2\", \"C5\", \"Ramp\", \"J5\", \"C8\", \"J6\", \"Ramp\", \"C6\", \"J3\", \"Elevator\", \"C2\", \"J1\", \"C1\", \"Ramp\", \"E1\"]\n}",
+  "latency_ms": 2413.39,
+  "metadata": {
+    "image_sha256": "8f2a25f07c0cf998edce3e153ad2046444361b11988145f9f176cee26e722622"
+  }
+}

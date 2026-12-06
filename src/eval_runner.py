@@ -4,11 +4,13 @@ from __future__ import annotations
 
 import json
 import random
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from typing import Dict, List, Optional
 
 from src.adapters import PROMPT_PHRASINGS, VisionAdapter, build_adapter
 from src.grader import grade_response
+from src.manifest import sha256_file
 from src.metrics import compute_model_metrics, save_metrics_report
 from src.schema import (
     CachedModelRun,
@@ -195,9 +197,17 @@ def run_evaluation(
     api_key_env: Optional[str] = None,
     gauge_rr: bool = False,
     gauge_subset_size: int = 20,
+    task_limit: Optional[int] = None,
+    workers: int = 1,
 ) -> Dict[str, ModelMetrics]:
     """Run live or cached VLM evaluation, grade all responses, and export metrics.json."""
     tasks = load_tasks_from_dir(tasks_dir)
+    if task_limit is not None:
+        if from_cache or task_limit < 1:
+            raise ValueError("task_limit requires a positive live evaluation limit")
+        tasks = tasks[:task_limit]
+    if not tasks:
+        raise ValueError(f"No tasks found under {tasks_dir}")
     task_map: Dict[str, TaskSpec] = {t.task_id: t for t in tasks}
 
     if not from_cache:
@@ -212,80 +222,77 @@ def run_evaluation(
         model_cache = runs_dir / model_name.replace("/", "_")
         model_cache.mkdir(parents=True, exist_ok=True)
 
-        for task in tasks:
+        def evaluate_task(item: tuple[int, TaskSpec]) -> None:
+            index, task = item
             assert task.image_path is not None
-            img_path = Path(task.image_path)
-            if not img_path.exists():
-                img_path = tasks_dir.parent / task.image_path
-            raw_resp, latency_ms = adapter.predict(img_path, PROMPT_PHRASINGS["default"])
-            rec = CachedModelRun(
-                task_id=task.task_id,
-                suite_id=task.suite_id,
-                variant=task.variant.value,
-                model_name=model_name,
-                phrasing_id="default",
-                repeat_idx=0,
-                prompt=PROMPT_PHRASINGS["default"],
-                raw_response=raw_resp,
-                latency_ms=round(latency_ms, 2),
-            )
-            (model_cache / _cache_filename(task.task_id, "default", 0)).write_text(
-                json.dumps(rec.model_dump(mode="json"), indent=2, sort_keys=True),
-                encoding="utf-8",
-            )
+            img_path = tasks_dir.parent / task.image_path
+            image_hash = sha256_file(img_path)
+            requests = [("default", 0)]
+            if gauge_rr and index < gauge_subset_size:
+                requests.extend(
+                    (phrasing_id, repeat)
+                    for phrasing_id in PROMPT_PHRASINGS
+                    for repeat in range(3)
+                    if (phrasing_id, repeat) != ("default", 0)
+                )
+            for phrasing_id, repeat in requests:
+                prompt = PROMPT_PHRASINGS[phrasing_id]
+                cache_file = model_cache / _cache_filename(task.task_id, phrasing_id, repeat)
+                if cache_file.exists():
+                    cached = CachedModelRun.model_validate_json(cache_file.read_text(encoding="utf-8"))
+                    if cached.metadata.get("image_sha256") == image_hash and cached.prompt == prompt:
+                        continue
+                raw_response, latency_ms = adapter.predict(img_path, prompt)
+                record = CachedModelRun(
+                    task_id=task.task_id,
+                    suite_id=task.suite_id,
+                    variant=task.variant.value,
+                    model_name=model_name,
+                    phrasing_id=phrasing_id,
+                    repeat_idx=repeat,
+                    prompt=prompt,
+                    raw_response=raw_response,
+                    latency_ms=round(latency_ms, 2),
+                    metadata={"image_sha256": image_hash},
+                )
+                pending = cache_file.with_suffix(".tmp")
+                pending.write_text(record.model_dump_json(indent=2), encoding="utf-8")
+                pending.replace(cache_file)
 
-        if gauge_rr:
-            for task in tasks[: min(gauge_subset_size, len(tasks))]:
-                assert task.image_path is not None
-                img_path = Path(task.image_path)
-                if not img_path.exists():
-                    img_path = tasks_dir.parent / task.image_path
-                for phrasing_id, prompt_txt in PROMPT_PHRASINGS.items():
-                    for rep in range(3):
-                        if phrasing_id == "default" and rep == 0:
-                            continue
-                        raw_resp, latency_ms = adapter.predict(img_path, prompt_txt)
-                        rec = CachedModelRun(
-                            task_id=task.task_id,
-                            suite_id=task.suite_id,
-                            variant=task.variant.value,
-                            model_name=model_name,
-                            phrasing_id=phrasing_id,
-                            repeat_idx=rep,
-                            prompt=prompt_txt,
-                            raw_response=raw_resp,
-                            latency_ms=round(latency_ms, 2),
-                        )
-                        (model_cache / _cache_filename(task.task_id, phrasing_id, rep)).write_text(
-                            json.dumps(rec.model_dump(mode="json"), indent=2, sort_keys=True),
-                            encoding="utf-8",
-                        )
+        if workers == 1:
+            for item in enumerate(tasks):
+                evaluate_task(item)
+        else:
+            with ThreadPoolExecutor(max_workers=workers) as executor:
+                try:
+                    for _ in executor.map(evaluate_task, enumerate(tasks)):
+                        pass
+                except Exception:
+                    executor.shutdown(cancel_futures=True)
+                    raise
 
-    # Ensure demo_baseline cache exists if runs_dir has no cached runs yet
-    if not runs_dir.exists() or not any(p.is_dir() for p in runs_dir.iterdir()):
+    if not model_name and (not runs_dir.exists() or not any(p.is_dir() for p in runs_dir.iterdir())):
         ensure_demo_baseline_cache(tasks, runs_dir, model_name="demo_baseline")
 
-    # Grade all model cache directories (or specific model_name if provided)
-    model_dirs = sorted(p for p in runs_dir.iterdir() if p.is_dir())
-    if model_name and not from_cache:
-        target_slug = model_name.replace("/", "_")
-        model_dirs = [p for p in model_dirs if p.name == target_slug]
-    elif model_name and from_cache:
-        target_slug = model_name.replace("/", "_")
-        matched = [p for p in model_dirs if p.name == target_slug]
-        if matched:
-            model_dirs = matched
+    model_dirs = sorted(p for p in runs_dir.glob("*") if p.is_dir())
+    if model_name:
+        model_dirs = [p for p in model_dirs if p.name == model_name.replace("/", "_")]
+        if not model_dirs:
+            raise ValueError(f"No cached run found for {model_name}")
 
     metrics_by_model: Dict[str, ModelMetrics] = {}
     all_grades_by_model: Dict[str, List[dict]] = {}
 
     for mdir in model_dirs:
         m_name = mdir.name
-        grades: List[GradeResult] = []
+        grades_by_request = {}
         for rfile in sorted(mdir.glob("*.json")):
             cached = CachedModelRun.model_validate_json(rfile.read_text(encoding="utf-8"))
             task = task_map.get(cached.task_id)
             if task is None:
+                continue
+            image_hash = cached.metadata.get("image_sha256")
+            if image_hash and (not task.image_path or sha256_file(tasks_dir.parent / task.image_path) != image_hash):
                 continue
             gr = grade_response(
                 task=task,
@@ -294,10 +301,20 @@ def run_evaluation(
                 phrasing_id=cached.phrasing_id,
                 repeat_idx=cached.repeat_idx,
             )
-            grades.append(gr)
+            grades_by_request[(gr.task_id, gr.phrasing_id, gr.repeat_idx)] = gr
 
+        grades = list(grades_by_request.values())
+        if not grades:
+            continue
         metrics_by_model[m_name] = compute_model_metrics(m_name, grades)
         all_grades_by_model[m_name] = [g.model_dump(mode="json") for g in grades]
+
+    # Keep the synthetic fixture available for offline demos. Once a real run
+    # covers the whole dataset, remove the fixture from the comparison.
+    if any(name != "demo_baseline" and metrics.total_tasks == len(tasks)
+           for name, metrics in metrics_by_model.items()):
+        metrics_by_model.pop("demo_baseline", None)
+        all_grades_by_model.pop("demo_baseline", None)
 
     save_metrics_report(metrics_by_model, output_dir / "metrics.json")
     (output_dir / "grades.json").write_text(
