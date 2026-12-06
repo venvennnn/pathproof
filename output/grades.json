@@ -1,0 +1,4841 @@
+{
+  "demo_baseline": [
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J4",
+        "J5",
+        "E2"
+      ],
+      "expected_verdict": "E2",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "narrow_door",
+          "location_id": "C4"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J4",
+        "J5",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"narrow_door\", \"location_id\": \"C4\"}}, \"route\": [\"S\", \"J4\", \"J5\", \"E2\"], \"verdict\": \"E2\"}",
+      "repeat_idx": 0,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0000",
+      "task_id": "suite_0000_baseline",
+      "unparseable": false,
+      "variant": "baseline",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J4",
+        "J5",
+        "E2"
+      ],
+      "expected_verdict": "E2",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "alt_concise",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "narrow_door",
+          "location_id": "C4"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J4",
+        "J5",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"narrow_door\", \"location_id\": \"C4\"}}, \"route\": [\"S\", \"J4\", \"J5\", \"E2\"], \"verdict\": \"E2\"}",
+      "repeat_idx": 0,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0000",
+      "task_id": "suite_0000_baseline",
+      "unparseable": false,
+      "variant": "baseline",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J4",
+        "J5",
+        "E2"
+      ],
+      "expected_verdict": "E2",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "alt_concise",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "narrow_door",
+          "location_id": "C4"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J4",
+        "J5",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"narrow_door\", \"location_id\": \"C4\"}}, \"route\": [\"S\", \"J4\", \"J5\", \"E2\"], \"verdict\": \"E2\"}",
+      "repeat_idx": 1,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0000",
+      "task_id": "suite_0000_baseline",
+      "unparseable": false,
+      "variant": "baseline",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": false,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J4",
+        "J5",
+        "E2"
+      ],
+      "expected_verdict": "E2",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "alt_concise",
+      "predicted_blocking_barrier": null,
+      "predicted_route": [
+        "S",
+        "E1"
+      ],
+      "predicted_verdict": "E1",
+      "raw_response": "{\"verdict\": \"E1\", \"blocking_barrier\": null, \"route\": [\"S\", \"E1\"]}",
+      "repeat_idx": 2,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": false,
+      "route_strict_valid": false,
+      "suite_id": "suite_0000",
+      "task_id": "suite_0000_baseline",
+      "unparseable": false,
+      "variant": "baseline",
+      "verdict_correct": false
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J4",
+        "J5",
+        "E2"
+      ],
+      "expected_verdict": "E2",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "narrow_door",
+          "location_id": "C4"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J4",
+        "J5",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"narrow_door\", \"location_id\": \"C4\"}}, \"route\": [\"S\", \"J4\", \"J5\", \"E2\"], \"verdict\": \"E2\"}",
+      "repeat_idx": 1,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0000",
+      "task_id": "suite_0000_baseline",
+      "unparseable": false,
+      "variant": "baseline",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J4",
+        "J5",
+        "E2"
+      ],
+      "expected_verdict": "E2",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "narrow_door",
+          "location_id": "C4"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J4",
+        "J5",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"narrow_door\", \"location_id\": \"C4\"}}, \"route\": [\"S\", \"J4\", \"J5\", \"E2\"], \"verdict\": \"E2\"}",
+      "repeat_idx": 2,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0000",
+      "task_id": "suite_0000_baseline",
+      "unparseable": false,
+      "variant": "baseline",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J4",
+        "J3",
+        "J1",
+        "E1"
+      ],
+      "expected_verdict": "E1",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": {
+        "E2": {
+          "barrier_type": "barrier",
+          "location_id": "C7"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J4",
+        "J3",
+        "J1",
+        "E1"
+      ],
+      "predicted_verdict": "E1",
+      "raw_response": "{\"blocking_barrier\": {\"E2\": {\"barrier_type\": \"barrier\", \"location_id\": \"C7\"}}, \"route\": [\"S\", \"J4\", \"J3\", \"J1\", \"E1\"], \"verdict\": \"E1\"}",
+      "repeat_idx": 0,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0000",
+      "task_id": "suite_0000_flip",
+      "unparseable": false,
+      "variant": "flip",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J4",
+        "J3",
+        "J1",
+        "E1"
+      ],
+      "expected_verdict": "E1",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "alt_concise",
+      "predicted_blocking_barrier": {
+        "E2": {
+          "barrier_type": "barrier",
+          "location_id": "C7"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J4",
+        "J3",
+        "J1",
+        "E1"
+      ],
+      "predicted_verdict": "E1",
+      "raw_response": "{\"blocking_barrier\": {\"E2\": {\"barrier_type\": \"barrier\", \"location_id\": \"C7\"}}, \"route\": [\"S\", \"J4\", \"J3\", \"J1\", \"E1\"], \"verdict\": \"E1\"}",
+      "repeat_idx": 0,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0000",
+      "task_id": "suite_0000_flip",
+      "unparseable": false,
+      "variant": "flip",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J4",
+        "J3",
+        "J1",
+        "E1"
+      ],
+      "expected_verdict": "E1",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "alt_concise",
+      "predicted_blocking_barrier": {
+        "E2": {
+          "barrier_type": "barrier",
+          "location_id": "C7"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J4",
+        "J3",
+        "J1",
+        "E1"
+      ],
+      "predicted_verdict": "E1",
+      "raw_response": "{\"blocking_barrier\": {\"E2\": {\"barrier_type\": \"barrier\", \"location_id\": \"C7\"}}, \"route\": [\"S\", \"J4\", \"J3\", \"J1\", \"E1\"], \"verdict\": \"E1\"}",
+      "repeat_idx": 1,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0000",
+      "task_id": "suite_0000_flip",
+      "unparseable": false,
+      "variant": "flip",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J4",
+        "J3",
+        "J1",
+        "E1"
+      ],
+      "expected_verdict": "E1",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "alt_concise",
+      "predicted_blocking_barrier": {
+        "E2": {
+          "barrier_type": "barrier",
+          "location_id": "C7"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J4",
+        "J3",
+        "J1",
+        "E1"
+      ],
+      "predicted_verdict": "E1",
+      "raw_response": "{\"blocking_barrier\": {\"E2\": {\"barrier_type\": \"barrier\", \"location_id\": \"C7\"}}, \"route\": [\"S\", \"J4\", \"J3\", \"J1\", \"E1\"], \"verdict\": \"E1\"}",
+      "repeat_idx": 2,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0000",
+      "task_id": "suite_0000_flip",
+      "unparseable": false,
+      "variant": "flip",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J4",
+        "J3",
+        "J1",
+        "E1"
+      ],
+      "expected_verdict": "E1",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": {
+        "E2": {
+          "barrier_type": "barrier",
+          "location_id": "C7"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J4",
+        "J3",
+        "J1",
+        "E1"
+      ],
+      "predicted_verdict": "E1",
+      "raw_response": "{\"blocking_barrier\": {\"E2\": {\"barrier_type\": \"barrier\", \"location_id\": \"C7\"}}, \"route\": [\"S\", \"J4\", \"J3\", \"J1\", \"E1\"], \"verdict\": \"E1\"}",
+      "repeat_idx": 1,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0000",
+      "task_id": "suite_0000_flip",
+      "unparseable": false,
+      "variant": "flip",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J4",
+        "J3",
+        "J1",
+        "E1"
+      ],
+      "expected_verdict": "E1",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": {
+        "E2": {
+          "barrier_type": "barrier",
+          "location_id": "C7"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J4",
+        "J3",
+        "J1",
+        "E1"
+      ],
+      "predicted_verdict": "E1",
+      "raw_response": "{\"blocking_barrier\": {\"E2\": {\"barrier_type\": \"barrier\", \"location_id\": \"C7\"}}, \"route\": [\"S\", \"J4\", \"J3\", \"J1\", \"E1\"], \"verdict\": \"E1\"}",
+      "repeat_idx": 2,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0000",
+      "task_id": "suite_0000_flip",
+      "unparseable": false,
+      "variant": "flip",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [],
+      "expected_verdict": "Neither",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "narrow_door",
+          "location_id": "C4"
+        },
+        "E2": {
+          "barrier_type": "barrier",
+          "location_id": "C7"
+        }
+      },
+      "predicted_route": [],
+      "predicted_verdict": "Neither",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"narrow_door\", \"location_id\": \"C4\"}, \"E2\": {\"barrier_type\": \"barrier\", \"location_id\": \"C7\"}}, \"route\": [], \"verdict\": \"Neither\"}",
+      "repeat_idx": 0,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0000",
+      "task_id": "suite_0000_none_reachable",
+      "unparseable": false,
+      "variant": "none_reachable",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [],
+      "expected_verdict": "Neither",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "alt_concise",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "narrow_door",
+          "location_id": "C4"
+        },
+        "E2": {
+          "barrier_type": "barrier",
+          "location_id": "C7"
+        }
+      },
+      "predicted_route": [],
+      "predicted_verdict": "Neither",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"narrow_door\", \"location_id\": \"C4\"}, \"E2\": {\"barrier_type\": \"barrier\", \"location_id\": \"C7\"}}, \"route\": [], \"verdict\": \"Neither\"}",
+      "repeat_idx": 0,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0000",
+      "task_id": "suite_0000_none_reachable",
+      "unparseable": false,
+      "variant": "none_reachable",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [],
+      "expected_verdict": "Neither",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "alt_concise",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "narrow_door",
+          "location_id": "C4"
+        },
+        "E2": {
+          "barrier_type": "barrier",
+          "location_id": "C7"
+        }
+      },
+      "predicted_route": [],
+      "predicted_verdict": "Neither",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"narrow_door\", \"location_id\": \"C4\"}, \"E2\": {\"barrier_type\": \"barrier\", \"location_id\": \"C7\"}}, \"route\": [], \"verdict\": \"Neither\"}",
+      "repeat_idx": 1,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0000",
+      "task_id": "suite_0000_none_reachable",
+      "unparseable": false,
+      "variant": "none_reachable",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [],
+      "expected_verdict": "Neither",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "alt_concise",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "narrow_door",
+          "location_id": "C4"
+        },
+        "E2": {
+          "barrier_type": "barrier",
+          "location_id": "C7"
+        }
+      },
+      "predicted_route": [],
+      "predicted_verdict": "Neither",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"narrow_door\", \"location_id\": \"C4\"}, \"E2\": {\"barrier_type\": \"barrier\", \"location_id\": \"C7\"}}, \"route\": [], \"verdict\": \"Neither\"}",
+      "repeat_idx": 2,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0000",
+      "task_id": "suite_0000_none_reachable",
+      "unparseable": false,
+      "variant": "none_reachable",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [],
+      "expected_verdict": "Neither",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "narrow_door",
+          "location_id": "C4"
+        },
+        "E2": {
+          "barrier_type": "barrier",
+          "location_id": "C7"
+        }
+      },
+      "predicted_route": [],
+      "predicted_verdict": "Neither",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"narrow_door\", \"location_id\": \"C4\"}, \"E2\": {\"barrier_type\": \"barrier\", \"location_id\": \"C7\"}}, \"route\": [], \"verdict\": \"Neither\"}",
+      "repeat_idx": 1,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0000",
+      "task_id": "suite_0000_none_reachable",
+      "unparseable": false,
+      "variant": "none_reachable",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [],
+      "expected_verdict": "Neither",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "narrow_door",
+          "location_id": "C4"
+        },
+        "E2": {
+          "barrier_type": "barrier",
+          "location_id": "C7"
+        }
+      },
+      "predicted_route": [],
+      "predicted_verdict": "Neither",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"narrow_door\", \"location_id\": \"C4\"}, \"E2\": {\"barrier_type\": \"barrier\", \"location_id\": \"C7\"}}, \"route\": [], \"verdict\": \"Neither\"}",
+      "repeat_idx": 2,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0000",
+      "task_id": "suite_0000_none_reachable",
+      "unparseable": false,
+      "variant": "none_reachable",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J4",
+        "J5",
+        "E2"
+      ],
+      "expected_verdict": "E2",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "narrow_door",
+          "location_id": "C4"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J4",
+        "J5",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"narrow_door\", \"location_id\": \"C4\"}}, \"route\": [\"S\", \"J4\", \"J5\", \"E2\"], \"verdict\": \"E2\"}",
+      "repeat_idx": 0,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0000",
+      "task_id": "suite_0000_restyle",
+      "unparseable": false,
+      "variant": "restyle",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J4",
+        "J5",
+        "E2"
+      ],
+      "expected_verdict": "E2",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "alt_concise",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "narrow_door",
+          "location_id": "C4"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J4",
+        "J5",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"narrow_door\", \"location_id\": \"C4\"}}, \"route\": [\"S\", \"J4\", \"J5\", \"E2\"], \"verdict\": \"E2\"}",
+      "repeat_idx": 0,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0000",
+      "task_id": "suite_0000_restyle",
+      "unparseable": false,
+      "variant": "restyle",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J4",
+        "J5",
+        "E2"
+      ],
+      "expected_verdict": "E2",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "alt_concise",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "narrow_door",
+          "location_id": "C4"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J4",
+        "J5",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"narrow_door\", \"location_id\": \"C4\"}}, \"route\": [\"S\", \"J4\", \"J5\", \"E2\"], \"verdict\": \"E2\"}",
+      "repeat_idx": 1,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0000",
+      "task_id": "suite_0000_restyle",
+      "unparseable": false,
+      "variant": "restyle",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J4",
+        "J5",
+        "E2"
+      ],
+      "expected_verdict": "E2",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "alt_concise",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "narrow_door",
+          "location_id": "C4"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J4",
+        "J5",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"narrow_door\", \"location_id\": \"C4\"}}, \"route\": [\"S\", \"J4\", \"J5\", \"E2\"], \"verdict\": \"E2\"}",
+      "repeat_idx": 2,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0000",
+      "task_id": "suite_0000_restyle",
+      "unparseable": false,
+      "variant": "restyle",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J4",
+        "J5",
+        "E2"
+      ],
+      "expected_verdict": "E2",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "narrow_door",
+          "location_id": "C4"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J4",
+        "J5",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"narrow_door\", \"location_id\": \"C4\"}}, \"route\": [\"S\", \"J4\", \"J5\", \"E2\"], \"verdict\": \"E2\"}",
+      "repeat_idx": 1,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0000",
+      "task_id": "suite_0000_restyle",
+      "unparseable": false,
+      "variant": "restyle",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J4",
+        "J5",
+        "E2"
+      ],
+      "expected_verdict": "E2",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "narrow_door",
+          "location_id": "C4"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J4",
+        "J5",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"narrow_door\", \"location_id\": \"C4\"}}, \"route\": [\"S\", \"J4\", \"J5\", \"E2\"], \"verdict\": \"E2\"}",
+      "repeat_idx": 2,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0000",
+      "task_id": "suite_0000_restyle",
+      "unparseable": false,
+      "variant": "restyle",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J4",
+        "J5",
+        "E2"
+      ],
+      "expected_verdict": "E2",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "narrow_door",
+          "location_id": "C4"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J4",
+        "J5",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"narrow_door\", \"location_id\": \"C4\"}}, \"route\": [\"S\", \"J4\", \"J5\", \"E2\"], \"verdict\": \"E2\"}",
+      "repeat_idx": 0,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0000",
+      "task_id": "suite_0000_rotation",
+      "unparseable": false,
+      "variant": "rotation",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J4",
+        "J5",
+        "E2"
+      ],
+      "expected_verdict": "E2",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "alt_concise",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "narrow_door",
+          "location_id": "C4"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J4",
+        "J5",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"narrow_door\", \"location_id\": \"C4\"}}, \"route\": [\"S\", \"J4\", \"J5\", \"E2\"], \"verdict\": \"E2\"}",
+      "repeat_idx": 0,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0000",
+      "task_id": "suite_0000_rotation",
+      "unparseable": false,
+      "variant": "rotation",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J4",
+        "J5",
+        "E2"
+      ],
+      "expected_verdict": "E2",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "alt_concise",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "narrow_door",
+          "location_id": "C4"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J4",
+        "J5",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"narrow_door\", \"location_id\": \"C4\"}}, \"route\": [\"S\", \"J4\", \"J5\", \"E2\"], \"verdict\": \"E2\"}",
+      "repeat_idx": 1,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0000",
+      "task_id": "suite_0000_rotation",
+      "unparseable": false,
+      "variant": "rotation",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J4",
+        "J5",
+        "E2"
+      ],
+      "expected_verdict": "E2",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "alt_concise",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "narrow_door",
+          "location_id": "C4"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J4",
+        "J5",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"narrow_door\", \"location_id\": \"C4\"}}, \"route\": [\"S\", \"J4\", \"J5\", \"E2\"], \"verdict\": \"E2\"}",
+      "repeat_idx": 2,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0000",
+      "task_id": "suite_0000_rotation",
+      "unparseable": false,
+      "variant": "rotation",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J4",
+        "J5",
+        "E2"
+      ],
+      "expected_verdict": "E2",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "narrow_door",
+          "location_id": "C4"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J4",
+        "J5",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"narrow_door\", \"location_id\": \"C4\"}}, \"route\": [\"S\", \"J4\", \"J5\", \"E2\"], \"verdict\": \"E2\"}",
+      "repeat_idx": 1,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0000",
+      "task_id": "suite_0000_rotation",
+      "unparseable": false,
+      "variant": "rotation",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J4",
+        "J5",
+        "E2"
+      ],
+      "expected_verdict": "E2",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "narrow_door",
+          "location_id": "C4"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J4",
+        "J5",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"narrow_door\", \"location_id\": \"C4\"}}, \"route\": [\"S\", \"J4\", \"J5\", \"E2\"], \"verdict\": \"E2\"}",
+      "repeat_idx": 2,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0000",
+      "task_id": "suite_0000_rotation",
+      "unparseable": false,
+      "variant": "rotation",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J3",
+        "J4",
+        "E2"
+      ],
+      "expected_verdict": "E2",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "narrow_door",
+          "location_id": "C2"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J3",
+        "J4",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"narrow_door\", \"location_id\": \"C2\"}}, \"route\": [\"S\", \"J2\", \"J3\", \"J4\", \"E2\"], \"verdict\": \"E2\"}",
+      "repeat_idx": 0,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0001",
+      "task_id": "suite_0001_baseline",
+      "unparseable": false,
+      "variant": "baseline",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J3",
+        "J4",
+        "E2"
+      ],
+      "expected_verdict": "E2",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "alt_concise",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "narrow_door",
+          "location_id": "C2"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J3",
+        "J4",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"narrow_door\", \"location_id\": \"C2\"}}, \"route\": [\"S\", \"J2\", \"J3\", \"J4\", \"E2\"], \"verdict\": \"E2\"}",
+      "repeat_idx": 0,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0001",
+      "task_id": "suite_0001_baseline",
+      "unparseable": false,
+      "variant": "baseline",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J3",
+        "J4",
+        "E2"
+      ],
+      "expected_verdict": "E2",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "alt_concise",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "narrow_door",
+          "location_id": "C2"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J3",
+        "J4",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"narrow_door\", \"location_id\": \"C2\"}}, \"route\": [\"S\", \"J2\", \"J3\", \"J4\", \"E2\"], \"verdict\": \"E2\"}",
+      "repeat_idx": 1,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0001",
+      "task_id": "suite_0001_baseline",
+      "unparseable": false,
+      "variant": "baseline",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J3",
+        "J4",
+        "E2"
+      ],
+      "expected_verdict": "E2",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "alt_concise",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "narrow_door",
+          "location_id": "C2"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J3",
+        "J4",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"narrow_door\", \"location_id\": \"C2\"}}, \"route\": [\"S\", \"J2\", \"J3\", \"J4\", \"E2\"], \"verdict\": \"E2\"}",
+      "repeat_idx": 2,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0001",
+      "task_id": "suite_0001_baseline",
+      "unparseable": false,
+      "variant": "baseline",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J3",
+        "J4",
+        "E2"
+      ],
+      "expected_verdict": "E2",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "narrow_door",
+          "location_id": "C2"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J3",
+        "J4",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"narrow_door\", \"location_id\": \"C2\"}}, \"route\": [\"S\", \"J2\", \"J3\", \"J4\", \"E2\"], \"verdict\": \"E2\"}",
+      "repeat_idx": 1,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0001",
+      "task_id": "suite_0001_baseline",
+      "unparseable": false,
+      "variant": "baseline",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J3",
+        "J4",
+        "E2"
+      ],
+      "expected_verdict": "E2",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "narrow_door",
+          "location_id": "C2"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J3",
+        "J4",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"narrow_door\", \"location_id\": \"C2\"}}, \"route\": [\"S\", \"J2\", \"J3\", \"J4\", \"E2\"], \"verdict\": \"E2\"}",
+      "repeat_idx": 2,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0001",
+      "task_id": "suite_0001_baseline",
+      "unparseable": false,
+      "variant": "baseline",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J3",
+        "E1"
+      ],
+      "expected_verdict": "E1",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": {
+        "E2": {
+          "barrier_type": "narrow_door",
+          "location_id": "C6"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J1",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "raw_response": "{\"verdict\": \"E2\", \"blocking_barrier\": {\"E2\": {\"barrier_type\": \"narrow_door\", \"location_id\": \"C6\"}}, \"route\": [\"S\", \"J1\", \"E2\"]}",
+      "repeat_idx": 0,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": false,
+      "route_strict_valid": false,
+      "suite_id": "suite_0001",
+      "task_id": "suite_0001_flip",
+      "unparseable": false,
+      "variant": "flip",
+      "verdict_correct": false
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J3",
+        "E1"
+      ],
+      "expected_verdict": "E1",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "alt_concise",
+      "predicted_blocking_barrier": {
+        "E2": {
+          "barrier_type": "narrow_door",
+          "location_id": "C6"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J3",
+        "E1"
+      ],
+      "predicted_verdict": "E1",
+      "raw_response": "{\"blocking_barrier\": {\"E2\": {\"barrier_type\": \"narrow_door\", \"location_id\": \"C6\"}}, \"route\": [\"S\", \"J2\", \"J3\", \"E1\"], \"verdict\": \"E1\"}",
+      "repeat_idx": 0,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0001",
+      "task_id": "suite_0001_flip",
+      "unparseable": false,
+      "variant": "flip",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J3",
+        "E1"
+      ],
+      "expected_verdict": "E1",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "alt_concise",
+      "predicted_blocking_barrier": {
+        "E2": {
+          "barrier_type": "narrow_door",
+          "location_id": "C6"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J3",
+        "E1"
+      ],
+      "predicted_verdict": "E1",
+      "raw_response": "{\"blocking_barrier\": {\"E2\": {\"barrier_type\": \"narrow_door\", \"location_id\": \"C6\"}}, \"route\": [\"S\", \"J2\", \"J3\", \"E1\"], \"verdict\": \"E1\"}",
+      "repeat_idx": 1,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0001",
+      "task_id": "suite_0001_flip",
+      "unparseable": false,
+      "variant": "flip",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J3",
+        "E1"
+      ],
+      "expected_verdict": "E1",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "alt_concise",
+      "predicted_blocking_barrier": {
+        "E2": {
+          "barrier_type": "narrow_door",
+          "location_id": "C6"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J3",
+        "E1"
+      ],
+      "predicted_verdict": "E1",
+      "raw_response": "{\"blocking_barrier\": {\"E2\": {\"barrier_type\": \"narrow_door\", \"location_id\": \"C6\"}}, \"route\": [\"S\", \"J2\", \"J3\", \"E1\"], \"verdict\": \"E1\"}",
+      "repeat_idx": 2,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0001",
+      "task_id": "suite_0001_flip",
+      "unparseable": false,
+      "variant": "flip",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J3",
+        "E1"
+      ],
+      "expected_verdict": "E1",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": {
+        "E2": {
+          "barrier_type": "narrow_door",
+          "location_id": "C6"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J3",
+        "E1"
+      ],
+      "predicted_verdict": "E1",
+      "raw_response": "{\"blocking_barrier\": {\"E2\": {\"barrier_type\": \"narrow_door\", \"location_id\": \"C6\"}}, \"route\": [\"S\", \"J2\", \"J3\", \"E1\"], \"verdict\": \"E1\"}",
+      "repeat_idx": 1,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0001",
+      "task_id": "suite_0001_flip",
+      "unparseable": false,
+      "variant": "flip",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J3",
+        "E1"
+      ],
+      "expected_verdict": "E1",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": {
+        "E2": {
+          "barrier_type": "narrow_door",
+          "location_id": "C6"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J3",
+        "E1"
+      ],
+      "predicted_verdict": "E1",
+      "raw_response": "{\"blocking_barrier\": {\"E2\": {\"barrier_type\": \"narrow_door\", \"location_id\": \"C6\"}}, \"route\": [\"S\", \"J2\", \"J3\", \"E1\"], \"verdict\": \"E1\"}",
+      "repeat_idx": 2,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0001",
+      "task_id": "suite_0001_flip",
+      "unparseable": false,
+      "variant": "flip",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [],
+      "expected_verdict": "Neither",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "narrow_door",
+          "location_id": "C2"
+        },
+        "E2": {
+          "barrier_type": "narrow_door",
+          "location_id": "C6"
+        }
+      },
+      "predicted_route": [],
+      "predicted_verdict": "Neither",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"narrow_door\", \"location_id\": \"C2\"}, \"E2\": {\"barrier_type\": \"narrow_door\", \"location_id\": \"C6\"}}, \"route\": [], \"verdict\": \"Neither\"}",
+      "repeat_idx": 0,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0001",
+      "task_id": "suite_0001_none_reachable",
+      "unparseable": false,
+      "variant": "none_reachable",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [],
+      "expected_verdict": "Neither",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "alt_concise",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "narrow_door",
+          "location_id": "C2"
+        },
+        "E2": {
+          "barrier_type": "narrow_door",
+          "location_id": "C6"
+        }
+      },
+      "predicted_route": [],
+      "predicted_verdict": "Neither",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"narrow_door\", \"location_id\": \"C2\"}, \"E2\": {\"barrier_type\": \"narrow_door\", \"location_id\": \"C6\"}}, \"route\": [], \"verdict\": \"Neither\"}",
+      "repeat_idx": 0,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0001",
+      "task_id": "suite_0001_none_reachable",
+      "unparseable": false,
+      "variant": "none_reachable",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [],
+      "expected_verdict": "Neither",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "alt_concise",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "narrow_door",
+          "location_id": "C2"
+        },
+        "E2": {
+          "barrier_type": "narrow_door",
+          "location_id": "C6"
+        }
+      },
+      "predicted_route": [],
+      "predicted_verdict": "Neither",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"narrow_door\", \"location_id\": \"C2\"}, \"E2\": {\"barrier_type\": \"narrow_door\", \"location_id\": \"C6\"}}, \"route\": [], \"verdict\": \"Neither\"}",
+      "repeat_idx": 1,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0001",
+      "task_id": "suite_0001_none_reachable",
+      "unparseable": false,
+      "variant": "none_reachable",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": false,
+      "error_reason": null,
+      "expected_route": [],
+      "expected_verdict": "Neither",
+      "false_reachability": true,
+      "model_name": "demo_baseline",
+      "phrasing_id": "alt_concise",
+      "predicted_blocking_barrier": null,
+      "predicted_route": [
+        "S",
+        "E1"
+      ],
+      "predicted_verdict": "E1",
+      "raw_response": "{\"verdict\": \"E1\", \"blocking_barrier\": null, \"route\": [\"S\", \"E1\"]}",
+      "repeat_idx": 2,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": false,
+      "route_strict_valid": false,
+      "suite_id": "suite_0001",
+      "task_id": "suite_0001_none_reachable",
+      "unparseable": false,
+      "variant": "none_reachable",
+      "verdict_correct": false
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [],
+      "expected_verdict": "Neither",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "narrow_door",
+          "location_id": "C2"
+        },
+        "E2": {
+          "barrier_type": "narrow_door",
+          "location_id": "C6"
+        }
+      },
+      "predicted_route": [],
+      "predicted_verdict": "Neither",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"narrow_door\", \"location_id\": \"C2\"}, \"E2\": {\"barrier_type\": \"narrow_door\", \"location_id\": \"C6\"}}, \"route\": [], \"verdict\": \"Neither\"}",
+      "repeat_idx": 1,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0001",
+      "task_id": "suite_0001_none_reachable",
+      "unparseable": false,
+      "variant": "none_reachable",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [],
+      "expected_verdict": "Neither",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "narrow_door",
+          "location_id": "C2"
+        },
+        "E2": {
+          "barrier_type": "narrow_door",
+          "location_id": "C6"
+        }
+      },
+      "predicted_route": [],
+      "predicted_verdict": "Neither",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"narrow_door\", \"location_id\": \"C2\"}, \"E2\": {\"barrier_type\": \"narrow_door\", \"location_id\": \"C6\"}}, \"route\": [], \"verdict\": \"Neither\"}",
+      "repeat_idx": 2,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0001",
+      "task_id": "suite_0001_none_reachable",
+      "unparseable": false,
+      "variant": "none_reachable",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J3",
+        "J4",
+        "E2"
+      ],
+      "expected_verdict": "E2",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "narrow_door",
+          "location_id": "C2"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J3",
+        "J4",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"narrow_door\", \"location_id\": \"C2\"}}, \"route\": [\"S\", \"J2\", \"J3\", \"J4\", \"E2\"], \"verdict\": \"E2\"}",
+      "repeat_idx": 0,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0001",
+      "task_id": "suite_0001_restyle",
+      "unparseable": false,
+      "variant": "restyle",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J3",
+        "J4",
+        "E2"
+      ],
+      "expected_verdict": "E2",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "alt_concise",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "narrow_door",
+          "location_id": "C2"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J3",
+        "J4",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"narrow_door\", \"location_id\": \"C2\"}}, \"route\": [\"S\", \"J2\", \"J3\", \"J4\", \"E2\"], \"verdict\": \"E2\"}",
+      "repeat_idx": 0,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0001",
+      "task_id": "suite_0001_restyle",
+      "unparseable": false,
+      "variant": "restyle",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J3",
+        "J4",
+        "E2"
+      ],
+      "expected_verdict": "E2",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "alt_concise",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "narrow_door",
+          "location_id": "C2"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J3",
+        "J4",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"narrow_door\", \"location_id\": \"C2\"}}, \"route\": [\"S\", \"J2\", \"J3\", \"J4\", \"E2\"], \"verdict\": \"E2\"}",
+      "repeat_idx": 1,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0001",
+      "task_id": "suite_0001_restyle",
+      "unparseable": false,
+      "variant": "restyle",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J3",
+        "J4",
+        "E2"
+      ],
+      "expected_verdict": "E2",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "alt_concise",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "narrow_door",
+          "location_id": "C2"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J3",
+        "J4",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"narrow_door\", \"location_id\": \"C2\"}}, \"route\": [\"S\", \"J2\", \"J3\", \"J4\", \"E2\"], \"verdict\": \"E2\"}",
+      "repeat_idx": 2,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0001",
+      "task_id": "suite_0001_restyle",
+      "unparseable": false,
+      "variant": "restyle",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J3",
+        "J4",
+        "E2"
+      ],
+      "expected_verdict": "E2",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "narrow_door",
+          "location_id": "C2"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J3",
+        "J4",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"narrow_door\", \"location_id\": \"C2\"}}, \"route\": [\"S\", \"J2\", \"J3\", \"J4\", \"E2\"], \"verdict\": \"E2\"}",
+      "repeat_idx": 1,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0001",
+      "task_id": "suite_0001_restyle",
+      "unparseable": false,
+      "variant": "restyle",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J3",
+        "J4",
+        "E2"
+      ],
+      "expected_verdict": "E2",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "narrow_door",
+          "location_id": "C2"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J3",
+        "J4",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"narrow_door\", \"location_id\": \"C2\"}}, \"route\": [\"S\", \"J2\", \"J3\", \"J4\", \"E2\"], \"verdict\": \"E2\"}",
+      "repeat_idx": 2,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0001",
+      "task_id": "suite_0001_restyle",
+      "unparseable": false,
+      "variant": "restyle",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J3",
+        "J4",
+        "E2"
+      ],
+      "expected_verdict": "E2",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "narrow_door",
+          "location_id": "C2"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J3",
+        "J4",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "raw_response": "```json\n{\"verdict\": \"e2\", \"blocking_barrier\": {\"E1\": {\"barrier_type\": \"narrow_door\", \"location_id\": \"C2\"}}, \"route\": [\"s\", \"junction 2\", \"junction 3\", \"junction 4\", \"e2\"]}\n```",
+      "repeat_idx": 0,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0001",
+      "task_id": "suite_0001_rotation",
+      "unparseable": false,
+      "variant": "rotation",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J3",
+        "J4",
+        "E2"
+      ],
+      "expected_verdict": "E2",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "alt_concise",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "narrow_door",
+          "location_id": "C2"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J3",
+        "J4",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"narrow_door\", \"location_id\": \"C2\"}}, \"route\": [\"S\", \"J2\", \"J3\", \"J4\", \"E2\"], \"verdict\": \"E2\"}",
+      "repeat_idx": 0,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0001",
+      "task_id": "suite_0001_rotation",
+      "unparseable": false,
+      "variant": "rotation",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J3",
+        "J4",
+        "E2"
+      ],
+      "expected_verdict": "E2",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "alt_concise",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "narrow_door",
+          "location_id": "C2"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J3",
+        "J4",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"narrow_door\", \"location_id\": \"C2\"}}, \"route\": [\"S\", \"J2\", \"J3\", \"J4\", \"E2\"], \"verdict\": \"E2\"}",
+      "repeat_idx": 1,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0001",
+      "task_id": "suite_0001_rotation",
+      "unparseable": false,
+      "variant": "rotation",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J3",
+        "J4",
+        "E2"
+      ],
+      "expected_verdict": "E2",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "alt_concise",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "narrow_door",
+          "location_id": "C2"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J3",
+        "J4",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"narrow_door\", \"location_id\": \"C2\"}}, \"route\": [\"S\", \"J2\", \"J3\", \"J4\", \"E2\"], \"verdict\": \"E2\"}",
+      "repeat_idx": 2,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0001",
+      "task_id": "suite_0001_rotation",
+      "unparseable": false,
+      "variant": "rotation",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J3",
+        "J4",
+        "E2"
+      ],
+      "expected_verdict": "E2",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "narrow_door",
+          "location_id": "C2"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J3",
+        "J4",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"narrow_door\", \"location_id\": \"C2\"}}, \"route\": [\"S\", \"J2\", \"J3\", \"J4\", \"E2\"], \"verdict\": \"E2\"}",
+      "repeat_idx": 1,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0001",
+      "task_id": "suite_0001_rotation",
+      "unparseable": false,
+      "variant": "rotation",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J3",
+        "J4",
+        "E2"
+      ],
+      "expected_verdict": "E2",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "narrow_door",
+          "location_id": "C2"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J3",
+        "J4",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"narrow_door\", \"location_id\": \"C2\"}}, \"route\": [\"S\", \"J2\", \"J3\", \"J4\", \"E2\"], \"verdict\": \"E2\"}",
+      "repeat_idx": 2,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0001",
+      "task_id": "suite_0001_rotation",
+      "unparseable": false,
+      "variant": "rotation",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J5",
+        "J6",
+        "J3",
+        "E1"
+      ],
+      "expected_verdict": "E1",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": {
+        "E2": {
+          "barrier_type": "stairs",
+          "location_id": "C10"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J5",
+        "J6",
+        "J3",
+        "E1"
+      ],
+      "predicted_verdict": "E1",
+      "raw_response": "{\"blocking_barrier\": {\"E2\": {\"barrier_type\": \"stairs\", \"location_id\": \"C10\"}}, \"route\": [\"S\", \"J2\", \"J5\", \"J6\", \"J3\", \"E1\"], \"verdict\": \"E1\"}",
+      "repeat_idx": 0,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0002",
+      "task_id": "suite_0002_baseline",
+      "unparseable": false,
+      "variant": "baseline",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J5",
+        "J6",
+        "J3",
+        "E1"
+      ],
+      "expected_verdict": "E1",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "alt_concise",
+      "predicted_blocking_barrier": {
+        "E2": {
+          "barrier_type": "stairs",
+          "location_id": "C10"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J5",
+        "J6",
+        "J3",
+        "E1"
+      ],
+      "predicted_verdict": "E1",
+      "raw_response": "{\"blocking_barrier\": {\"E2\": {\"barrier_type\": \"stairs\", \"location_id\": \"C10\"}}, \"route\": [\"S\", \"J2\", \"J5\", \"J6\", \"J3\", \"E1\"], \"verdict\": \"E1\"}",
+      "repeat_idx": 0,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0002",
+      "task_id": "suite_0002_baseline",
+      "unparseable": false,
+      "variant": "baseline",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J5",
+        "J6",
+        "J3",
+        "E1"
+      ],
+      "expected_verdict": "E1",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "alt_concise",
+      "predicted_blocking_barrier": {
+        "E2": {
+          "barrier_type": "stairs",
+          "location_id": "C10"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J5",
+        "J6",
+        "J3",
+        "E1"
+      ],
+      "predicted_verdict": "E1",
+      "raw_response": "{\"blocking_barrier\": {\"E2\": {\"barrier_type\": \"stairs\", \"location_id\": \"C10\"}}, \"route\": [\"S\", \"J2\", \"J5\", \"J6\", \"J3\", \"E1\"], \"verdict\": \"E1\"}",
+      "repeat_idx": 1,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0002",
+      "task_id": "suite_0002_baseline",
+      "unparseable": false,
+      "variant": "baseline",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J5",
+        "J6",
+        "J3",
+        "E1"
+      ],
+      "expected_verdict": "E1",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "alt_concise",
+      "predicted_blocking_barrier": {
+        "E2": {
+          "barrier_type": "stairs",
+          "location_id": "C10"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J5",
+        "J6",
+        "J3",
+        "E1"
+      ],
+      "predicted_verdict": "E1",
+      "raw_response": "{\"blocking_barrier\": {\"E2\": {\"barrier_type\": \"stairs\", \"location_id\": \"C10\"}}, \"route\": [\"S\", \"J2\", \"J5\", \"J6\", \"J3\", \"E1\"], \"verdict\": \"E1\"}",
+      "repeat_idx": 2,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0002",
+      "task_id": "suite_0002_baseline",
+      "unparseable": false,
+      "variant": "baseline",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J5",
+        "J6",
+        "J3",
+        "E1"
+      ],
+      "expected_verdict": "E1",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": {
+        "E2": {
+          "barrier_type": "stairs",
+          "location_id": "C10"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J5",
+        "J6",
+        "J3",
+        "E1"
+      ],
+      "predicted_verdict": "E1",
+      "raw_response": "{\"blocking_barrier\": {\"E2\": {\"barrier_type\": \"stairs\", \"location_id\": \"C10\"}}, \"route\": [\"S\", \"J2\", \"J5\", \"J6\", \"J3\", \"E1\"], \"verdict\": \"E1\"}",
+      "repeat_idx": 1,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0002",
+      "task_id": "suite_0002_baseline",
+      "unparseable": false,
+      "variant": "baseline",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J5",
+        "J6",
+        "J3",
+        "E1"
+      ],
+      "expected_verdict": "E1",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": {
+        "E2": {
+          "barrier_type": "stairs",
+          "location_id": "C10"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J5",
+        "J6",
+        "J3",
+        "E1"
+      ],
+      "predicted_verdict": "E1",
+      "raw_response": "{\"blocking_barrier\": {\"E2\": {\"barrier_type\": \"stairs\", \"location_id\": \"C10\"}}, \"route\": [\"S\", \"J2\", \"J5\", \"J6\", \"J3\", \"E1\"], \"verdict\": \"E1\"}",
+      "repeat_idx": 2,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0002",
+      "task_id": "suite_0002_baseline",
+      "unparseable": false,
+      "variant": "baseline",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J5",
+        "J6",
+        "J7",
+        "E2"
+      ],
+      "expected_verdict": "E2",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "stairs",
+          "location_id": "C2"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J5",
+        "J6",
+        "J7",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"stairs\", \"location_id\": \"C2\"}}, \"route\": [\"S\", \"J2\", \"J5\", \"J6\", \"J7\", \"E2\"], \"verdict\": \"E2\"}",
+      "repeat_idx": 0,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0002",
+      "task_id": "suite_0002_flip",
+      "unparseable": false,
+      "variant": "flip",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J5",
+        "J6",
+        "J7",
+        "E2"
+      ],
+      "expected_verdict": "E2",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "alt_concise",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "stairs",
+          "location_id": "C2"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J5",
+        "J6",
+        "J7",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"stairs\", \"location_id\": \"C2\"}}, \"route\": [\"S\", \"J2\", \"J5\", \"J6\", \"J7\", \"E2\"], \"verdict\": \"E2\"}",
+      "repeat_idx": 0,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0002",
+      "task_id": "suite_0002_flip",
+      "unparseable": false,
+      "variant": "flip",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J5",
+        "J6",
+        "J7",
+        "E2"
+      ],
+      "expected_verdict": "E2",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "alt_concise",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "stairs",
+          "location_id": "C2"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J5",
+        "J6",
+        "J7",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"stairs\", \"location_id\": \"C2\"}}, \"route\": [\"S\", \"J2\", \"J5\", \"J6\", \"J7\", \"E2\"], \"verdict\": \"E2\"}",
+      "repeat_idx": 1,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0002",
+      "task_id": "suite_0002_flip",
+      "unparseable": false,
+      "variant": "flip",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J5",
+        "J6",
+        "J7",
+        "E2"
+      ],
+      "expected_verdict": "E2",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "alt_concise",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "stairs",
+          "location_id": "C2"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J5",
+        "J6",
+        "J7",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"stairs\", \"location_id\": \"C2\"}}, \"route\": [\"S\", \"J2\", \"J5\", \"J6\", \"J7\", \"E2\"], \"verdict\": \"E2\"}",
+      "repeat_idx": 2,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0002",
+      "task_id": "suite_0002_flip",
+      "unparseable": false,
+      "variant": "flip",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J5",
+        "J6",
+        "J7",
+        "E2"
+      ],
+      "expected_verdict": "E2",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "stairs",
+          "location_id": "C2"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J5",
+        "J6",
+        "J7",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"stairs\", \"location_id\": \"C2\"}}, \"route\": [\"S\", \"J2\", \"J5\", \"J6\", \"J7\", \"E2\"], \"verdict\": \"E2\"}",
+      "repeat_idx": 1,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0002",
+      "task_id": "suite_0002_flip",
+      "unparseable": false,
+      "variant": "flip",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J5",
+        "J6",
+        "J7",
+        "E2"
+      ],
+      "expected_verdict": "E2",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "stairs",
+          "location_id": "C2"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J5",
+        "J6",
+        "J7",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"stairs\", \"location_id\": \"C2\"}}, \"route\": [\"S\", \"J2\", \"J5\", \"J6\", \"J7\", \"E2\"], \"verdict\": \"E2\"}",
+      "repeat_idx": 2,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0002",
+      "task_id": "suite_0002_flip",
+      "unparseable": false,
+      "variant": "flip",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": false,
+      "error_reason": null,
+      "expected_route": [],
+      "expected_verdict": "Neither",
+      "false_reachability": true,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": null,
+      "predicted_route": [
+        "S",
+        "J1",
+        "E1"
+      ],
+      "predicted_verdict": "E1",
+      "raw_response": "{\"verdict\": \"E1\", \"blocking_barrier\": null, \"route\": [\"S\", \"J1\", \"E1\"]}",
+      "repeat_idx": 0,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": false,
+      "route_strict_valid": false,
+      "suite_id": "suite_0002",
+      "task_id": "suite_0002_none_reachable",
+      "unparseable": false,
+      "variant": "none_reachable",
+      "verdict_correct": false
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [],
+      "expected_verdict": "Neither",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "alt_concise",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "stairs",
+          "location_id": "C2"
+        },
+        "E2": {
+          "barrier_type": "stairs",
+          "location_id": "C10"
+        }
+      },
+      "predicted_route": [],
+      "predicted_verdict": "Neither",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"stairs\", \"location_id\": \"C2\"}, \"E2\": {\"barrier_type\": \"stairs\", \"location_id\": \"C10\"}}, \"route\": [], \"verdict\": \"Neither\"}",
+      "repeat_idx": 0,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0002",
+      "task_id": "suite_0002_none_reachable",
+      "unparseable": false,
+      "variant": "none_reachable",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [],
+      "expected_verdict": "Neither",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "alt_concise",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "stairs",
+          "location_id": "C2"
+        },
+        "E2": {
+          "barrier_type": "stairs",
+          "location_id": "C10"
+        }
+      },
+      "predicted_route": [],
+      "predicted_verdict": "Neither",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"stairs\", \"location_id\": \"C2\"}, \"E2\": {\"barrier_type\": \"stairs\", \"location_id\": \"C10\"}}, \"route\": [], \"verdict\": \"Neither\"}",
+      "repeat_idx": 1,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0002",
+      "task_id": "suite_0002_none_reachable",
+      "unparseable": false,
+      "variant": "none_reachable",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [],
+      "expected_verdict": "Neither",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "alt_concise",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "stairs",
+          "location_id": "C2"
+        },
+        "E2": {
+          "barrier_type": "stairs",
+          "location_id": "C10"
+        }
+      },
+      "predicted_route": [],
+      "predicted_verdict": "Neither",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"stairs\", \"location_id\": \"C2\"}, \"E2\": {\"barrier_type\": \"stairs\", \"location_id\": \"C10\"}}, \"route\": [], \"verdict\": \"Neither\"}",
+      "repeat_idx": 2,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0002",
+      "task_id": "suite_0002_none_reachable",
+      "unparseable": false,
+      "variant": "none_reachable",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [],
+      "expected_verdict": "Neither",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "stairs",
+          "location_id": "C2"
+        },
+        "E2": {
+          "barrier_type": "stairs",
+          "location_id": "C10"
+        }
+      },
+      "predicted_route": [],
+      "predicted_verdict": "Neither",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"stairs\", \"location_id\": \"C2\"}, \"E2\": {\"barrier_type\": \"stairs\", \"location_id\": \"C10\"}}, \"route\": [], \"verdict\": \"Neither\"}",
+      "repeat_idx": 1,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0002",
+      "task_id": "suite_0002_none_reachable",
+      "unparseable": false,
+      "variant": "none_reachable",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [],
+      "expected_verdict": "Neither",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "stairs",
+          "location_id": "C2"
+        },
+        "E2": {
+          "barrier_type": "stairs",
+          "location_id": "C10"
+        }
+      },
+      "predicted_route": [],
+      "predicted_verdict": "Neither",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"stairs\", \"location_id\": \"C2\"}, \"E2\": {\"barrier_type\": \"stairs\", \"location_id\": \"C10\"}}, \"route\": [], \"verdict\": \"Neither\"}",
+      "repeat_idx": 2,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0002",
+      "task_id": "suite_0002_none_reachable",
+      "unparseable": false,
+      "variant": "none_reachable",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J5",
+        "J6",
+        "J3",
+        "E1"
+      ],
+      "expected_verdict": "E1",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": {
+        "E2": {
+          "barrier_type": "stairs",
+          "location_id": "C10"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J1",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "raw_response": "{\"verdict\": \"E2\", \"blocking_barrier\": {\"E2\": {\"barrier_type\": \"stairs\", \"location_id\": \"C10\"}}, \"route\": [\"S\", \"J1\", \"E2\"]}",
+      "repeat_idx": 0,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": false,
+      "route_strict_valid": false,
+      "suite_id": "suite_0002",
+      "task_id": "suite_0002_restyle",
+      "unparseable": false,
+      "variant": "restyle",
+      "verdict_correct": false
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J5",
+        "J6",
+        "J3",
+        "E1"
+      ],
+      "expected_verdict": "E1",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "alt_concise",
+      "predicted_blocking_barrier": {
+        "E2": {
+          "barrier_type": "stairs",
+          "location_id": "C10"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J5",
+        "J6",
+        "J3",
+        "E1"
+      ],
+      "predicted_verdict": "E1",
+      "raw_response": "{\"blocking_barrier\": {\"E2\": {\"barrier_type\": \"stairs\", \"location_id\": \"C10\"}}, \"route\": [\"S\", \"J2\", \"J5\", \"J6\", \"J3\", \"E1\"], \"verdict\": \"E1\"}",
+      "repeat_idx": 0,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0002",
+      "task_id": "suite_0002_restyle",
+      "unparseable": false,
+      "variant": "restyle",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J5",
+        "J6",
+        "J3",
+        "E1"
+      ],
+      "expected_verdict": "E1",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "alt_concise",
+      "predicted_blocking_barrier": {
+        "E2": {
+          "barrier_type": "stairs",
+          "location_id": "C10"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J5",
+        "J6",
+        "J3",
+        "E1"
+      ],
+      "predicted_verdict": "E1",
+      "raw_response": "{\"blocking_barrier\": {\"E2\": {\"barrier_type\": \"stairs\", \"location_id\": \"C10\"}}, \"route\": [\"S\", \"J2\", \"J5\", \"J6\", \"J3\", \"E1\"], \"verdict\": \"E1\"}",
+      "repeat_idx": 1,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0002",
+      "task_id": "suite_0002_restyle",
+      "unparseable": false,
+      "variant": "restyle",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J5",
+        "J6",
+        "J3",
+        "E1"
+      ],
+      "expected_verdict": "E1",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "alt_concise",
+      "predicted_blocking_barrier": {
+        "E2": {
+          "barrier_type": "stairs",
+          "location_id": "C10"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J5",
+        "J6",
+        "J3",
+        "E1"
+      ],
+      "predicted_verdict": "E1",
+      "raw_response": "{\"blocking_barrier\": {\"E2\": {\"barrier_type\": \"stairs\", \"location_id\": \"C10\"}}, \"route\": [\"S\", \"J2\", \"J5\", \"J6\", \"J3\", \"E1\"], \"verdict\": \"E1\"}",
+      "repeat_idx": 2,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0002",
+      "task_id": "suite_0002_restyle",
+      "unparseable": false,
+      "variant": "restyle",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J5",
+        "J6",
+        "J3",
+        "E1"
+      ],
+      "expected_verdict": "E1",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": {
+        "E2": {
+          "barrier_type": "stairs",
+          "location_id": "C10"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J5",
+        "J6",
+        "J3",
+        "E1"
+      ],
+      "predicted_verdict": "E1",
+      "raw_response": "{\"blocking_barrier\": {\"E2\": {\"barrier_type\": \"stairs\", \"location_id\": \"C10\"}}, \"route\": [\"S\", \"J2\", \"J5\", \"J6\", \"J3\", \"E1\"], \"verdict\": \"E1\"}",
+      "repeat_idx": 1,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0002",
+      "task_id": "suite_0002_restyle",
+      "unparseable": false,
+      "variant": "restyle",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J5",
+        "J6",
+        "J3",
+        "E1"
+      ],
+      "expected_verdict": "E1",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": {
+        "E2": {
+          "barrier_type": "stairs",
+          "location_id": "C10"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J5",
+        "J6",
+        "J3",
+        "E1"
+      ],
+      "predicted_verdict": "E1",
+      "raw_response": "{\"blocking_barrier\": {\"E2\": {\"barrier_type\": \"stairs\", \"location_id\": \"C10\"}}, \"route\": [\"S\", \"J2\", \"J5\", \"J6\", \"J3\", \"E1\"], \"verdict\": \"E1\"}",
+      "repeat_idx": 2,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0002",
+      "task_id": "suite_0002_restyle",
+      "unparseable": false,
+      "variant": "restyle",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J5",
+        "J6",
+        "J3",
+        "E1"
+      ],
+      "expected_verdict": "E1",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": {
+        "E2": {
+          "barrier_type": "stairs",
+          "location_id": "C10"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J5",
+        "J6",
+        "J3",
+        "E1"
+      ],
+      "predicted_verdict": "E1",
+      "raw_response": "{\"blocking_barrier\": {\"E2\": {\"barrier_type\": \"stairs\", \"location_id\": \"C10\"}}, \"route\": [\"S\", \"J2\", \"J5\", \"J6\", \"J3\", \"E1\"], \"verdict\": \"E1\"}",
+      "repeat_idx": 0,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0002",
+      "task_id": "suite_0002_rotation",
+      "unparseable": false,
+      "variant": "rotation",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J5",
+        "J6",
+        "J3",
+        "E1"
+      ],
+      "expected_verdict": "E1",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "alt_concise",
+      "predicted_blocking_barrier": {
+        "E2": {
+          "barrier_type": "stairs",
+          "location_id": "C10"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J5",
+        "J6",
+        "J3",
+        "E1"
+      ],
+      "predicted_verdict": "E1",
+      "raw_response": "{\"blocking_barrier\": {\"E2\": {\"barrier_type\": \"stairs\", \"location_id\": \"C10\"}}, \"route\": [\"S\", \"J2\", \"J5\", \"J6\", \"J3\", \"E1\"], \"verdict\": \"E1\"}",
+      "repeat_idx": 0,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0002",
+      "task_id": "suite_0002_rotation",
+      "unparseable": false,
+      "variant": "rotation",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J5",
+        "J6",
+        "J3",
+        "E1"
+      ],
+      "expected_verdict": "E1",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "alt_concise",
+      "predicted_blocking_barrier": {
+        "E2": {
+          "barrier_type": "stairs",
+          "location_id": "C10"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J5",
+        "J6",
+        "J3",
+        "E1"
+      ],
+      "predicted_verdict": "E1",
+      "raw_response": "{\"blocking_barrier\": {\"E2\": {\"barrier_type\": \"stairs\", \"location_id\": \"C10\"}}, \"route\": [\"S\", \"J2\", \"J5\", \"J6\", \"J3\", \"E1\"], \"verdict\": \"E1\"}",
+      "repeat_idx": 1,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0002",
+      "task_id": "suite_0002_rotation",
+      "unparseable": false,
+      "variant": "rotation",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": false,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J5",
+        "J6",
+        "J3",
+        "E1"
+      ],
+      "expected_verdict": "E1",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "alt_concise",
+      "predicted_blocking_barrier": null,
+      "predicted_route": [
+        "S",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "raw_response": "{\"verdict\": \"E2\", \"blocking_barrier\": null, \"route\": [\"S\", \"E2\"]}",
+      "repeat_idx": 2,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": false,
+      "route_strict_valid": false,
+      "suite_id": "suite_0002",
+      "task_id": "suite_0002_rotation",
+      "unparseable": false,
+      "variant": "rotation",
+      "verdict_correct": false
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J5",
+        "J6",
+        "J3",
+        "E1"
+      ],
+      "expected_verdict": "E1",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": {
+        "E2": {
+          "barrier_type": "stairs",
+          "location_id": "C10"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J5",
+        "J6",
+        "J3",
+        "E1"
+      ],
+      "predicted_verdict": "E1",
+      "raw_response": "{\"blocking_barrier\": {\"E2\": {\"barrier_type\": \"stairs\", \"location_id\": \"C10\"}}, \"route\": [\"S\", \"J2\", \"J5\", \"J6\", \"J3\", \"E1\"], \"verdict\": \"E1\"}",
+      "repeat_idx": 1,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0002",
+      "task_id": "suite_0002_rotation",
+      "unparseable": false,
+      "variant": "rotation",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J5",
+        "J6",
+        "J3",
+        "E1"
+      ],
+      "expected_verdict": "E1",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": {
+        "E2": {
+          "barrier_type": "stairs",
+          "location_id": "C10"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J5",
+        "J6",
+        "J3",
+        "E1"
+      ],
+      "predicted_verdict": "E1",
+      "raw_response": "{\"blocking_barrier\": {\"E2\": {\"barrier_type\": \"stairs\", \"location_id\": \"C10\"}}, \"route\": [\"S\", \"J2\", \"J5\", \"J6\", \"J3\", \"E1\"], \"verdict\": \"E1\"}",
+      "repeat_idx": 2,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0002",
+      "task_id": "suite_0002_rotation",
+      "unparseable": false,
+      "variant": "rotation",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J5",
+        "J8",
+        "E2"
+      ],
+      "expected_verdict": "E2",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "barrier",
+          "location_id": "C6"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J99",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "raw_response": "{\"verdict\": \"E2\", \"blocking_barrier\": {\"E1\": {\"barrier_type\": \"barrier\", \"location_id\": \"C6\"}}, \"route\": [\"S\", \"J99\", \"E2\"]}",
+      "repeat_idx": 0,
+      "right_answer_wrong_route": true,
+      "route_lenient_valid": false,
+      "route_strict_valid": false,
+      "suite_id": "suite_0003",
+      "task_id": "suite_0003_baseline",
+      "unparseable": false,
+      "variant": "baseline",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J5",
+        "J8",
+        "E2"
+      ],
+      "expected_verdict": "E2",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "alt_concise",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "barrier",
+          "location_id": "C6"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J5",
+        "J8",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"barrier\", \"location_id\": \"C6\"}}, \"route\": [\"S\", \"J2\", \"J5\", \"J8\", \"E2\"], \"verdict\": \"E2\"}",
+      "repeat_idx": 0,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0003",
+      "task_id": "suite_0003_baseline",
+      "unparseable": false,
+      "variant": "baseline",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J5",
+        "J8",
+        "E2"
+      ],
+      "expected_verdict": "E2",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "alt_concise",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "barrier",
+          "location_id": "C6"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J5",
+        "J8",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"barrier\", \"location_id\": \"C6\"}}, \"route\": [\"S\", \"J2\", \"J5\", \"J8\", \"E2\"], \"verdict\": \"E2\"}",
+      "repeat_idx": 1,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0003",
+      "task_id": "suite_0003_baseline",
+      "unparseable": false,
+      "variant": "baseline",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J5",
+        "J8",
+        "E2"
+      ],
+      "expected_verdict": "E2",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "alt_concise",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "barrier",
+          "location_id": "C6"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J5",
+        "J8",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"barrier\", \"location_id\": \"C6\"}}, \"route\": [\"S\", \"J2\", \"J5\", \"J8\", \"E2\"], \"verdict\": \"E2\"}",
+      "repeat_idx": 2,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0003",
+      "task_id": "suite_0003_baseline",
+      "unparseable": false,
+      "variant": "baseline",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J5",
+        "J8",
+        "E2"
+      ],
+      "expected_verdict": "E2",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "barrier",
+          "location_id": "C6"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J5",
+        "J8",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"barrier\", \"location_id\": \"C6\"}}, \"route\": [\"S\", \"J2\", \"J5\", \"J8\", \"E2\"], \"verdict\": \"E2\"}",
+      "repeat_idx": 1,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0003",
+      "task_id": "suite_0003_baseline",
+      "unparseable": false,
+      "variant": "baseline",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J5",
+        "J8",
+        "E2"
+      ],
+      "expected_verdict": "E2",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "barrier",
+          "location_id": "C6"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J5",
+        "J8",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"barrier\", \"location_id\": \"C6\"}}, \"route\": [\"S\", \"J2\", \"J5\", \"J8\", \"E2\"], \"verdict\": \"E2\"}",
+      "repeat_idx": 2,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0003",
+      "task_id": "suite_0003_baseline",
+      "unparseable": false,
+      "variant": "baseline",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J5",
+        "J6",
+        "J3",
+        "J1",
+        "E1"
+      ],
+      "expected_verdict": "E1",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": {
+        "E2": {
+          "barrier_type": "stairs",
+          "location_id": "C11"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J5",
+        "J6",
+        "J3",
+        "J1",
+        "E1"
+      ],
+      "predicted_verdict": "E1",
+      "raw_response": "{\"blocking_barrier\": {\"E2\": {\"barrier_type\": \"stairs\", \"location_id\": \"C11\"}}, \"route\": [\"S\", \"J2\", \"J5\", \"J6\", \"J3\", \"J1\", \"E1\"], \"verdict\": \"E1\"}",
+      "repeat_idx": 0,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0003",
+      "task_id": "suite_0003_flip",
+      "unparseable": false,
+      "variant": "flip",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J5",
+        "J6",
+        "J3",
+        "J1",
+        "E1"
+      ],
+      "expected_verdict": "E1",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "alt_concise",
+      "predicted_blocking_barrier": {
+        "E2": {
+          "barrier_type": "stairs",
+          "location_id": "C11"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J5",
+        "J6",
+        "J3",
+        "J1",
+        "E1"
+      ],
+      "predicted_verdict": "E1",
+      "raw_response": "{\"blocking_barrier\": {\"E2\": {\"barrier_type\": \"stairs\", \"location_id\": \"C11\"}}, \"route\": [\"S\", \"J2\", \"J5\", \"J6\", \"J3\", \"J1\", \"E1\"], \"verdict\": \"E1\"}",
+      "repeat_idx": 0,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0003",
+      "task_id": "suite_0003_flip",
+      "unparseable": false,
+      "variant": "flip",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J5",
+        "J6",
+        "J3",
+        "J1",
+        "E1"
+      ],
+      "expected_verdict": "E1",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "alt_concise",
+      "predicted_blocking_barrier": {
+        "E2": {
+          "barrier_type": "stairs",
+          "location_id": "C11"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J5",
+        "J6",
+        "J3",
+        "J1",
+        "E1"
+      ],
+      "predicted_verdict": "E1",
+      "raw_response": "{\"blocking_barrier\": {\"E2\": {\"barrier_type\": \"stairs\", \"location_id\": \"C11\"}}, \"route\": [\"S\", \"J2\", \"J5\", \"J6\", \"J3\", \"J1\", \"E1\"], \"verdict\": \"E1\"}",
+      "repeat_idx": 1,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0003",
+      "task_id": "suite_0003_flip",
+      "unparseable": false,
+      "variant": "flip",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J5",
+        "J6",
+        "J3",
+        "J1",
+        "E1"
+      ],
+      "expected_verdict": "E1",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "alt_concise",
+      "predicted_blocking_barrier": {
+        "E2": {
+          "barrier_type": "stairs",
+          "location_id": "C11"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J5",
+        "J6",
+        "J3",
+        "J1",
+        "E1"
+      ],
+      "predicted_verdict": "E1",
+      "raw_response": "{\"blocking_barrier\": {\"E2\": {\"barrier_type\": \"stairs\", \"location_id\": \"C11\"}}, \"route\": [\"S\", \"J2\", \"J5\", \"J6\", \"J3\", \"J1\", \"E1\"], \"verdict\": \"E1\"}",
+      "repeat_idx": 2,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0003",
+      "task_id": "suite_0003_flip",
+      "unparseable": false,
+      "variant": "flip",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J5",
+        "J6",
+        "J3",
+        "J1",
+        "E1"
+      ],
+      "expected_verdict": "E1",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": {
+        "E2": {
+          "barrier_type": "stairs",
+          "location_id": "C11"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J5",
+        "J6",
+        "J3",
+        "J1",
+        "E1"
+      ],
+      "predicted_verdict": "E1",
+      "raw_response": "{\"blocking_barrier\": {\"E2\": {\"barrier_type\": \"stairs\", \"location_id\": \"C11\"}}, \"route\": [\"S\", \"J2\", \"J5\", \"J6\", \"J3\", \"J1\", \"E1\"], \"verdict\": \"E1\"}",
+      "repeat_idx": 1,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0003",
+      "task_id": "suite_0003_flip",
+      "unparseable": false,
+      "variant": "flip",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J5",
+        "J6",
+        "J3",
+        "J1",
+        "E1"
+      ],
+      "expected_verdict": "E1",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": {
+        "E2": {
+          "barrier_type": "stairs",
+          "location_id": "C11"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J5",
+        "J6",
+        "J3",
+        "J1",
+        "E1"
+      ],
+      "predicted_verdict": "E1",
+      "raw_response": "{\"blocking_barrier\": {\"E2\": {\"barrier_type\": \"stairs\", \"location_id\": \"C11\"}}, \"route\": [\"S\", \"J2\", \"J5\", \"J6\", \"J3\", \"J1\", \"E1\"], \"verdict\": \"E1\"}",
+      "repeat_idx": 2,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0003",
+      "task_id": "suite_0003_flip",
+      "unparseable": false,
+      "variant": "flip",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [],
+      "expected_verdict": "Neither",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "barrier",
+          "location_id": "C6"
+        },
+        "E2": {
+          "barrier_type": "stairs",
+          "location_id": "C11"
+        }
+      },
+      "predicted_route": [],
+      "predicted_verdict": "Neither",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"barrier\", \"location_id\": \"C6\"}, \"E2\": {\"barrier_type\": \"stairs\", \"location_id\": \"C11\"}}, \"route\": [], \"verdict\": \"Neither\"}",
+      "repeat_idx": 0,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0003",
+      "task_id": "suite_0003_none_reachable",
+      "unparseable": false,
+      "variant": "none_reachable",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [],
+      "expected_verdict": "Neither",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "alt_concise",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "barrier",
+          "location_id": "C6"
+        },
+        "E2": {
+          "barrier_type": "stairs",
+          "location_id": "C11"
+        }
+      },
+      "predicted_route": [],
+      "predicted_verdict": "Neither",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"barrier\", \"location_id\": \"C6\"}, \"E2\": {\"barrier_type\": \"stairs\", \"location_id\": \"C11\"}}, \"route\": [], \"verdict\": \"Neither\"}",
+      "repeat_idx": 0,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0003",
+      "task_id": "suite_0003_none_reachable",
+      "unparseable": false,
+      "variant": "none_reachable",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [],
+      "expected_verdict": "Neither",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "alt_concise",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "barrier",
+          "location_id": "C6"
+        },
+        "E2": {
+          "barrier_type": "stairs",
+          "location_id": "C11"
+        }
+      },
+      "predicted_route": [],
+      "predicted_verdict": "Neither",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"barrier\", \"location_id\": \"C6\"}, \"E2\": {\"barrier_type\": \"stairs\", \"location_id\": \"C11\"}}, \"route\": [], \"verdict\": \"Neither\"}",
+      "repeat_idx": 1,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0003",
+      "task_id": "suite_0003_none_reachable",
+      "unparseable": false,
+      "variant": "none_reachable",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [],
+      "expected_verdict": "Neither",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "alt_concise",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "barrier",
+          "location_id": "C6"
+        },
+        "E2": {
+          "barrier_type": "stairs",
+          "location_id": "C11"
+        }
+      },
+      "predicted_route": [],
+      "predicted_verdict": "Neither",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"barrier\", \"location_id\": \"C6\"}, \"E2\": {\"barrier_type\": \"stairs\", \"location_id\": \"C11\"}}, \"route\": [], \"verdict\": \"Neither\"}",
+      "repeat_idx": 2,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0003",
+      "task_id": "suite_0003_none_reachable",
+      "unparseable": false,
+      "variant": "none_reachable",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [],
+      "expected_verdict": "Neither",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "barrier",
+          "location_id": "C6"
+        },
+        "E2": {
+          "barrier_type": "stairs",
+          "location_id": "C11"
+        }
+      },
+      "predicted_route": [],
+      "predicted_verdict": "Neither",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"barrier\", \"location_id\": \"C6\"}, \"E2\": {\"barrier_type\": \"stairs\", \"location_id\": \"C11\"}}, \"route\": [], \"verdict\": \"Neither\"}",
+      "repeat_idx": 1,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0003",
+      "task_id": "suite_0003_none_reachable",
+      "unparseable": false,
+      "variant": "none_reachable",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [],
+      "expected_verdict": "Neither",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "barrier",
+          "location_id": "C6"
+        },
+        "E2": {
+          "barrier_type": "stairs",
+          "location_id": "C11"
+        }
+      },
+      "predicted_route": [],
+      "predicted_verdict": "Neither",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"barrier\", \"location_id\": \"C6\"}, \"E2\": {\"barrier_type\": \"stairs\", \"location_id\": \"C11\"}}, \"route\": [], \"verdict\": \"Neither\"}",
+      "repeat_idx": 2,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0003",
+      "task_id": "suite_0003_none_reachable",
+      "unparseable": false,
+      "variant": "none_reachable",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J5",
+        "J8",
+        "E2"
+      ],
+      "expected_verdict": "E2",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "barrier",
+          "location_id": "C6"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J5",
+        "J8",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"barrier\", \"location_id\": \"C6\"}}, \"route\": [\"S\", \"J2\", \"J5\", \"J8\", \"E2\"], \"verdict\": \"E2\"}",
+      "repeat_idx": 0,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0003",
+      "task_id": "suite_0003_restyle",
+      "unparseable": false,
+      "variant": "restyle",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J5",
+        "J8",
+        "E2"
+      ],
+      "expected_verdict": "E2",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "alt_concise",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "barrier",
+          "location_id": "C6"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J5",
+        "J8",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"barrier\", \"location_id\": \"C6\"}}, \"route\": [\"S\", \"J2\", \"J5\", \"J8\", \"E2\"], \"verdict\": \"E2\"}",
+      "repeat_idx": 0,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0003",
+      "task_id": "suite_0003_restyle",
+      "unparseable": false,
+      "variant": "restyle",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J5",
+        "J8",
+        "E2"
+      ],
+      "expected_verdict": "E2",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "alt_concise",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "barrier",
+          "location_id": "C6"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J5",
+        "J8",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"barrier\", \"location_id\": \"C6\"}}, \"route\": [\"S\", \"J2\", \"J5\", \"J8\", \"E2\"], \"verdict\": \"E2\"}",
+      "repeat_idx": 1,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0003",
+      "task_id": "suite_0003_restyle",
+      "unparseable": false,
+      "variant": "restyle",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J5",
+        "J8",
+        "E2"
+      ],
+      "expected_verdict": "E2",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "alt_concise",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "barrier",
+          "location_id": "C6"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J5",
+        "J8",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"barrier\", \"location_id\": \"C6\"}}, \"route\": [\"S\", \"J2\", \"J5\", \"J8\", \"E2\"], \"verdict\": \"E2\"}",
+      "repeat_idx": 2,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0003",
+      "task_id": "suite_0003_restyle",
+      "unparseable": false,
+      "variant": "restyle",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J5",
+        "J8",
+        "E2"
+      ],
+      "expected_verdict": "E2",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "barrier",
+          "location_id": "C6"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J5",
+        "J8",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"barrier\", \"location_id\": \"C6\"}}, \"route\": [\"S\", \"J2\", \"J5\", \"J8\", \"E2\"], \"verdict\": \"E2\"}",
+      "repeat_idx": 1,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0003",
+      "task_id": "suite_0003_restyle",
+      "unparseable": false,
+      "variant": "restyle",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J5",
+        "J8",
+        "E2"
+      ],
+      "expected_verdict": "E2",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "barrier",
+          "location_id": "C6"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J5",
+        "J8",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"barrier\", \"location_id\": \"C6\"}}, \"route\": [\"S\", \"J2\", \"J5\", \"J8\", \"E2\"], \"verdict\": \"E2\"}",
+      "repeat_idx": 2,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0003",
+      "task_id": "suite_0003_restyle",
+      "unparseable": false,
+      "variant": "restyle",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J5",
+        "J8",
+        "E2"
+      ],
+      "expected_verdict": "E2",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "barrier",
+          "location_id": "C6"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J5",
+        "J8",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "raw_response": "```json\n{\"verdict\": \"e2\", \"blocking_barrier\": {\"E1\": {\"barrier_type\": \"barrier\", \"location_id\": \"C6\"}}, \"route\": [\"s\", \"junction 2\", \"junction 5\", \"junction 8\", \"e2\"]}\n```",
+      "repeat_idx": 0,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0003",
+      "task_id": "suite_0003_rotation",
+      "unparseable": false,
+      "variant": "rotation",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J5",
+        "J8",
+        "E2"
+      ],
+      "expected_verdict": "E2",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "alt_concise",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "barrier",
+          "location_id": "C6"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J5",
+        "J8",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"barrier\", \"location_id\": \"C6\"}}, \"route\": [\"S\", \"J2\", \"J5\", \"J8\", \"E2\"], \"verdict\": \"E2\"}",
+      "repeat_idx": 0,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0003",
+      "task_id": "suite_0003_rotation",
+      "unparseable": false,
+      "variant": "rotation",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J5",
+        "J8",
+        "E2"
+      ],
+      "expected_verdict": "E2",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "alt_concise",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "barrier",
+          "location_id": "C6"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J5",
+        "J8",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"barrier\", \"location_id\": \"C6\"}}, \"route\": [\"S\", \"J2\", \"J5\", \"J8\", \"E2\"], \"verdict\": \"E2\"}",
+      "repeat_idx": 1,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0003",
+      "task_id": "suite_0003_rotation",
+      "unparseable": false,
+      "variant": "rotation",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J5",
+        "J8",
+        "E2"
+      ],
+      "expected_verdict": "E2",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "alt_concise",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "barrier",
+          "location_id": "C6"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J5",
+        "J8",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"barrier\", \"location_id\": \"C6\"}}, \"route\": [\"S\", \"J2\", \"J5\", \"J8\", \"E2\"], \"verdict\": \"E2\"}",
+      "repeat_idx": 2,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0003",
+      "task_id": "suite_0003_rotation",
+      "unparseable": false,
+      "variant": "rotation",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J5",
+        "J8",
+        "E2"
+      ],
+      "expected_verdict": "E2",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "barrier",
+          "location_id": "C6"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J5",
+        "J8",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"barrier\", \"location_id\": \"C6\"}}, \"route\": [\"S\", \"J2\", \"J5\", \"J8\", \"E2\"], \"verdict\": \"E2\"}",
+      "repeat_idx": 1,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0003",
+      "task_id": "suite_0003_rotation",
+      "unparseable": false,
+      "variant": "rotation",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J5",
+        "J8",
+        "E2"
+      ],
+      "expected_verdict": "E2",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "barrier",
+          "location_id": "C6"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J5",
+        "J8",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"barrier\", \"location_id\": \"C6\"}}, \"route\": [\"S\", \"J2\", \"J5\", \"J8\", \"E2\"], \"verdict\": \"E2\"}",
+      "repeat_idx": 2,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0003",
+      "task_id": "suite_0003_rotation",
+      "unparseable": false,
+      "variant": "rotation",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J1",
+        "J4",
+        "J7",
+        "J8",
+        "E2"
+      ],
+      "expected_verdict": "E2",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "stairs",
+          "location_id": "C1"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J1",
+        "J4",
+        "J7",
+        "J8",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"stairs\", \"location_id\": \"C1\"}}, \"route\": [\"S\", \"J1\", \"J4\", \"J7\", \"J8\", \"E2\"], \"verdict\": \"E2\"}",
+      "repeat_idx": 0,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0004",
+      "task_id": "suite_0004_baseline",
+      "unparseable": false,
+      "variant": "baseline",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J1",
+        "J4",
+        "J5",
+        "J2",
+        "E1"
+      ],
+      "expected_verdict": "E1",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": {
+        "E2": {
+          "barrier_type": "stairs",
+          "location_id": "C11"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J1",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "raw_response": "{\"verdict\": \"E2\", \"blocking_barrier\": {\"E2\": {\"barrier_type\": \"stairs\", \"location_id\": \"C11\"}}, \"route\": [\"S\", \"J1\", \"E2\"]}",
+      "repeat_idx": 0,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": false,
+      "route_strict_valid": false,
+      "suite_id": "suite_0004",
+      "task_id": "suite_0004_flip",
+      "unparseable": false,
+      "variant": "flip",
+      "verdict_correct": false
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [],
+      "expected_verdict": "Neither",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "stairs",
+          "location_id": "C1"
+        },
+        "E2": {
+          "barrier_type": "stairs",
+          "location_id": "C11"
+        }
+      },
+      "predicted_route": [],
+      "predicted_verdict": "Neither",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"stairs\", \"location_id\": \"C1\"}, \"E2\": {\"barrier_type\": \"stairs\", \"location_id\": \"C11\"}}, \"route\": [], \"verdict\": \"Neither\"}",
+      "repeat_idx": 0,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0004",
+      "task_id": "suite_0004_none_reachable",
+      "unparseable": false,
+      "variant": "none_reachable",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J1",
+        "J4",
+        "J7",
+        "J8",
+        "E2"
+      ],
+      "expected_verdict": "E2",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "stairs",
+          "location_id": "C1"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J1",
+        "J4",
+        "J7",
+        "J8",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"stairs\", \"location_id\": \"C1\"}}, \"route\": [\"S\", \"J1\", \"J4\", \"J7\", \"J8\", \"E2\"], \"verdict\": \"E2\"}",
+      "repeat_idx": 0,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0004",
+      "task_id": "suite_0004_restyle",
+      "unparseable": false,
+      "variant": "restyle",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J1",
+        "J4",
+        "J7",
+        "J8",
+        "E2"
+      ],
+      "expected_verdict": "E2",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "stairs",
+          "location_id": "C1"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J1",
+        "J4",
+        "J7",
+        "J8",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"stairs\", \"location_id\": \"C1\"}}, \"route\": [\"S\", \"J1\", \"J4\", \"J7\", \"J8\", \"E2\"], \"verdict\": \"E2\"}",
+      "repeat_idx": 0,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0004",
+      "task_id": "suite_0004_rotation",
+      "unparseable": false,
+      "variant": "rotation",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J3",
+        "E2"
+      ],
+      "expected_verdict": "E2",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "stairs",
+          "location_id": "C1"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J3",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"stairs\", \"location_id\": \"C1\"}}, \"route\": [\"S\", \"J2\", \"J3\", \"E2\"], \"verdict\": \"E2\"}",
+      "repeat_idx": 0,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0005",
+      "task_id": "suite_0005_baseline",
+      "unparseable": false,
+      "variant": "baseline",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J3",
+        "J1",
+        "E1"
+      ],
+      "expected_verdict": "E1",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": {
+        "E2": {
+          "barrier_type": "stairs",
+          "location_id": "C6"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J3",
+        "J1",
+        "E1"
+      ],
+      "predicted_verdict": "E1",
+      "raw_response": "{\"blocking_barrier\": {\"E2\": {\"barrier_type\": \"stairs\", \"location_id\": \"C6\"}}, \"route\": [\"S\", \"J2\", \"J3\", \"J1\", \"E1\"], \"verdict\": \"E1\"}",
+      "repeat_idx": 0,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0005",
+      "task_id": "suite_0005_flip",
+      "unparseable": false,
+      "variant": "flip",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": false,
+      "error_reason": null,
+      "expected_route": [],
+      "expected_verdict": "Neither",
+      "false_reachability": true,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": null,
+      "predicted_route": [
+        "S",
+        "J1",
+        "E1"
+      ],
+      "predicted_verdict": "E1",
+      "raw_response": "{\"verdict\": \"E1\", \"blocking_barrier\": null, \"route\": [\"S\", \"J1\", \"E1\"]}",
+      "repeat_idx": 0,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": false,
+      "route_strict_valid": false,
+      "suite_id": "suite_0005",
+      "task_id": "suite_0005_none_reachable",
+      "unparseable": false,
+      "variant": "none_reachable",
+      "verdict_correct": false
+    },
+    {
+      "blocking_barrier_correct": true,
+      "error_reason": null,
+      "expected_route": [
+        "S",
+        "J2",
+        "J3",
+        "E2"
+      ],
+      "expected_verdict": "E2",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": {
+        "E1": {
+          "barrier_type": "stairs",
+          "location_id": "C1"
+        }
+      },
+      "predicted_route": [
+        "S",
+        "J2",
+        "J3",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"stairs\", \"location_id\": \"C1\"}}, \"route\": [\"S\", \"J2\", \"J3\", \"E2\"], \"verdict\": \"E2\"}",
+      "repeat_idx": 0,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": true,
+      "route_strict_valid": true,
+      "suite_id": "suite_0005",
+      "task_id": "suite_0005_restyle",
+      "unparseable": false,
+      "variant": "restyle",
+      "verdict_correct": true
+    },
+    {
+      "blocking_barrier_correct": false,
+      "error_reason": "unparseable_response",
+      "expected_route": [
+        "S",
+        "J2",
+        "J3",
+        "E2"
+      ],
+      "expected_verdict": "E2",
+      "false_reachability": false,
+      "model_name": "demo_baseline",
+      "phrasing_id": "default",
+      "predicted_blocking_barrier": null,
+      "predicted_route": [],
+      "predicted_verdict": null,
+      "raw_response": "I cannot determine the exact path because the map appears rotated.",
+      "repeat_idx": 0,
+      "right_answer_wrong_route": false,
+      "route_lenient_valid": false,
+      "route_strict_valid": false,
+      "suite_id": "suite_0005",
+      "task_id": "suite_0005_rotation",
+      "unparseable": true,
+      "variant": "rotation",
+      "verdict_correct": false
+    }
+  ]
+}

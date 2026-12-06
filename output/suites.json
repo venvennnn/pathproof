@@ -1,0 +1,70 @@
+{
+  "suites": [
+    {
+      "seed": 42391,
+      "suite_id": "suite_0000",
+      "tasks": {
+        "baseline": "suite_0000_baseline",
+        "flip": "suite_0000_flip",
+        "none_reachable": "suite_0000_none_reachable",
+        "restyle": "suite_0000_restyle",
+        "rotation": "suite_0000_rotation"
+      }
+    },
+    {
+      "seed": 59641,
+      "suite_id": "suite_0001",
+      "tasks": {
+        "baseline": "suite_0001_baseline",
+        "flip": "suite_0001_flip",
+        "none_reachable": "suite_0001_none_reachable",
+        "restyle": "suite_0001_restyle",
+        "rotation": "suite_0001_rotation"
+      }
+    },
+    {
+      "seed": 76891,
+      "suite_id": "suite_0002",
+      "tasks": {
+        "baseline": "suite_0002_baseline",
+        "flip": "suite_0002_flip",
+        "none_reachable": "suite_0002_none_reachable",
+        "restyle": "suite_0002_restyle",
+        "rotation": "suite_0002_rotation"
+      }
+    },
+    {
+      "seed": 94141,
+      "suite_id": "suite_0003",
+      "tasks": {
+        "baseline": "suite_0003_baseline",
+        "flip": "suite_0003_flip",
+        "none_reachable": "suite_0003_none_reachable",
+        "restyle": "suite_0003_restyle",
+        "rotation": "suite_0003_rotation"
+      }
+    },
+    {
+      "seed": 111391,
+      "suite_id": "suite_0004",
+      "tasks": {
+        "baseline": "suite_0004_baseline",
+        "flip": "suite_0004_flip",
+        "none_reachable": "suite_0004_none_reachable",
+        "restyle": "suite_0004_restyle",
+        "rotation": "suite_0004_rotation"
+      }
+    },
+    {
+      "seed": 128641,
+      "suite_id": "suite_0005",
+      "tasks": {
+        "baseline": "suite_0005_baseline",
+        "flip": "suite_0005_flip",
+        "none_reachable": "suite_0005_none_reachable",
+        "restyle": "suite_0005_restyle",
+        "rotation": "suite_0005_rotation"
+      }
+    }
+  ]
+}

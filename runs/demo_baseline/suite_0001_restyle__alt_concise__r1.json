@@ -1,0 +1,15 @@
+{
+  "latency_ms": 42.49227541935538,
+  "metadata": {
+    "gauge_rr": true,
+    "synthetic_demo": true
+  },
+  "model_name": "demo_baseline",
+  "phrasing_id": "alt_concise",
+  "prompt": "Analyze this clinic accessibility map for wheelchair routing from S to entrances E1 and E2.\nRamps and working elevators are passable; stairs, barriers, narrow doors, and walls block access.\nRespond strictly in JSON with:\n- \"verdict\": one of \"E1\", \"E2\", \"Both\", \"Neither\"\n- \"blocking_barrier\": mapping blocked entrance(s) to {\"barrier_type\": ..., \"location_id\": ...} or null\n- \"route\": ordered node IDs from \"S\" to the reachable entrance (or [] if Neither).",
+  "raw_response": "{\"blocking_barrier\": {\"E1\": {\"barrier_type\": \"narrow_door\", \"location_id\": \"C2\"}}, \"route\": [\"S\", \"J2\", \"J3\", \"J4\", \"E2\"], \"verdict\": \"E2\"}",
+  "repeat_idx": 1,
+  "suite_id": "suite_0001",
+  "task_id": "suite_0001_restyle",
+  "variant": "restyle"
+}

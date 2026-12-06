@@ -1,0 +1,29 @@
+{
+  "models": {
+    "demo_baseline": {
+      "blocking_barrier_accuracy": 0.9,
+      "counterfactual_flip_rate": 0.6,
+      "false_reachability_rate": 0.3333,
+      "gauge_rr": {
+        "num_phrasings": 2,
+        "num_repeats": 3,
+        "num_tasks": 20,
+        "phrasing_invariance": 1.0,
+        "route_consistency": 0.9417,
+        "within_prompt_consistency": 0.95
+      },
+      "model_name": "demo_baseline",
+      "raw_verdict_accuracy": 0.8,
+      "right_answer_wrong_route_rate": 0.0333,
+      "rotation_invariance": 0.8,
+      "route_lenient_accuracy": 0.7667,
+      "route_strict_accuracy": 0.7667,
+      "strict_suite_pass_rate": 0.1667,
+      "style_invariance": 0.8,
+      "style_rotation_invariance": 0.6,
+      "total_suites": 6,
+      "total_tasks": 30,
+      "unparseable_rate": 0.0333
+    }
+  }
+}
