@@ -321,6 +321,79 @@ def _render_serpentine(tracing_dir: Path | None) -> str:
     )
 
 
+def _render_additional_benchmarks(tracing_dir: Path | None) -> str:
+    """Summarize bundled companion results using each benchmark's own scoring."""
+    if tracing_dir is None:
+        return ""
+    root = tracing_dir.parent
+    sections = []
+    hard_metrics = root / "output-hard" / "metrics.json"
+    if hard_metrics.is_file():
+        models = json.loads(hard_metrics.read_text(encoding="utf-8")).get("models", {})
+        sections.append(
+            '<h2 id="hard">Hard tier</h2>'
+            '<p>17 × 17 maps with decoy corridors and longer routes. The scoring rules match Standard.</p>'
+            + _render_scorecard(models)
+        )
+
+    families = (
+        ("output-challenges", "constraint-challenges", "Constraint challenges", (
+            ("floors", "Split floors"), ("clearance", "Numeric clearance"), ("reception", "Reception check-in"),
+        )),
+        ("output-advanced", "advanced-challenges", "Advanced challenges", (
+            ("temporal", "Three-frame schedules"), ("weighted", "Weighted shortest path"),
+            ("overpass", "Non-connecting overpass"), ("kiosk", "Kiosk notice override"),
+        )),
+        (tracing_dir.name, "wayfinding", "Colored wayfinding", (("wayfinding", "Colored line tracing"),)),
+    )
+    for directory, anchor, title, mechanics in families:
+        dataset = root / directory
+        task_path = dataset / "tasks.json"
+        if not task_path.is_file():
+            continue
+        tasks = json.loads(task_path.read_text(encoding="utf-8"))
+        expected = {kind: {t["id"] for t in tasks if t["mechanic"] == kind} for kind, _ in mechanics}
+        rows = []
+        for path in sorted((dataset / "results").glob("*.json")):
+            result = json.loads(path.read_text(encoding="utf-8"))
+            for kind, label in mechanics:
+                grades = [g for g in result["grades"] if g["mechanic"] == kind]
+                metrics = result["metrics"].get(kind, {})
+                n = len(expected[kind])
+                if not n or len(grades) != n or {g["id"] for g in grades} != expected[kind] or metrics.get("tasks") != n:
+                    continue
+                keys = ("verdict_correct", "walk_valid", "strict_pass")
+                cells = "".join(f"<td>{metrics[key]}/{n}</td>" for key in keys)
+                if kind == "wayfinding":
+                    cells += "".join(
+                        f"<td>{metrics[key]}/{metrics['line_count']}</td>"
+                        for key in ("line_exits_correct", "line_barriers_correct")
+                    )
+                rows.append(f"<tr><th scope='row'>{label}</th><td>{html.escape(result['model'])}</td>{cells}</tr>")
+        if not rows:
+            continue
+        labels = (
+            ("Maps with all destinations correct", "Maps with all barrier states correct", "Strict passes",
+             "Individual line destinations", "Individual line barrier states")
+            if anchor == "wayfinding" else ("Correct verdicts", "Valid routes", "Strict passes")
+        )
+        headers = "".join(f"<th>{label}</th>" for label in labels)
+        sections.append(
+            f'<h2 id="{anchor}">{title}</h2>'
+            f"<table><thead><tr><th>Mechanic</th><th>Model</th>{headers}</tr></thead>"
+            f"<tbody>{''.join(rows)}</tbody></table>"
+        )
+    if not sections:
+        return ""
+    return (
+        '<h2 id="benchmark-coverage">Companion benchmark scorecards</h2>'
+        '<p>Each dataset is reported with its own denominator. Challenge strict passes require the correct '
+        'verdict, a valid route (optimal for weighted tasks), and compliant response format. '
+        'These challenge scores do not include Standard’s barrier-attribution requirement.</p>'
+        + "".join(sections)
+    )
+
+
 def generate_html_report(
     output_dir: Path,
     max_suites_in_inspector: int = 4,
@@ -521,13 +594,14 @@ def generate_html_report(
   <p class="subtitle">Zero-annotation clinic wheelchair routing benchmark &bull; 3-level anti-shortcut grading &bull; Offline reproducible</p>
   {reproducibility_strip}
 
-  <h2>1. Model Diagnostic Scorecard</h2>
+  <h2>1. Model Diagnostic Scorecard — Standard</h2>
   {scorecard}
   <h3>Gauge R&amp;R</h3>
   {gauge_text}
   <h3>Findings</h3>
   {findings}
   {_render_serpentine(tracing_dir)}
+  {_render_additional_benchmarks(tracing_dir)}
 
   <div class="two-col">
     <div>
