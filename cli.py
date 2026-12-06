@@ -11,6 +11,7 @@ from typing import Dict, List, Optional
 
 import click
 
+from src.challenges import challenge
 from src.eval_runner import load_tasks_from_dir, run_evaluation
 from src.generator import generate_suite
 from src.legibility_gate import check_task_legibility, save_rejection_log
@@ -28,7 +29,7 @@ def _has_tesseract() -> bool:
     return Path("C:/Program Files/Tesseract-OCR/tesseract.exe").exists()
 
 
-def _generate_dataset(seed: int, num_suites: int, output_dir: Path) -> None:
+def _generate_dataset(seed: int, num_suites: int, output_dir: Path, tier: str = "standard") -> None:
     """Core deterministic dataset generator used by both `generate` and `check-determinism`."""
     images_dir = output_dir / "images"
     tasks_dir = output_dir / "tasks"
@@ -49,7 +50,7 @@ def _generate_dataset(seed: int, num_suites: int, output_dir: Path) -> None:
     while len(accepted_suites) < num_suites:
         suite_idx = len(accepted_suites)
         candidate_seed = seed + attempt_offset * 17
-        suite, tasks_dict = generate_suite(seed=candidate_seed, suite_index=suite_idx)
+        suite, tasks_dict = generate_suite(seed=candidate_seed, suite_index=suite_idx, hard=tier == "hard")
         attempt_offset += 1
 
         # Render and run legibility gate on all 5 variants in the candidate suite
@@ -110,7 +111,7 @@ def _generate_dataset(seed: int, num_suites: int, output_dir: Path) -> None:
     )
 
     save_rejection_log(rejections, output_dir / "rejection_log.json")
-    build_manifest(output_dir, seed=seed, num_suites=num_suites)
+    build_manifest(output_dir, seed=seed, num_suites=num_suites, tier=tier)
 
 
 @click.group()
@@ -120,11 +121,14 @@ def cli() -> None:
 
 @cli.command()
 @click.option("--seed", type=int, default=42, show_default=True, help="Master deterministic seed.")
-@click.option("--num-suites", type=int, default=6, show_default=True, help="Number of 5-variant suites.")
-@click.option("--output-dir", type=Path, default=Path("output"), show_default=True)
-def generate(seed: int, num_suites: int, output_dir: Path) -> None:
+@click.option("--num-suites", type=click.IntRange(min=1), help="Defaults to 6 for Standard and 5 for Hard.")
+@click.option("--tier", type=click.Choice(["standard", "hard"]), default="standard", show_default=True)
+@click.option("--output-dir", type=Path, help="Defaults to output for Standard and output-hard for Hard.")
+def generate(seed: int, num_suites: Optional[int], tier: str, output_dir: Optional[Path]) -> None:
     """Generate linked 5-variant floorplan suites, PNGs, legibility log, and manifest."""
-    _generate_dataset(seed=seed, num_suites=num_suites, output_dir=output_dir)
+    num_suites = num_suites if num_suites is not None else (5 if tier == "hard" else 6)
+    output_dir = output_dir or Path("output-hard" if tier == "hard" else "output")
+    _generate_dataset(seed=seed, num_suites=num_suites, output_dir=output_dir, tier=tier)
     click.echo(f"Generated {num_suites} suites ({num_suites * 5} tasks) into {output_dir}/")
 
 
@@ -269,7 +273,7 @@ def check_determinism(output_dir: Path) -> None:
 
     with tempfile.TemporaryDirectory() as tmp:
         tmp_out = Path(tmp) / "output"
-        _generate_dataset(seed=manifest.seed, num_suites=manifest.num_suites, output_dir=tmp_out)
+        _generate_dataset(seed=manifest.seed, num_suites=manifest.num_suites, output_dir=tmp_out, tier=manifest.tier)
         ok, mismatches = verify_determinism(manifest_path, tmp_out)
         current_ok, current_mismatches = verify_determinism(manifest_path, output_dir)
         pixels_ok, pixel_mismatches = verify_determinism(manifest_path, tmp_out, compare_pixels=True)
@@ -292,6 +296,8 @@ def check_determinism(output_dir: Path) -> None:
         f"Determinism check PASSED: {len(manifest.files)}/{len(manifest.files)} files match SHA-256 manifest."
     )
 
+
+cli.add_command(challenge)
 
 if __name__ == "__main__":
     cli()

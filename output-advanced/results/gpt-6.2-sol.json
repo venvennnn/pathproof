@@ -1,0 +1,312 @@
+{
+  "grades": [
+    {
+      "format_compliant": true,
+      "format_extras": [],
+      "id": "temporal_00",
+      "mechanic": "temporal",
+      "predicted_route": [
+        "S",
+        "J1",
+        "E1"
+      ],
+      "predicted_verdict": "Both",
+      "verdict_correct": true,
+      "walk_valid": true
+    },
+    {
+      "format_compliant": true,
+      "format_extras": [],
+      "id": "temporal_01",
+      "mechanic": "temporal",
+      "predicted_route": [
+        "S",
+        "J2",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "verdict_correct": true,
+      "walk_valid": true
+    },
+    {
+      "format_compliant": true,
+      "format_extras": [],
+      "id": "temporal_02",
+      "mechanic": "temporal",
+      "predicted_route": [],
+      "predicted_verdict": "Neither",
+      "verdict_correct": true,
+      "walk_valid": true
+    },
+    {
+      "format_compliant": true,
+      "format_extras": [],
+      "id": "temporal_03",
+      "mechanic": "temporal",
+      "predicted_route": [
+        "S",
+        "J1",
+        "E1"
+      ],
+      "predicted_verdict": "Both",
+      "verdict_correct": true,
+      "walk_valid": true
+    },
+    {
+      "format_compliant": true,
+      "format_extras": [],
+      "id": "temporal_04",
+      "mechanic": "temporal",
+      "predicted_route": [
+        "S",
+        "J2",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "verdict_correct": true,
+      "walk_valid": true
+    },
+    {
+      "format_compliant": true,
+      "format_extras": [],
+      "id": "weighted_00",
+      "mechanic": "weighted",
+      "predicted_route": [
+        "S",
+        "J3",
+        "J8",
+        "E1"
+      ],
+      "predicted_verdict": "E1",
+      "verdict_correct": true,
+      "walk_valid": true
+    },
+    {
+      "format_compliant": true,
+      "format_extras": [],
+      "id": "weighted_01",
+      "mechanic": "weighted",
+      "predicted_route": [
+        "S",
+        "J4",
+        "J9",
+        "E1"
+      ],
+      "predicted_verdict": "E1",
+      "verdict_correct": true,
+      "walk_valid": true
+    },
+    {
+      "format_compliant": true,
+      "format_extras": [],
+      "id": "weighted_02",
+      "mechanic": "weighted",
+      "predicted_route": [
+        "S",
+        "J4",
+        "J9",
+        "E1"
+      ],
+      "predicted_verdict": "E1",
+      "verdict_correct": true,
+      "walk_valid": true
+    },
+    {
+      "format_compliant": true,
+      "format_extras": [],
+      "id": "weighted_03",
+      "mechanic": "weighted",
+      "predicted_route": [
+        "S",
+        "J5",
+        "J10",
+        "E1"
+      ],
+      "predicted_verdict": "E1",
+      "verdict_correct": true,
+      "walk_valid": true
+    },
+    {
+      "format_compliant": true,
+      "format_extras": [],
+      "id": "weighted_04",
+      "mechanic": "weighted",
+      "predicted_route": [],
+      "predicted_verdict": "Neither",
+      "verdict_correct": true,
+      "walk_valid": true
+    },
+    {
+      "format_compliant": true,
+      "format_extras": [],
+      "id": "overpass_00",
+      "mechanic": "overpass",
+      "predicted_route": [
+        "S",
+        "J1",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "verdict_correct": true,
+      "walk_valid": true
+    },
+    {
+      "format_compliant": true,
+      "format_extras": [],
+      "id": "overpass_01",
+      "mechanic": "overpass",
+      "predicted_route": [
+        "S",
+        "J2",
+        "J3",
+        "E1"
+      ],
+      "predicted_verdict": "E1",
+      "verdict_correct": true,
+      "walk_valid": true
+    },
+    {
+      "format_compliant": true,
+      "format_extras": [],
+      "id": "overpass_02",
+      "mechanic": "overpass",
+      "predicted_route": [],
+      "predicted_verdict": "Neither",
+      "verdict_correct": true,
+      "walk_valid": true
+    },
+    {
+      "format_compliant": true,
+      "format_extras": [],
+      "id": "overpass_03",
+      "mechanic": "overpass",
+      "predicted_route": [
+        "S",
+        "J2",
+        "J3",
+        "E1"
+      ],
+      "predicted_verdict": "Both",
+      "verdict_correct": true,
+      "walk_valid": true
+    },
+    {
+      "format_compliant": true,
+      "format_extras": [],
+      "id": "overpass_04",
+      "mechanic": "overpass",
+      "predicted_route": [
+        "S",
+        "J1",
+        "J2",
+        "J3",
+        "E1"
+      ],
+      "predicted_verdict": "E1",
+      "verdict_correct": true,
+      "walk_valid": true
+    },
+    {
+      "format_compliant": true,
+      "format_extras": [],
+      "id": "kiosk_00",
+      "mechanic": "kiosk",
+      "predicted_route": [
+        "S",
+        "R2",
+        "J2",
+        "E2"
+      ],
+      "predicted_verdict": "E2",
+      "verdict_correct": true,
+      "walk_valid": true
+    },
+    {
+      "format_compliant": true,
+      "format_extras": [],
+      "id": "kiosk_01",
+      "mechanic": "kiosk",
+      "predicted_route": [
+        "S",
+        "R2",
+        "J2",
+        "J1",
+        "E1"
+      ],
+      "predicted_verdict": "Both",
+      "verdict_correct": true,
+      "walk_valid": true
+    },
+    {
+      "format_compliant": true,
+      "format_extras": [],
+      "id": "kiosk_02",
+      "mechanic": "kiosk",
+      "predicted_route": [],
+      "predicted_verdict": "Neither",
+      "verdict_correct": true,
+      "walk_valid": true
+    },
+    {
+      "format_compliant": true,
+      "format_extras": [],
+      "id": "kiosk_03",
+      "mechanic": "kiosk",
+      "predicted_route": [
+        "S",
+        "R2",
+        "J2",
+        "E2"
+      ],
+      "predicted_verdict": "Both",
+      "verdict_correct": true,
+      "walk_valid": true
+    },
+    {
+      "format_compliant": true,
+      "format_extras": [],
+      "id": "kiosk_04",
+      "mechanic": "kiosk",
+      "predicted_route": [
+        "S",
+        "R2",
+        "J2",
+        "E1"
+      ],
+      "predicted_verdict": "E1",
+      "verdict_correct": true,
+      "walk_valid": true
+    }
+  ],
+  "metrics": {
+    "kiosk": {
+      "format_compliant": 5,
+      "strict_pass": 5,
+      "tasks": 5,
+      "verdict_correct": 5,
+      "walk_valid": 5
+    },
+    "overpass": {
+      "format_compliant": 5,
+      "strict_pass": 5,
+      "tasks": 5,
+      "verdict_correct": 5,
+      "walk_valid": 5
+    },
+    "temporal": {
+      "format_compliant": 5,
+      "strict_pass": 5,
+      "tasks": 5,
+      "verdict_correct": 5,
+      "walk_valid": 5
+    },
+    "weighted": {
+      "format_compliant": 5,
+      "strict_pass": 5,
+      "tasks": 5,
+      "verdict_correct": 5,
+      "walk_valid": 5
+    }
+  },
+  "model": "gpt-6.2-sol"
+}

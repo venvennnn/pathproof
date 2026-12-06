@@ -26,13 +26,15 @@ from src.schema import (
 # Each lattice edge has 2 intermediate cells: cell_a (corridor ID label) and cell_b (optional icon).
 LATTICE_COORDS = (1, 4, 7, 10)
 GRID_SIZE = 13
+HARD_GRID_SIZE = 17
+HARD_LATTICE_COORDS = (2, 5, 8, 11, 14)
 
 OBSTACLE_POOL = (CellType.STAIRS, CellType.BARRIER, CellType.NARROW_DOOR)
 ACCESS_FEATURE_POOL = (CellType.RAMP, CellType.ELEVATOR_WORKING)
 
 
-def _lattice_to_grid(lr: int, lc: int) -> Tuple[int, int]:
-    return (LATTICE_COORDS[lr], LATTICE_COORDS[lc])
+def _lattice_to_grid(lr: int, lc: int, coords: Tuple[int, ...] = LATTICE_COORDS) -> Tuple[int, int]:
+    return (coords[lr], coords[lc])
 
 
 def _intermediate_cells(
@@ -56,7 +58,7 @@ def _manhattan(a: Tuple[int, int], b: Tuple[int, int]) -> int:
     return abs(a[0] - b[0]) + abs(a[1] - b[1])
 
 
-def _build_lattice_topology(rng: random.Random) -> Tuple[
+def _build_lattice_topology(rng: random.Random, *, hard: bool = False) -> Tuple[
     nx.Graph,
     Tuple[int, int],
     Tuple[int, int],
@@ -68,20 +70,23 @@ def _build_lattice_topology(rng: random.Random) -> Tuple[
 
     Returns (graph, start_pos, e1_pos, e2_pos, crit_edge_e1, crit_edge_e2).
     """
-    for _attempt in range(200):
+    side = len(HARD_LATTICE_COORDS if hard else LATTICE_COORDS)
+    interior = list(range(1, side - 1))
+    right = [side - 2, side - 1]
+    for _attempt in range(2000 if hard else 200):
         # Place Start near left side, E1 near upper-right, E2 near lower-right,
         # with slight deterministic jitter across seeds so floorplans vary visually.
-        s_pos = (rng.choice([1, 2]), 0)
-        e1_pos = (0, rng.choice([2, 3]))
-        e2_pos = (3, rng.choice([2, 3]))
+        s_pos = (rng.choice(interior), 0)
+        e1_pos = (0, rng.choice(right))
+        e2_pos = (side - 1, rng.choice(right))
         if len({s_pos, e1_pos, e2_pos}) < 3:
             continue
 
-        # Build a base grid graph on 4x4 lattice and carve a clean trunk + two branches + optional loop/decoy
-        full = nx.grid_2d_graph(4, 4)
+        # Build a base grid graph on the lattice and carve a clean trunk + two branches + optional loop/decoy
+        full = nx.grid_2d_graph(side, side)
 
         # Pick split junction near center
-        split_pos = (rng.choice([1, 2]), rng.choice([1, 2]))
+        split_pos = (rng.choice(interior), rng.choice(interior))
         if split_pos in {s_pos, e1_pos, e2_pos}:
             continue
 
@@ -147,18 +152,26 @@ def _build_lattice_topology(rng: random.Random) -> Tuple[
         for u, v in zip(b2_path[:-1], b2_path[1:]):
             g.add_edge(u, v)
 
-        # Optional 1-edge decoy dead-end wing off a junction (never touching E1/E2)
-        if rng.random() < 0.85:
-            candidates = []
-            for n in list(g.nodes()):
-                if n in {s_pos, e1_pos, e2_pos}:
-                    continue
-                for nbr in full.neighbors(n):
-                    if nbr not in g:
-                        candidates.append((n, nbr))
-            if candidates:
-                dn, dnbr = rng.choice(candidates)
-                g.add_edge(dn, dnbr)
+        # Hard suites require two distinct dead-end wings and long routes to both exits.
+        if hard and min(nx.shortest_path_length(g, s_pos, end) for end in (e1_pos, e2_pos)) < 8:
+            continue
+        wing_origins = set(g) - {s_pos, e1_pos, e2_pos}
+        decoy_count = 2 if hard else int(rng.random() < 0.85)
+        wings_added = 0
+        for _ in range(decoy_count):
+            candidates = [
+                (node, neighbor)
+                for node in g if node in wing_origins
+                for neighbor in full.neighbors(node) if neighbor not in g
+            ]
+            if not candidates:
+                break
+            origin, tip = rng.choice(candidates)
+            g.add_edge(origin, tip)
+            wing_origins.remove(origin)
+            wings_added += 1
+        if hard and wings_added != decoy_count:
+            continue
 
         # Verify pure single-edge critical cuts via networkx
         crit_e1_candidates: List[Tuple[Tuple[int, int], Tuple[int, int]]] = []
@@ -179,7 +192,7 @@ def _build_lattice_topology(rng: random.Random) -> Tuple[
             elif has_e1 and not has_e2:
                 crit_e2_candidates.append((u, v))
 
-        if crit_e1_candidates and crit_e2_candidates and 7 <= g.number_of_nodes() <= 13:
+        if crit_e1_candidates and crit_e2_candidates and 7 <= g.number_of_nodes() <= (25 if hard else 13):
             crit_e1 = rng.choice(crit_e1_candidates)
             crit_e2 = rng.choice(crit_e2_candidates)
             return g, s_pos, e1_pos, e2_pos, crit_e1, crit_e2
@@ -213,17 +226,21 @@ def _build_floorplan_from_state(
     edge_features: Dict[Tuple[Tuple[int, int], Tuple[int, int]], CellType],
     crit_e1_key: Tuple[Tuple[int, int], Tuple[int, int]],
     crit_e2_key: Tuple[Tuple[int, int], Tuple[int, int]],
+    *,
+    hard: bool = False,
 ) -> Tuple[FloorplanGraph, GroundTruth]:
-    """Materialize the 13x13 grid, networkx verification, and ground truth."""
+    """Materialize the grid, NetworkX verification, and ground truth."""
+    grid_size = HARD_GRID_SIZE if hard else GRID_SIZE
+    coords = HARD_LATTICE_COORDS if hard else LATTICE_COORDS
     cell_grid: Dict[Tuple[int, int], CellRecord] = {
         (r, c): CellRecord(row=r, col=c, cell_type=CellType.WALL, role="wall")
-        for r in range(GRID_SIZE)
-        for c in range(GRID_SIZE)
+        for r in range(grid_size)
+        for c in range(grid_size)
     }
 
     nodes_dict: Dict[str, Tuple[int, int]] = {}
     for lpos, nid in node_id_map.items():
-        gr, gc = _lattice_to_grid(*lpos)
+        gr, gc = _lattice_to_grid(*lpos, coords)
         nodes_dict[nid] = (gr, gc)
         if nid == "S":
             ctype, role = CellType.START, "start"
@@ -245,8 +262,8 @@ def _build_floorplan_from_state(
         u_id = node_id_map[u_l]
         v_id = node_id_map[v_l]
         cid = corridor_ids[ekey]
-        p_u = _lattice_to_grid(*u_l)
-        p_v = _lattice_to_grid(*v_l)
+        p_u = _lattice_to_grid(*u_l, coords)
+        p_v = _lattice_to_grid(*v_l, coords)
         inter = _intermediate_cells(p_u, p_v)
         assert len(inter) == 2, f"Expected 2 intermediate cells, got {inter}"
         cell_a, cell_b = inter[0], inter[1]
@@ -338,14 +355,14 @@ def _build_floorplan_from_state(
                     cell=er.barrier_cell,
                 )
 
-    cells_list = [cell_grid[(r, c)] for r in range(GRID_SIZE) for c in range(GRID_SIZE)]
+    cells_list = [cell_grid[(r, c)] for r in range(grid_size) for c in range(grid_size)]
     crit_edges_dict = {
         "E1": [corridor_ids[crit_e1_key]],
         "E2": [corridor_ids[crit_e2_key]],
     }
     graph = FloorplanGraph(
-        grid_rows=GRID_SIZE,
-        grid_cols=GRID_SIZE,
+        grid_rows=grid_size,
+        grid_cols=grid_size,
         cells=cells_list,
         nodes=nodes_dict,
         edges=edges_out,
@@ -363,13 +380,13 @@ def _norm_edge(u: Tuple[int, int], v: Tuple[int, int]) -> Tuple[Tuple[int, int],
     return (u, v) if u <= v else (v, u)
 
 
-def generate_suite(seed: int, suite_index: int) -> Tuple[SuiteSpec, Dict[VariantType, TaskSpec]]:
+def generate_suite(seed: int, suite_index: int, *, hard: bool = False) -> Tuple[SuiteSpec, Dict[VariantType, TaskSpec]]:
     """Generate a linked 5-variant counterfactual suite for one deterministic seed."""
     suite_seed = seed * 1009 + suite_index * 97 + 13
     rng = random.Random(suite_seed)
-    suite_id = f"suite_{suite_index:04d}"
+    suite_id = f"{'hard_' if hard else ''}suite_{suite_index:04d}"
 
-    g_topo, s_pos, e1_pos, e2_pos, crit_e1_raw, crit_e2_raw = _build_lattice_topology(rng)
+    g_topo, s_pos, e1_pos, e2_pos, crit_e1_raw, crit_e2_raw = _build_lattice_topology(rng, hard=hard)
     node_id_map = _assign_node_ids(g_topo, s_pos, e1_pos, e2_pos)
 
     edge_order = sorted(_norm_edge(u, v) for u, v in g_topo.edges())
@@ -423,13 +440,13 @@ def generate_suite(seed: int, suite_index: int) -> Tuple[SuiteSpec, Dict[Variant
 
     variant_graphs: Dict[VariantType, Tuple[FloorplanGraph, GroundTruth]] = {
         VariantType.BASELINE: _build_floorplan_from_state(
-            g_topo, node_id_map, edge_order, corridor_ids, baseline_feats, crit_e1_key, crit_e2_key
+            g_topo, node_id_map, edge_order, corridor_ids, baseline_feats, crit_e1_key, crit_e2_key, hard=hard
         ),
         VariantType.FLIP: _build_floorplan_from_state(
-            g_topo, node_id_map, edge_order, corridor_ids, flip_feats, crit_e1_key, crit_e2_key
+            g_topo, node_id_map, edge_order, corridor_ids, flip_feats, crit_e1_key, crit_e2_key, hard=hard
         ),
         VariantType.NONE_REACHABLE: _build_floorplan_from_state(
-            g_topo, node_id_map, edge_order, corridor_ids, none_feats, crit_e1_key, crit_e2_key
+            g_topo, node_id_map, edge_order, corridor_ids, none_feats, crit_e1_key, crit_e2_key, hard=hard
         ),
     }
 

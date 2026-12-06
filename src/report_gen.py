@@ -19,11 +19,14 @@ from src.schema import GradeResult, Manifest, TaskSpec, VariantType
 def _reproducibility_strip(output_dir: Path, tasks: List[TaskSpec]) -> str:
     manifest_path = output_dir / "manifest.json"
     seed = "Unavailable"
+    tier_badge = ""
     suites = len({task.suite_id for task in tasks})
     ocr_status = determinism_status = pixel_status = "Unverified"
     if manifest_path.is_file():
         manifest = Manifest.model_validate_json(manifest_path.read_text(encoding="utf-8"))
         seed = str(manifest.seed)
+        if manifest.tier == "hard":
+            tier_badge = "<span><b>Difficulty:</b> Hard (17 × 17)</span>"
         files_match, _ = verify_determinism(manifest_path, output_dir)
         pixels_match = files_match or verify_determinism(manifest_path, output_dir, compare_pixels=True)[0]
         digest = sha256_file(manifest_path)
@@ -46,7 +49,7 @@ def _reproducibility_strip(output_dir: Path, tasks: List[TaskSpec]) -> str:
                 if pixels_match and png_count and record.get("pngs_verified") == png_count:
                     pixel_status = f"Verified ({png_count}/{png_count} PNGs)"
     return (
-        f'<div class="repro-strip"><span><b>Master Seed:</b> {seed}</span>'
+        f'<div class="repro-strip">{tier_badge}<span><b>Master Seed:</b> {seed}</span>'
         f'<span><b>Total Suites:</b> {suites}</span>'
         f'<span><b>Pixel + OCR Verification:</b> {ocr_status}</span>'
         f'<span><b>File SHA-256 Determinism:</b> {determinism_status}</span>'

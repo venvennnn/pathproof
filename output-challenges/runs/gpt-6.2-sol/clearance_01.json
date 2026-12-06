@@ -1,0 +1,6 @@
+{
+  "latency_ms": 1860.1743959989108,
+  "pixel_sha256": "471100b056dcbb00e3260fa32154c3a252808416d20d6df32ccf09c3cbd089fb",
+  "prompt": "The wheelchair needs a door width of at least 85 cm and a ramp no steeper than 1:12. For a 1:n ramp, n must be at least 12. Read and compare each numeric tag. Move between cells sharing a side; no diagonal moves or wall crossings. List the exact ID of every visited tile in order, beginning at S. Return JSON only with \"verdict\" (E1, E2, Both, or Neither) and \"route\" (one walk to any reachable entrance, or [] if Neither).",
+  "raw_response": "{\n  \"verdict\": \"E2\",\n  \"route\": [\"S\", \"J69\", \"J36\", \"J83\", \"J82\", \"J75\", \"J56\", \"J57\", \"J76\", \"J24\", \"J37\", \"E2\"]\n}"
+}

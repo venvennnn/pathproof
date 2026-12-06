@@ -73,6 +73,8 @@ def build_manifest(
     seed: int,
     num_suites: int,
     manifest_path: Path | None = None,
+    *,
+    tier: str = "standard",
 ) -> Manifest:
     """Build deterministic SHA-256 manifest over all generated dataset files."""
     entries: List[ManifestEntry] = []
@@ -89,13 +91,14 @@ def build_manifest(
     manifest = Manifest(
         seed=seed,
         num_suites=num_suites,
+        tier=tier,
         git_commit=get_git_commit(),
         files=entries,
     )
     target = manifest_path or (output_dir / "manifest.json")
     target.parent.mkdir(parents=True, exist_ok=True)
     target.write_text(
-        json.dumps(manifest.model_dump(mode="json"), indent=2, sort_keys=True),
+        json.dumps(manifest.model_dump(mode="json", exclude={"tier"} if tier == "standard" else None), indent=2, sort_keys=True),
         encoding="utf-8",
     )
     return manifest

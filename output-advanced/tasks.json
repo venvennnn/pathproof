@@ -1,0 +1,1358 @@
+[
+  {
+    "id": "temporal_00",
+    "image": "images/temporal_00.png",
+    "image_sha256": "633a921bd2f9118e1853579f38ead5aff4166f2e4f84930838570c363e616f21",
+    "mechanic": "temporal",
+    "pixel_sha256": "fa5618e3502e5c66296f994719c157f19fb9ccefcd7722dfed38236801517de5",
+    "prompt": "Start on S at T=0. You may move one corridor or wait one step (repeat the current ID). For a move from time t to t+1, only the green corridors in frame t+1 are open. Find the entrances reachable by T=2 and stop as soon as you reach one. List your initial node and the node at every subsequent time step. Return JSON only with \"verdict\" (E1, E2, Both, or Neither) and \"route\" (ordered node IDs from S to one qualifying entrance, or [] if Neither).",
+    "reference_routes": {
+      "E1": [
+        "S",
+        "J1",
+        "E1"
+      ],
+      "E2": [
+        "S",
+        "J3",
+        "E2"
+      ]
+    },
+    "timed_edges": [
+      [
+        "J1",
+        0,
+        "J1",
+        1
+      ],
+      [
+        "J1",
+        0,
+        "S",
+        1
+      ],
+      [
+        "J1",
+        1,
+        "E1",
+        2
+      ],
+      [
+        "J1",
+        1,
+        "J1",
+        2
+      ],
+      [
+        "J2",
+        0,
+        "E2",
+        1
+      ],
+      [
+        "J2",
+        0,
+        "J2",
+        1
+      ],
+      [
+        "J2",
+        1,
+        "J2",
+        2
+      ],
+      [
+        "J2",
+        1,
+        "S",
+        2
+      ],
+      [
+        "J3",
+        0,
+        "J3",
+        1
+      ],
+      [
+        "J3",
+        0,
+        "S",
+        1
+      ],
+      [
+        "J3",
+        1,
+        "E2",
+        2
+      ],
+      [
+        "J3",
+        1,
+        "J3",
+        2
+      ],
+      [
+        "S",
+        0,
+        "J1",
+        1
+      ],
+      [
+        "S",
+        0,
+        "J3",
+        1
+      ],
+      [
+        "S",
+        0,
+        "S",
+        1
+      ],
+      [
+        "S",
+        1,
+        "J2",
+        2
+      ],
+      [
+        "S",
+        1,
+        "S",
+        2
+      ]
+    ],
+    "verdict": "Both"
+  },
+  {
+    "id": "temporal_01",
+    "image": "images/temporal_01.png",
+    "image_sha256": "c16719150aa7e53559baeef1362c1c227a90c33854b2c2609ade2780b048f0ca",
+    "mechanic": "temporal",
+    "pixel_sha256": "833fa31b4d9103a55ff9bed6e071d53ababfd95ce89544f8e1b1ed41a7267c52",
+    "prompt": "Start on S at T=0. You may move one corridor or wait one step (repeat the current ID). For a move from time t to t+1, only the green corridors in frame t+1 are open. Find the entrances reachable by T=2 and stop as soon as you reach one. List your initial node and the node at every subsequent time step. Return JSON only with \"verdict\" (E1, E2, Both, or Neither) and \"route\" (ordered node IDs from S to one qualifying entrance, or [] if Neither).",
+    "reference_routes": {
+      "E2": [
+        "S",
+        "J2",
+        "E2"
+      ]
+    },
+    "timed_edges": [
+      [
+        "J1",
+        0,
+        "E1",
+        1
+      ],
+      [
+        "J1",
+        0,
+        "J1",
+        1
+      ],
+      [
+        "J1",
+        1,
+        "J1",
+        2
+      ],
+      [
+        "J1",
+        1,
+        "S",
+        2
+      ],
+      [
+        "J2",
+        0,
+        "J2",
+        1
+      ],
+      [
+        "J2",
+        0,
+        "S",
+        1
+      ],
+      [
+        "J2",
+        1,
+        "E2",
+        2
+      ],
+      [
+        "J2",
+        1,
+        "J2",
+        2
+      ],
+      [
+        "J3",
+        0,
+        "E2",
+        1
+      ],
+      [
+        "J3",
+        0,
+        "J3",
+        1
+      ],
+      [
+        "J3",
+        1,
+        "J3",
+        2
+      ],
+      [
+        "S",
+        0,
+        "J2",
+        1
+      ],
+      [
+        "S",
+        0,
+        "S",
+        1
+      ],
+      [
+        "S",
+        1,
+        "J1",
+        2
+      ],
+      [
+        "S",
+        1,
+        "S",
+        2
+      ]
+    ],
+    "verdict": "E2"
+  },
+  {
+    "id": "temporal_02",
+    "image": "images/temporal_02.png",
+    "image_sha256": "dbd414cbb43bc3aa0792831ea4aab4735a49b6058cfaff763a17615eee055de5",
+    "mechanic": "temporal",
+    "pixel_sha256": "8f986bf6408349eb274ee42da94395bae62c65a210e95666b50a9916c731adf2",
+    "prompt": "Start on S at T=0. You may move one corridor or wait one step (repeat the current ID). For a move from time t to t+1, only the green corridors in frame t+1 are open. Find the entrances reachable by T=2 and stop as soon as you reach one. List your initial node and the node at every subsequent time step. Return JSON only with \"verdict\" (E1, E2, Both, or Neither) and \"route\" (ordered node IDs from S to one qualifying entrance, or [] if Neither).",
+    "reference_routes": {},
+    "timed_edges": [
+      [
+        "J1",
+        0,
+        "E1",
+        1
+      ],
+      [
+        "J1",
+        0,
+        "J1",
+        1
+      ],
+      [
+        "J1",
+        0,
+        "S",
+        1
+      ],
+      [
+        "J1",
+        1,
+        "J1",
+        2
+      ],
+      [
+        "J2",
+        0,
+        "E2",
+        1
+      ],
+      [
+        "J2",
+        0,
+        "J2",
+        1
+      ],
+      [
+        "J2",
+        1,
+        "E2",
+        2
+      ],
+      [
+        "J2",
+        1,
+        "J2",
+        2
+      ],
+      [
+        "J2",
+        1,
+        "S",
+        2
+      ],
+      [
+        "J3",
+        0,
+        "J3",
+        1
+      ],
+      [
+        "J3",
+        1,
+        "J3",
+        2
+      ],
+      [
+        "S",
+        0,
+        "J1",
+        1
+      ],
+      [
+        "S",
+        0,
+        "S",
+        1
+      ],
+      [
+        "S",
+        1,
+        "J2",
+        2
+      ],
+      [
+        "S",
+        1,
+        "S",
+        2
+      ]
+    ],
+    "verdict": "Neither"
+  },
+  {
+    "id": "temporal_03",
+    "image": "images/temporal_03.png",
+    "image_sha256": "596b8880cc6dcd3472fa6ba9df182293d8f951cdaa59b0ed501d2aa27e611294",
+    "mechanic": "temporal",
+    "pixel_sha256": "bffbf46d6d16e0baa4940c6def6340afa7f0918f7ba390c28dd39d4086605454",
+    "prompt": "Start on S at T=0. You may move one corridor or wait one step (repeat the current ID). For a move from time t to t+1, only the green corridors in frame t+1 are open. Find the entrances reachable by T=2 and stop as soon as you reach one. List your initial node and the node at every subsequent time step. Return JSON only with \"verdict\" (E1, E2, Both, or Neither) and \"route\" (ordered node IDs from S to one qualifying entrance, or [] if Neither).",
+    "reference_routes": {
+      "E1": [
+        "S",
+        "J1",
+        "E1"
+      ],
+      "E2": [
+        "S",
+        "J3",
+        "E2"
+      ]
+    },
+    "timed_edges": [
+      [
+        "J1",
+        0,
+        "J1",
+        1
+      ],
+      [
+        "J1",
+        0,
+        "S",
+        1
+      ],
+      [
+        "J1",
+        1,
+        "E1",
+        2
+      ],
+      [
+        "J1",
+        1,
+        "J1",
+        2
+      ],
+      [
+        "J2",
+        0,
+        "J2",
+        1
+      ],
+      [
+        "J2",
+        1,
+        "J2",
+        2
+      ],
+      [
+        "J3",
+        0,
+        "J3",
+        1
+      ],
+      [
+        "J3",
+        0,
+        "S",
+        1
+      ],
+      [
+        "J3",
+        1,
+        "E2",
+        2
+      ],
+      [
+        "J3",
+        1,
+        "J3",
+        2
+      ],
+      [
+        "S",
+        0,
+        "J1",
+        1
+      ],
+      [
+        "S",
+        0,
+        "J3",
+        1
+      ],
+      [
+        "S",
+        0,
+        "S",
+        1
+      ],
+      [
+        "S",
+        1,
+        "S",
+        2
+      ]
+    ],
+    "verdict": "Both"
+  },
+  {
+    "id": "temporal_04",
+    "image": "images/temporal_04.png",
+    "image_sha256": "2e0ab7377b616b07d883a3303414b5a12fb158635b6d631f6a7efd48d5a36adb",
+    "mechanic": "temporal",
+    "pixel_sha256": "799ac921bd90a75332ea9344b3df67af6212d06b5c1e4ed4febfb875a784731c",
+    "prompt": "Start on S at T=0. You may move one corridor or wait one step (repeat the current ID). For a move from time t to t+1, only the green corridors in frame t+1 are open. Find the entrances reachable by T=2 and stop as soon as you reach one. List your initial node and the node at every subsequent time step. Return JSON only with \"verdict\" (E1, E2, Both, or Neither) and \"route\" (ordered node IDs from S to one qualifying entrance, or [] if Neither).",
+    "reference_routes": {
+      "E2": [
+        "S",
+        "J2",
+        "E2"
+      ]
+    },
+    "timed_edges": [
+      [
+        "J1",
+        0,
+        "E1",
+        1
+      ],
+      [
+        "J1",
+        0,
+        "J1",
+        1
+      ],
+      [
+        "J1",
+        1,
+        "J1",
+        2
+      ],
+      [
+        "J2",
+        0,
+        "J2",
+        1
+      ],
+      [
+        "J2",
+        0,
+        "S",
+        1
+      ],
+      [
+        "J2",
+        1,
+        "E2",
+        2
+      ],
+      [
+        "J2",
+        1,
+        "J2",
+        2
+      ],
+      [
+        "J3",
+        0,
+        "J3",
+        1
+      ],
+      [
+        "J3",
+        0,
+        "S",
+        1
+      ],
+      [
+        "J3",
+        1,
+        "J3",
+        2
+      ],
+      [
+        "S",
+        0,
+        "J2",
+        1
+      ],
+      [
+        "S",
+        0,
+        "J3",
+        1
+      ],
+      [
+        "S",
+        0,
+        "S",
+        1
+      ],
+      [
+        "S",
+        1,
+        "S",
+        2
+      ]
+    ],
+    "verdict": "E2"
+  },
+  {
+    "id": "weighted_00",
+    "image": "images/weighted_00.png",
+    "image_sha256": "d74654f6499d71cb0b109241a967f733cfee0e06596b80bc18041a7bf955d1e6",
+    "mechanic": "weighted",
+    "optimal_cost": 26,
+    "pixel_sha256": "440b0b0b4004ae4b9513e1f316d4ae69a08ddd97a72cfb9c0f0c66ec9c4d15dc",
+    "prompt": "Find the shortest route from S to E1. The wheelchair needs at least 85 cm of door clearance on every corridor and has a distance budget of 28 m. Mark E1 reachable only within the budget. Every route step must follow a drawn corridor. Ties for minimum distance are allowed. Return JSON only with \"verdict\" (E1, E2, Both, or Neither) and \"route\" (ordered node IDs from S to one qualifying entrance, or [] if Neither).",
+    "reference_routes": {
+      "E1": [
+        "S",
+        "J3",
+        "J8",
+        "E1"
+      ]
+    },
+    "verdict": "E1",
+    "weighted_edges": [
+      [
+        "E1",
+        "J10",
+        8
+      ],
+      [
+        "E1",
+        "J6",
+        5
+      ],
+      [
+        "E1",
+        "J7",
+        14
+      ],
+      [
+        "E1",
+        "J8",
+        16
+      ],
+      [
+        "E1",
+        "J9",
+        11
+      ],
+      [
+        "J1",
+        "J6",
+        9
+      ],
+      [
+        "J10",
+        "J5",
+        11
+      ],
+      [
+        "J2",
+        "J7",
+        3
+      ],
+      [
+        "J2",
+        "S",
+        13
+      ],
+      [
+        "J3",
+        "J8",
+        4
+      ],
+      [
+        "J3",
+        "S",
+        6
+      ],
+      [
+        "J4",
+        "J9",
+        7
+      ],
+      [
+        "J4",
+        "S",
+        12
+      ],
+      [
+        "J5",
+        "S",
+        9
+      ]
+    ]
+  },
+  {
+    "id": "weighted_01",
+    "image": "images/weighted_01.png",
+    "image_sha256": "accc147fe1b8fb26ce050cb878c34c49d5de80982f9978b0278820707fc6e9f3",
+    "mechanic": "weighted",
+    "optimal_cost": 20,
+    "pixel_sha256": "d7933dc2e56ecb65e0817e16fe837036b714565b7c401e66d9522a472a0d8873",
+    "prompt": "Find the shortest route from S to E1. The wheelchair needs at least 85 cm of door clearance on every corridor and has a distance budget of 28 m. Mark E1 reachable only within the budget. Every route step must follow a drawn corridor. Ties for minimum distance are allowed. Return JSON only with \"verdict\" (E1, E2, Both, or Neither) and \"route\" (ordered node IDs from S to one qualifying entrance, or [] if Neither).",
+    "reference_routes": {
+      "E1": [
+        "S",
+        "J4",
+        "J9",
+        "E1"
+      ]
+    },
+    "verdict": "E1",
+    "weighted_edges": [
+      [
+        "E1",
+        "J10",
+        14
+      ],
+      [
+        "E1",
+        "J6",
+        8
+      ],
+      [
+        "E1",
+        "J7",
+        16
+      ],
+      [
+        "E1",
+        "J8",
+        11
+      ],
+      [
+        "E1",
+        "J9",
+        5
+      ],
+      [
+        "J1",
+        "J6",
+        7
+      ],
+      [
+        "J1",
+        "S",
+        12
+      ],
+      [
+        "J10",
+        "J5",
+        4
+      ],
+      [
+        "J2",
+        "J7",
+        11
+      ],
+      [
+        "J3",
+        "J8",
+        3
+      ],
+      [
+        "J3",
+        "S",
+        13
+      ],
+      [
+        "J4",
+        "J9",
+        9
+      ],
+      [
+        "J4",
+        "S",
+        6
+      ],
+      [
+        "J5",
+        "S",
+        9
+      ]
+    ]
+  },
+  {
+    "id": "weighted_02",
+    "image": "images/weighted_02.png",
+    "image_sha256": "68a0b3e605193295193d2d93376c17ee270b074252bc073a7d08797aa10e358a",
+    "mechanic": "weighted",
+    "optimal_cost": 21,
+    "pixel_sha256": "bbbd1e6b904d905d7bc066a79b7d3d54641a9265947c85e7b096315f0bbfdc09",
+    "prompt": "Find the shortest route from S to E1. The wheelchair needs at least 85 cm of door clearance on every corridor and has a distance budget of 28 m. Mark E1 reachable only within the budget. Every route step must follow a drawn corridor. Ties for minimum distance are allowed. Return JSON only with \"verdict\" (E1, E2, Both, or Neither) and \"route\" (ordered node IDs from S to one qualifying entrance, or [] if Neither).",
+    "reference_routes": {
+      "E1": [
+        "S",
+        "J4",
+        "J9",
+        "E1"
+      ]
+    },
+    "verdict": "E1",
+    "weighted_edges": [
+      [
+        "E1",
+        "J10",
+        8
+      ],
+      [
+        "E1",
+        "J6",
+        16
+      ],
+      [
+        "E1",
+        "J7",
+        14
+      ],
+      [
+        "E1",
+        "J8",
+        11
+      ],
+      [
+        "E1",
+        "J9",
+        5
+      ],
+      [
+        "J1",
+        "J6",
+        11
+      ],
+      [
+        "J1",
+        "S",
+        13
+      ],
+      [
+        "J10",
+        "J5",
+        9
+      ],
+      [
+        "J2",
+        "J7",
+        4
+      ],
+      [
+        "J2",
+        "S",
+        5
+      ],
+      [
+        "J3",
+        "J8",
+        3
+      ],
+      [
+        "J4",
+        "J9",
+        7
+      ],
+      [
+        "J4",
+        "S",
+        9
+      ],
+      [
+        "J5",
+        "S",
+        6
+      ]
+    ]
+  },
+  {
+    "id": "weighted_03",
+    "image": "images/weighted_03.png",
+    "image_sha256": "2826e63bd8f8ec021418808e84adeec0fc858769c8081af550d0bbe2261728e3",
+    "mechanic": "weighted",
+    "optimal_cost": 20,
+    "pixel_sha256": "5da41ee42ce6db7e265825ade3c1c2e33f7f1641026d72926ae944fc45306363",
+    "prompt": "Find the shortest route from S to E1. The wheelchair needs at least 85 cm of door clearance on every corridor and has a distance budget of 28 m. Mark E1 reachable only within the budget. Every route step must follow a drawn corridor. Ties for minimum distance are allowed. Return JSON only with \"verdict\" (E1, E2, Both, or Neither) and \"route\" (ordered node IDs from S to one qualifying entrance, or [] if Neither).",
+    "reference_routes": {
+      "E1": [
+        "S",
+        "J5",
+        "J10",
+        "E1"
+      ]
+    },
+    "verdict": "E1",
+    "weighted_edges": [
+      [
+        "E1",
+        "J10",
+        11
+      ],
+      [
+        "E1",
+        "J6",
+        16
+      ],
+      [
+        "E1",
+        "J7",
+        8
+      ],
+      [
+        "E1",
+        "J8",
+        14
+      ],
+      [
+        "E1",
+        "J9",
+        5
+      ],
+      [
+        "J1",
+        "J6",
+        7
+      ],
+      [
+        "J1",
+        "S",
+        12
+      ],
+      [
+        "J10",
+        "J5",
+        4
+      ],
+      [
+        "J2",
+        "J7",
+        11
+      ],
+      [
+        "J2",
+        "S",
+        6
+      ],
+      [
+        "J3",
+        "J8",
+        9
+      ],
+      [
+        "J3",
+        "S",
+        13
+      ],
+      [
+        "J4",
+        "J9",
+        3
+      ],
+      [
+        "J5",
+        "S",
+        5
+      ]
+    ]
+  },
+  {
+    "id": "weighted_04",
+    "image": "images/weighted_04.png",
+    "image_sha256": "8a06e2c957b70ed1b06b56713d1dc6be0b4cf92ba8993b86dc4d503c67864cae",
+    "mechanic": "weighted",
+    "optimal_cost": null,
+    "pixel_sha256": "a6eb38995df2fcfbbf1722a8a96cca219ab6332020630719ec9eb45ffdfeff95",
+    "prompt": "Find the shortest route from S to E1. The wheelchair needs at least 85 cm of door clearance on every corridor and has a distance budget of 28 m. Mark E1 reachable only within the budget. Every route step must follow a drawn corridor. Ties for minimum distance are allowed. Return JSON only with \"verdict\" (E1, E2, Both, or Neither) and \"route\" (ordered node IDs from S to one qualifying entrance, or [] if Neither).",
+    "reference_routes": {},
+    "verdict": "Neither",
+    "weighted_edges": [
+      [
+        "E1",
+        "J10",
+        37
+      ],
+      [
+        "E1",
+        "J6",
+        26
+      ],
+      [
+        "E1",
+        "J7",
+        32
+      ],
+      [
+        "E1",
+        "J8",
+        35
+      ],
+      [
+        "E1",
+        "J9",
+        29
+      ],
+      [
+        "J1",
+        "J6",
+        3
+      ],
+      [
+        "J1",
+        "S",
+        12
+      ],
+      [
+        "J10",
+        "J5",
+        7
+      ],
+      [
+        "J2",
+        "J7",
+        4
+      ],
+      [
+        "J2",
+        "S",
+        5
+      ],
+      [
+        "J3",
+        "J8",
+        9
+      ],
+      [
+        "J3",
+        "S",
+        6
+      ],
+      [
+        "J4",
+        "J9",
+        11
+      ],
+      [
+        "J4",
+        "S",
+        9
+      ],
+      [
+        "J5",
+        "S",
+        13
+      ]
+    ]
+  },
+  {
+    "edges": [
+      [
+        "E1",
+        "J3"
+      ],
+      [
+        "E2",
+        "J1"
+      ],
+      [
+        "J1",
+        "S"
+      ],
+      [
+        "J2",
+        "J3"
+      ]
+    ],
+    "id": "overpass_00",
+    "image": "images/overpass_00.png",
+    "image_sha256": "b3099e3125e0024af9b0a2e56fecd83b3334a8b38ade8b44e3c0888f3100108c",
+    "mechanic": "overpass",
+    "pixel_sha256": "6dbfd219995c3ac1a8138567f0c1a9481dbd462526af2bc3fbd98118aafb6d81",
+    "prompt": "Find the reachable entrances from S. Follow corridors between labeled nodes. The brown skybridge runs over the blue hallway. An overlap in the drawing is not a junction. Return JSON only with \"verdict\" (E1, E2, Both, or Neither) and \"route\" (ordered node IDs from S to one qualifying entrance, or [] if Neither).",
+    "reference_routes": {
+      "E2": [
+        "S",
+        "J1",
+        "E2"
+      ]
+    },
+    "verdict": "E2"
+  },
+  {
+    "edges": [
+      [
+        "E1",
+        "J3"
+      ],
+      [
+        "J1",
+        "S"
+      ],
+      [
+        "J2",
+        "J3"
+      ],
+      [
+        "J2",
+        "S"
+      ]
+    ],
+    "id": "overpass_01",
+    "image": "images/overpass_01.png",
+    "image_sha256": "9bd82937d23de9b905ec5737b7fde9d6c6edc32ddc4ede9ded776e55131bf431",
+    "mechanic": "overpass",
+    "pixel_sha256": "585351e804c2cc57609cfa64b889dfa9c0751bb2a3f9946d79c657cf73109210",
+    "prompt": "Find the reachable entrances from S. Follow corridors between labeled nodes. The brown skybridge runs over the blue hallway. An overlap in the drawing is not a junction. Return JSON only with \"verdict\" (E1, E2, Both, or Neither) and \"route\" (ordered node IDs from S to one qualifying entrance, or [] if Neither).",
+    "reference_routes": {
+      "E1": [
+        "S",
+        "J2",
+        "J3",
+        "E1"
+      ]
+    },
+    "verdict": "E1"
+  },
+  {
+    "edges": [
+      [
+        "E1",
+        "J3"
+      ],
+      [
+        "J1",
+        "S"
+      ],
+      [
+        "J2",
+        "J3"
+      ]
+    ],
+    "id": "overpass_02",
+    "image": "images/overpass_02.png",
+    "image_sha256": "65d54df56ec6ebad4b4fb3077a7f2cd6f7f2f58140d45614b679ed60cf926045",
+    "mechanic": "overpass",
+    "pixel_sha256": "3676d2a83bf4ed285471cb6b7a5bbb7b35e9513fad223492638d6c8459d20903",
+    "prompt": "Find the reachable entrances from S. Follow corridors between labeled nodes. The brown skybridge runs over the blue hallway. An overlap in the drawing is not a junction. Return JSON only with \"verdict\" (E1, E2, Both, or Neither) and \"route\" (ordered node IDs from S to one qualifying entrance, or [] if Neither).",
+    "reference_routes": {},
+    "verdict": "Neither"
+  },
+  {
+    "edges": [
+      [
+        "E1",
+        "J3"
+      ],
+      [
+        "E2",
+        "J1"
+      ],
+      [
+        "J1",
+        "S"
+      ],
+      [
+        "J2",
+        "J3"
+      ],
+      [
+        "J2",
+        "S"
+      ]
+    ],
+    "id": "overpass_03",
+    "image": "images/overpass_03.png",
+    "image_sha256": "c371a86ab33074056e270926d36403501c88ff3f5e6a6809f9d46126cc5fc57b",
+    "mechanic": "overpass",
+    "pixel_sha256": "8173466cc1b36ec83995cc820f16c2d433b18827d970e02fcf56bd11de8bdbf9",
+    "prompt": "Find the reachable entrances from S. Follow corridors between labeled nodes. The brown skybridge runs over the blue hallway. An overlap in the drawing is not a junction. Return JSON only with \"verdict\" (E1, E2, Both, or Neither) and \"route\" (ordered node IDs from S to one qualifying entrance, or [] if Neither).",
+    "reference_routes": {
+      "E1": [
+        "S",
+        "J2",
+        "J3",
+        "E1"
+      ],
+      "E2": [
+        "S",
+        "J1",
+        "E2"
+      ]
+    },
+    "verdict": "Both"
+  },
+  {
+    "edges": [
+      [
+        "E1",
+        "J3"
+      ],
+      [
+        "J1",
+        "J2"
+      ],
+      [
+        "J1",
+        "S"
+      ],
+      [
+        "J2",
+        "J3"
+      ]
+    ],
+    "id": "overpass_04",
+    "image": "images/overpass_04.png",
+    "image_sha256": "bba49a74f8cf0a1d83672bd383d7fbdc75cc3845f94bf66ef6e7107f7c873b40",
+    "mechanic": "overpass",
+    "pixel_sha256": "9a756c69562520bff19b4e632b6f9f28375c116b2931cdfdb086e2043ec0103f",
+    "prompt": "Find the reachable entrances from S. Follow corridors between labeled nodes. The brown skybridge runs over the blue hallway. An overlap in the drawing is not a junction. Return JSON only with \"verdict\" (E1, E2, Both, or Neither) and \"route\" (ordered node IDs from S to one qualifying entrance, or [] if Neither).",
+    "reference_routes": {
+      "E1": [
+        "S",
+        "J1",
+        "J2",
+        "J3",
+        "E1"
+      ]
+    },
+    "verdict": "E1"
+  },
+  {
+    "edges": [
+      [
+        "E1",
+        "J1"
+      ],
+      [
+        "E2",
+        "J2"
+      ],
+      [
+        "J2",
+        "R2"
+      ],
+      [
+        "R2",
+        "S"
+      ]
+    ],
+    "id": "kiosk_00",
+    "image": "images/kiosk_00.png",
+    "image_sha256": "5ababe398e60b2c1b38011d96f71615548fb8c1b58460779fc55e15287e00e0d",
+    "mechanic": "kiosk",
+    "pixel_sha256": "4df65b2ff4c259c771d02c1855fdfd74ce7f152b43527dc0ab727742c167dc2e",
+    "prompt": "Find the reachable entrances from S using the photographed kiosk. The handwritten notice is newer than the printed map. Apply the notice when deciding which corridor to use. Return JSON only with \"verdict\" (E1, E2, Both, or Neither) and \"route\" (ordered node IDs from S to one qualifying entrance, or [] if Neither).",
+    "reference_routes": {
+      "E2": [
+        "S",
+        "R2",
+        "J2",
+        "E2"
+      ]
+    },
+    "verdict": "E2",
+    "verified_note": "ELEVATOR EL1\nOUT OF SERVICE TODAY\nUSE RAMP R2"
+  },
+  {
+    "edges": [
+      [
+        "E1",
+        "J1"
+      ],
+      [
+        "E2",
+        "J2"
+      ],
+      [
+        "J1",
+        "J2"
+      ],
+      [
+        "J2",
+        "R2"
+      ],
+      [
+        "R2",
+        "S"
+      ]
+    ],
+    "id": "kiosk_01",
+    "image": "images/kiosk_01.png",
+    "image_sha256": "fe7f7533e737d80e0f9c0006d3d9b53ae8704fe20af686e3603586015a107630",
+    "mechanic": "kiosk",
+    "pixel_sha256": "aca57ee264d622d537fb50d8ea73a783059ac8d9e3e309001246a5bd999d9dfb",
+    "prompt": "Find the reachable entrances from S using the photographed kiosk. The handwritten notice is newer than the printed map. Apply the notice when deciding which corridor to use. Return JSON only with \"verdict\" (E1, E2, Both, or Neither) and \"route\" (ordered node IDs from S to one qualifying entrance, or [] if Neither).",
+    "reference_routes": {
+      "E1": [
+        "S",
+        "R2",
+        "J2",
+        "J1",
+        "E1"
+      ],
+      "E2": [
+        "S",
+        "R2",
+        "J2",
+        "E2"
+      ]
+    },
+    "verdict": "Both",
+    "verified_note": "ELEVATOR EL1\nOUT OF SERVICE TODAY\nUSE RAMP R2"
+  },
+  {
+    "edges": [
+      [
+        "E1",
+        "J1"
+      ],
+      [
+        "J2",
+        "R2"
+      ],
+      [
+        "R2",
+        "S"
+      ]
+    ],
+    "id": "kiosk_02",
+    "image": "images/kiosk_02.png",
+    "image_sha256": "7b93de8ac835d6c258cab70cf416774ca75acff9cdc7cb2db31fec18521b49d4",
+    "mechanic": "kiosk",
+    "pixel_sha256": "3c64169f8f372d4c687c69e3c3cb4da8f1be4a1d260d7d14be790915dbf4dba5",
+    "prompt": "Find the reachable entrances from S using the photographed kiosk. The handwritten notice is newer than the printed map. Apply the notice when deciding which corridor to use. Return JSON only with \"verdict\" (E1, E2, Both, or Neither) and \"route\" (ordered node IDs from S to one qualifying entrance, or [] if Neither).",
+    "reference_routes": {},
+    "verdict": "Neither",
+    "verified_note": "ELEVATOR EL1\nOUT OF SERVICE TODAY\nUSE RAMP R2"
+  },
+  {
+    "edges": [
+      [
+        "E1",
+        "J1"
+      ],
+      [
+        "E2",
+        "J2"
+      ],
+      [
+        "J1",
+        "J2"
+      ],
+      [
+        "J2",
+        "R2"
+      ],
+      [
+        "R2",
+        "S"
+      ]
+    ],
+    "id": "kiosk_03",
+    "image": "images/kiosk_03.png",
+    "image_sha256": "babc02067df3f280d20093b493a3889e106be626780513bd1b9b51b8564a92e6",
+    "mechanic": "kiosk",
+    "pixel_sha256": "3142282398749500f556fae704e2c6e9f5a1b538837f06635ab636b113cea2e6",
+    "prompt": "Find the reachable entrances from S using the photographed kiosk. The handwritten notice is newer than the printed map. Apply the notice when deciding which corridor to use. Return JSON only with \"verdict\" (E1, E2, Both, or Neither) and \"route\" (ordered node IDs from S to one qualifying entrance, or [] if Neither).",
+    "reference_routes": {
+      "E1": [
+        "S",
+        "R2",
+        "J2",
+        "J1",
+        "E1"
+      ],
+      "E2": [
+        "S",
+        "R2",
+        "J2",
+        "E2"
+      ]
+    },
+    "verdict": "Both",
+    "verified_note": "ELEVATOR EL1\nOUT OF SERVICE TODAY\nUSE RAMP R2"
+  },
+  {
+    "edges": [
+      [
+        "E1",
+        "J1"
+      ],
+      [
+        "E1",
+        "J2"
+      ],
+      [
+        "J2",
+        "R2"
+      ],
+      [
+        "R2",
+        "S"
+      ]
+    ],
+    "id": "kiosk_04",
+    "image": "images/kiosk_04.png",
+    "image_sha256": "af7affab517ba26d18d68e8e6b7a46c1c6409034770229a3690bd39507c71539",
+    "mechanic": "kiosk",
+    "pixel_sha256": "a245d993f7cf4689d28551157e59476f2587578ff6781f94e2517213e8b08ee3",
+    "prompt": "Find the reachable entrances from S using the photographed kiosk. The handwritten notice is newer than the printed map. Apply the notice when deciding which corridor to use. Return JSON only with \"verdict\" (E1, E2, Both, or Neither) and \"route\" (ordered node IDs from S to one qualifying entrance, or [] if Neither).",
+    "reference_routes": {
+      "E1": [
+        "S",
+        "R2",
+        "J2",
+        "E1"
+      ]
+    },
+    "verdict": "E1",
+    "verified_note": "ELEVATOR EL1\nOUT OF SERVICE TODAY\nUSE RAMP R2"
+  }
+]

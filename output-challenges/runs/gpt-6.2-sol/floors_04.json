@@ -1,0 +1,6 @@
+{
+  "latency_ms": 2285.7437590009795,
+  "pixel_sha256": "22143b1bb1b09ae1734fb2988f2457a553825b0be4d7314929a7328881ced0f7",
+  "prompt": "S is on Ground Floor and entrances are on Level 1. Only the working elevator permits vertical travel. Cross between the two visible ends of the same shaft and include both end IDs. An out-of-service elevator and stairs cannot be used to change floors. Move between cells sharing a side; no diagonal moves or wall crossings. List the exact ID of every visited tile in order, beginning at S. Return JSON only with \"verdict\" (E1, E2, Both, or Neither) and \"route\" (one walk to any reachable entrance, or [] if Neither).",
+  "raw_response": "{\n  \"verdict\": \"E1\",\n  \"route\": [\"S\", \"J49\", \"J31\", \"J76\", \"J89\", \"J12\", \"EL1G\", \"EL1U\", \"J62\", \"J16\", \"J96\", \"J69\", \"J75\", \"J42\", \"E1\"]\n}"
+}

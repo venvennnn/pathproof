@@ -1,0 +1,6 @@
+{
+  "latency_ms": 1841.2757659989438,
+  "pixel_sha256": "fa5618e3502e5c66296f994719c157f19fb9ccefcd7722dfed38236801517de5",
+  "prompt": "Start on S at T=0. You may move one corridor or wait one step (repeat the current ID). For a move from time t to t+1, only the green corridors in frame t+1 are open. Find the entrances reachable by T=2 and stop as soon as you reach one. List your initial node and the node at every subsequent time step. Return JSON only with \"verdict\" (E1, E2, Both, or Neither) and \"route\" (ordered node IDs from S to one qualifying entrance, or [] if Neither).",
+  "raw_response": "{\"verdict\":\"Both\",\"route\":[\"S\",\"J1\",\"E1\"]}"
+}

@@ -1,0 +1,6 @@
+{
+  "latency_ms": 1510.077277000164,
+  "pixel_sha256": "5da41ee42ce6db7e265825ade3c1c2e33f7f1641026d72926ae944fc45306363",
+  "prompt": "Find the shortest route from S to E1. The wheelchair needs at least 85 cm of door clearance on every corridor and has a distance budget of 28 m. Mark E1 reachable only within the budget. Every route step must follow a drawn corridor. Ties for minimum distance are allowed. Return JSON only with \"verdict\" (E1, E2, Both, or Neither) and \"route\" (ordered node IDs from S to one qualifying entrance, or [] if Neither).",
+  "raw_response": "{\"verdict\":\"E1\",\"route\":[\"S\",\"J5\",\"J10\",\"E1\"]}"
+}

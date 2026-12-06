@@ -116,3 +116,90 @@ docker run --rm --network none pathproof
 The container reproduces the 15-suite report from the bundled response caches.
 If your build network uses a private CA, pass its trusted CA bundle with
 `docker build --secret id=pip_ca,src=/path/to/ca-bundle.pem -t pathproof .`.
+
+## Hard tier
+
+The Hard tier uses a 17 × 17 grid, two dead-end decoy wings attached to
+different junctions, and a minimum of eight junction-to-junction hops to
+each reachable exit. It retains the five linked variant types and the same
+prompts and grading as Standard. Task IDs start with `hard_`, so both tiers
+can share the model cache directories.
+
+```bash
+make reproduce-hard
+```
+
+This regenerates five Hard suites in `output-hard/`, verifies their pixels and
+OCR labels, grades the bundled responses offline, checks determinism, and
+writes the Hard report. See `output-hard/comparison.md` for the measured
+comparison against the 15-suite Standard dataset.
+
+## Constraint challenges
+
+Five maps each cover split floors, numeric clearance, and reception check-in.
+These challenges use exact adjacent tile IDs rather than the junction-only
+route convention of Standard and Hard. They measure verdicts, valid walks
+and route formatting with no barrier-attribution score.
+
+```bash
+python cli.py challenge generate
+python cli.py challenge eval --model gpt-6.2-sol
+python cli.py challenge eval --model gemini-3.8-flash
+```
+
+The generator OCR-reads the rendered IDs and numeric tags, samples cell
+fills, and reconstructs the graph from the PNG before saving references.
+Split floors join only matching working elevator ends at the same grid
+coordinate. Clearance maps use 85 cm minimum doors and a 1:12 maximum ramp
+slope. Reception maps include two loops and require visiting R1 before an exit.
+
+The second and third commands regrade the bundled caches without credentials.
+Add `--live --adapter openai` or `--live --adapter gemini` for live evaluation.
+See [challenge results](output-challenges/comparison.md).
+
+### Advanced constraint challenges
+
+This separate set contains five deterministic tasks per mechanic:
+
+- **Temporal:** a single image shows three labeled frames. Each step can move
+  along a corridor open in the arrival frame or wait in place.
+- **Weighted:** choose the shortest accessible path with at least 85 cm of
+  clearance on every edge and a total distance of at most 28 m.
+- **Overpass:** the skybridge overlaps the hallway visually, with edges
+  connecting only at labeled nodes.
+- **Kiosk:** a synthetic perspective transform, glare, and blur simulate a
+  photographed map. A yellow notice overrides the printed elevator status.
+
+The temporal verifier checks rendered door colors and builds a time-expanded
+graph. Weighted references use OCR-read distance and clearance labels. The
+overpass uses explicit endpoints and a pixel check at the overlap, while the
+kiosk verifier reads the notice after rectifying the rendered image.
+
+```bash
+python cli.py challenge generate-advanced
+python cli.py challenge eval --output-dir output-advanced --model gpt-6.2-sol
+python cli.py challenge eval --output-dir output-advanced --model gemini-3.8-flash
+```
+
+See [advanced challenge results](output-advanced/comparison.md).
+
+### Unlabeled tracing challenges
+
+Five serpentine maps use 12 hairpins, five tightly packed corridors, and
+colored dots as the only intermediate markers. A four-neighbor raster walk
+checks that S reaches exactly one labeled exit and recovers the dot order.
+
+Five wayfinding maps use seven colored strands, 18 crossings, a 300 px bundle
+with 4 px center spacing, and two or three barriers. The raster verifier
+samples each strand, checks that its endpoint is unique, and reads the barrier
+marker. It permits pixel occlusion only in the designated crossing and barrier
+windows. The grader counts exits and barrier states per line as well as
+all-correct maps.
+
+```bash
+python cli.py challenge generate-tracing
+python cli.py challenge eval --output-dir output-tracing --model gpt-6.2-sol
+python cli.py challenge eval --output-dir output-tracing --model gemini-3.8-flash
+```
+
+See [tracing results](output-tracing/comparison.md).

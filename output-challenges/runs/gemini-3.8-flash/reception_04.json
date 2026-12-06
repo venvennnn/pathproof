@@ -1,0 +1,6 @@
+{
+  "latency_ms": 47634.98808799886,
+  "pixel_sha256": "fa8673f9f159353c8b0041073541a4b5291a75c535c00fa5c8b20c6a4b40c5ed",
+  "prompt": "Visit the visible reception tile R1 before reaching any entrance. A walk may revisit cells as needed. An entrance ends the walk. Move between cells sharing a side; no diagonal moves or wall crossings. List the exact ID of every visited tile in order, beginning at S. Return JSON only with \"verdict\" (E1, E2, Both, or Neither) and \"route\" (one walk to any reachable entrance, or [] if Neither).",
+  "raw_response": "```json\n{\n  \"verdict\": \"Neither\",\n  \"route\": []\n}\n```"
+}

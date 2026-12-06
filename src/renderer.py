@@ -97,7 +97,7 @@ def wcag_contrast_ratio(rgb1: Tuple[int, int, int], rgb2: Tuple[int, int, int]) 
     return (hi + 0.05) / (lo + 0.05)
 
 
-def _load_font(size: int) -> ImageFont.FreeTypeFont | ImageFont.ImageFont:
+def _load_font(size: int, *, monospace: bool = False) -> ImageFont.FreeTypeFont | ImageFont.ImageFont:
     """Load a crisp deterministic bold sans-serif font."""
     candidates = [
         "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
@@ -105,6 +105,12 @@ def _load_font(size: int) -> ImageFont.FreeTypeFont | ImageFont.ImageFont:
         "C:/Windows/Fonts/arialbd.ttf",
         "C:/Windows/Fonts/calibrib.ttf",
     ]
+    if monospace:
+        candidates[:0] = [
+            "/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf",
+            "/usr/share/fonts/truetype/liberation/LiberationMono-Bold.ttf",
+            "C:/Windows/Fonts/consolab.ttf",
+        ]
     for path in candidates:
         if os.path.exists(path):
             return ImageFont.truetype(path, size=size)
@@ -264,7 +270,8 @@ def render_task_png(
     draw = ImageDraw.Draw(img)
 
     font_title = _load_font(20)
-    font_id = _load_font(20)
+    # Fixed-width digits keep longer IDs distinct in the denser Hard maps.
+    font_id = _load_font(18, monospace=True) if task.suite_id.startswith("hard_") else _load_font(20)
     font_legend = _load_font(14)
 
     # Title header

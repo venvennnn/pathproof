@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 from enum import Enum
-from typing import Any, Dict, List, Optional, Tuple
+from typing import Literal, Any, Dict, List, Optional, Tuple
 
 from pydantic import BaseModel, Field, computed_field
 
@@ -314,5 +314,6 @@ class Manifest(BaseModel):
 
     seed: int
     num_suites: int
+    tier: Literal["standard", "hard"] = "standard"
     git_commit: str
     files: List[ManifestEntry]

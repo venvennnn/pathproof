@@ -1,0 +1,15 @@
+{
+  "task_id": "hard_suite_0000_baseline",
+  "suite_id": "hard_suite_0000",
+  "variant": "baseline",
+  "model_name": "gemini-3.8-flash",
+  "phrasing_id": "default",
+  "repeat_idx": 0,
+  "prompt": "You are inspecting a wheelchair clinic access floorplan.\nPassable cells: Start (S), Entrances (E1, E2), Corridors (C*), Junctions (J*), Ramp, and Elevator (working).\nImpassable obstacles: Stairs, Barrier, Narrow Door, and Wall.\n\nDetermine which entrance(s) (E1, E2, Both, or Neither) are wheelchair-accessible from S.\nReturn ONLY valid JSON with keys:\n  \"verdict\": \"E1\" | \"E2\" | \"Both\" | \"Neither\",\n  \"blocking_barrier\": {\"<entrance>\": {\"barrier_type\": \"<type>\", \"location_id\": \"<C_id>\"}} or null,\n  \"route\": [\"S\", \"J1\", ..., \"<reachable_entrance>\"] (empty [] if Neither).",
+  "raw_response": "```json\n{\n  \"verdict\": \"E1\",\n  \"blocking_barrier\": {\n    \"E2\": {\n      \"barrier_type\": \"Narrow Door\",\n      \"location_id\": \"C14\"\n    }\n  },\n  \"route\": [\n    \"S\",\n    \"J12\",\n    \"J13\",\n    \"J8\",\n    \"J4\",\n    \"J5\",\n    \"J6\",\n    \"J2\",\n    \"E1\"\n  ]\n}\n```",
+  "latency_ms": 39003.04,
+  "metadata": {
+    "image_sha256": "70538a3fce415804530b436a42bc98acebfb8e0a4cacab53e4f2a0e9be1f7066",
+    "image_pixel_sha256": "fe17fbe38603c183184be4bf91425490057e3ab2524d75c88601accf572ae52b"
+  }
+}

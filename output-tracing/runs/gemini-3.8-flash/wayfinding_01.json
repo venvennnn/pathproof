@@ -1,0 +1,6 @@
+{
+  "latency_ms": 41194.71738900029,
+  "pixel_sha256": "9838413a75df6f044ee9cebc3c76fbccdcb42b19a2fd97d391f4c4d3de0d48a8",
+  "prompt": "Trace all seven colored wayfinding lines from the named left ends to the labeled exits. Stay on the same color at crossings. A dark X interrupts that line; still report where it would end and whether it is blocked. Return JSON only, keyed by color (red, blue, green, teal, purple, orange, pink). Each value must be {\"exit\":\"E1\",\"blocked\":false} with the actual exit and a JSON boolean.",
+  "raw_response": "```json\n{\n  \"red\": {\n    \"exit\": \"E5\",\n    \"blocked\": true\n  },\n  \"blue\": {\n    \"exit\": \"E3\",\n    \"blocked\": false\n  },\n  \"green\": {\n    \"exit\": \"E4\",\n    \"blocked\": false\n  },\n  \"teal\": {\n    \"exit\": \"E2\",\n    \"blocked\": false\n  },\n  \"purple\": {\n    \"exit\": \"E7\",\n    \"blocked\": true\n  },\n  \"orange\": {\n    \"exit\": \"E6\",\n    \"blocked\": true\n  },\n  \"pink\": {\n    \"exit\": \"E1\",\n    \"blocked\": false\n  }\n}\n```"
+}

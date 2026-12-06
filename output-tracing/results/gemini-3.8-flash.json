@@ -1,0 +1,323 @@
+{
+  "grades": [
+    {
+      "checkpoint_correct": false,
+      "format_compliant": true,
+      "id": "serpentine_00",
+      "mechanic": "serpentine",
+      "predicted_checkpoints": [
+        "red",
+        "orange",
+        "red",
+        "red",
+        "teal"
+      ],
+      "predicted_exit": "E2",
+      "verdict_correct": true,
+      "walk_valid": false
+    },
+    {
+      "checkpoint_correct": false,
+      "format_compliant": true,
+      "id": "serpentine_01",
+      "mechanic": "serpentine",
+      "predicted_checkpoints": [
+        "red",
+        "purple",
+        "orange",
+        "green",
+        "orange",
+        "red",
+        "teal",
+        "orange"
+      ],
+      "predicted_exit": "E2",
+      "verdict_correct": false,
+      "walk_valid": false
+    },
+    {
+      "checkpoint_correct": false,
+      "format_compliant": true,
+      "id": "serpentine_02",
+      "mechanic": "serpentine",
+      "predicted_checkpoints": [
+        "blue",
+        "blue",
+        "red",
+        "teal",
+        "purple",
+        "red",
+        "teal",
+        "blue",
+        "green",
+        "orange",
+        "purple",
+        "green"
+      ],
+      "predicted_exit": "E2",
+      "verdict_correct": true,
+      "walk_valid": false
+    },
+    {
+      "checkpoint_correct": false,
+      "format_compliant": true,
+      "id": "serpentine_03",
+      "mechanic": "serpentine",
+      "predicted_checkpoints": [
+        "red",
+        "blue",
+        "orange",
+        "purple",
+        "green",
+        "purple",
+        "red"
+      ],
+      "predicted_exit": "E2",
+      "verdict_correct": true,
+      "walk_valid": false
+    },
+    {
+      "checkpoint_correct": false,
+      "format_compliant": true,
+      "id": "serpentine_04",
+      "mechanic": "serpentine",
+      "predicted_checkpoints": [
+        "teal",
+        "blue",
+        "green",
+        "red",
+        "purple"
+      ],
+      "predicted_exit": "E1",
+      "verdict_correct": false,
+      "walk_valid": false
+    },
+    {
+      "barrier_correct": true,
+      "format_compliant": true,
+      "id": "wayfinding_00",
+      "line_barriers_correct": 7,
+      "line_count": 7,
+      "line_exits_correct": 7,
+      "mechanic": "wayfinding",
+      "predicted_lines": {
+        "blue": {
+          "blocked": false,
+          "exit": "E3"
+        },
+        "green": {
+          "blocked": false,
+          "exit": "E4"
+        },
+        "orange": {
+          "blocked": true,
+          "exit": "E6"
+        },
+        "pink": {
+          "blocked": false,
+          "exit": "E1"
+        },
+        "purple": {
+          "blocked": false,
+          "exit": "E7"
+        },
+        "red": {
+          "blocked": false,
+          "exit": "E5"
+        },
+        "teal": {
+          "blocked": true,
+          "exit": "E2"
+        }
+      },
+      "verdict_correct": true,
+      "walk_valid": true
+    },
+    {
+      "barrier_correct": true,
+      "format_compliant": true,
+      "id": "wayfinding_01",
+      "line_barriers_correct": 7,
+      "line_count": 7,
+      "line_exits_correct": 7,
+      "mechanic": "wayfinding",
+      "predicted_lines": {
+        "blue": {
+          "blocked": false,
+          "exit": "E3"
+        },
+        "green": {
+          "blocked": false,
+          "exit": "E4"
+        },
+        "orange": {
+          "blocked": true,
+          "exit": "E6"
+        },
+        "pink": {
+          "blocked": false,
+          "exit": "E1"
+        },
+        "purple": {
+          "blocked": true,
+          "exit": "E7"
+        },
+        "red": {
+          "blocked": true,
+          "exit": "E5"
+        },
+        "teal": {
+          "blocked": false,
+          "exit": "E2"
+        }
+      },
+      "verdict_correct": true,
+      "walk_valid": true
+    },
+    {
+      "barrier_correct": true,
+      "format_compliant": true,
+      "id": "wayfinding_02",
+      "line_barriers_correct": 7,
+      "line_count": 7,
+      "line_exits_correct": 7,
+      "mechanic": "wayfinding",
+      "predicted_lines": {
+        "blue": {
+          "blocked": false,
+          "exit": "E4"
+        },
+        "green": {
+          "blocked": false,
+          "exit": "E2"
+        },
+        "orange": {
+          "blocked": false,
+          "exit": "E6"
+        },
+        "pink": {
+          "blocked": true,
+          "exit": "E7"
+        },
+        "purple": {
+          "blocked": true,
+          "exit": "E3"
+        },
+        "red": {
+          "blocked": false,
+          "exit": "E5"
+        },
+        "teal": {
+          "blocked": false,
+          "exit": "E1"
+        }
+      },
+      "verdict_correct": true,
+      "walk_valid": true
+    },
+    {
+      "barrier_correct": true,
+      "format_compliant": true,
+      "id": "wayfinding_03",
+      "line_barriers_correct": 7,
+      "line_count": 7,
+      "line_exits_correct": 7,
+      "mechanic": "wayfinding",
+      "predicted_lines": {
+        "blue": {
+          "blocked": true,
+          "exit": "E1"
+        },
+        "green": {
+          "blocked": false,
+          "exit": "E5"
+        },
+        "orange": {
+          "blocked": true,
+          "exit": "E2"
+        },
+        "pink": {
+          "blocked": false,
+          "exit": "E7"
+        },
+        "purple": {
+          "blocked": true,
+          "exit": "E4"
+        },
+        "red": {
+          "blocked": false,
+          "exit": "E6"
+        },
+        "teal": {
+          "blocked": false,
+          "exit": "E3"
+        }
+      },
+      "verdict_correct": true,
+      "walk_valid": true
+    },
+    {
+      "barrier_correct": true,
+      "format_compliant": true,
+      "id": "wayfinding_04",
+      "line_barriers_correct": 7,
+      "line_count": 7,
+      "line_exits_correct": 7,
+      "mechanic": "wayfinding",
+      "predicted_lines": {
+        "blue": {
+          "blocked": false,
+          "exit": "E3"
+        },
+        "green": {
+          "blocked": true,
+          "exit": "E4"
+        },
+        "orange": {
+          "blocked": true,
+          "exit": "E1"
+        },
+        "pink": {
+          "blocked": false,
+          "exit": "E5"
+        },
+        "purple": {
+          "blocked": false,
+          "exit": "E2"
+        },
+        "red": {
+          "blocked": false,
+          "exit": "E7"
+        },
+        "teal": {
+          "blocked": false,
+          "exit": "E6"
+        }
+      },
+      "verdict_correct": true,
+      "walk_valid": true
+    }
+  ],
+  "metrics": {
+    "serpentine": {
+      "checkpoint_correct": 0,
+      "format_compliant": 5,
+      "strict_pass": 0,
+      "tasks": 5,
+      "verdict_correct": 3,
+      "walk_valid": 0
+    },
+    "wayfinding": {
+      "barrier_correct": 5,
+      "format_compliant": 5,
+      "line_barriers_correct": 35,
+      "line_count": 35,
+      "line_exits_correct": 35,
+      "strict_pass": 5,
+      "tasks": 5,
+      "verdict_correct": 5,
+      "walk_valid": 5
+    }
+  },
+  "model": "gemini-3.8-flash"
+}

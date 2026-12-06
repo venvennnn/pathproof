@@ -1,0 +1,6 @@
+{
+  "latency_ms": 4978.9937650002685,
+  "pixel_sha256": "6dbfd219995c3ac1a8138567f0c1a9481dbd462526af2bc3fbd98118aafb6d81",
+  "prompt": "Find the reachable entrances from S. Follow corridors between labeled nodes. The brown skybridge runs over the blue hallway. An overlap in the drawing is not a junction. Return JSON only with \"verdict\" (E1, E2, Both, or Neither) and \"route\" (ordered node IDs from S to one qualifying entrance, or [] if Neither).",
+  "raw_response": "```json\n{\n  \"verdict\": \"E2\",\n  \"route\": [\n    \"S\",\n    \"J1\",\n    \"E2\"\n  ]\n}\n```"
+}

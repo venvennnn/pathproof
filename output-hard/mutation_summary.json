@@ -1,0 +1,49 @@
+{
+  "catch_rate": 1.0,
+  "caught": 7,
+  "mutations": [
+    {
+      "caught": true,
+      "mutation": "spec_corrupt_verdict",
+      "reason": "suite_0000_baseline: verdict mismatch: rebuilt=E2 vs ground_truth=E1",
+      "variant": "baseline"
+    },
+    {
+      "caught": true,
+      "mutation": "spec_swap_blocking_barriers",
+      "reason": "suite_0000_none_reachable: removing blocking_barrier[E1] at (6, 10) did not unblock E1",
+      "variant": "none_reachable"
+    },
+    {
+      "caught": true,
+      "mutation": "spec_move_barrier_graph_only",
+      "reason": "suite_0000_baseline: pixel mismatch at cell (3, 7): PNG=narrow_door vs spec=corridor",
+      "variant": "baseline"
+    },
+    {
+      "caught": true,
+      "mutation": "png_paint_barrier_only",
+      "reason": "suite_0000_baseline: pixel mismatch at cell (4, 9): PNG=barrier vs spec=corridor",
+      "variant": "baseline"
+    },
+    {
+      "caught": true,
+      "mutation": "png_delete_ramp_icon_only",
+      "reason": "suite_0000_baseline: pixel mismatch at cell (7, 3): PNG=corridor vs spec=ramp",
+      "variant": "baseline"
+    },
+    {
+      "caught": true,
+      "mutation": "png_duplicate_junction_label",
+      "reason": "suite_0000_baseline: duplicate rendered label pixels for J2 and J1",
+      "variant": "baseline"
+    },
+    {
+      "caught": true,
+      "mutation": "png_shift_grid_alignment",
+      "reason": "suite_0000_baseline: grid alignment check failed (0/56 border hits)",
+      "variant": "baseline"
+    }
+  ],
+  "total": 7
+}

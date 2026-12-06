@@ -1,0 +1,287 @@
+[
+  {
+    "expected_checkpoints": [
+      "blue",
+      "orange",
+      "purple",
+      "red",
+      "teal"
+    ],
+    "expected_exit": "E2",
+    "hairpins": 12,
+    "id": "serpentine_00",
+    "image": "images/serpentine_00.png",
+    "image_sha256": "91afd643d98667aef6b9ea1adb68a88c54b791217aea70a88a7fd01cfa5f57d9",
+    "mechanic": "serpentine",
+    "pixel_sha256": "3ed5f91cfec687db95f447f687d5fa19f1a8c37da54ac3d1df3e33f68e62e00b",
+    "prompt": "Follow the single unobstructed corridor from S to its exit. Do not cross walls or switch into neighboring corridors. List only the colored checkpoint dots encountered on that corridor, in order. Return JSON only as {\"exit\":\"E1\",\"checkpoints\":[\"red\",\"blue\"]} using the actual exit and color order."
+  },
+  {
+    "expected_checkpoints": [
+      "red",
+      "blue",
+      "orange",
+      "purple",
+      "green"
+    ],
+    "expected_exit": "E1",
+    "hairpins": 12,
+    "id": "serpentine_01",
+    "image": "images/serpentine_01.png",
+    "image_sha256": "bf37f51e4eca637a33c29056e11a1deb149f64568591e68f0897390757e732f5",
+    "mechanic": "serpentine",
+    "pixel_sha256": "0e24b32de1edf282154ad67d13a5a7aef839d68684fe35790b6979c475d1c6f4",
+    "prompt": "Follow the single unobstructed corridor from S to its exit. Do not cross walls or switch into neighboring corridors. List only the colored checkpoint dots encountered on that corridor, in order. Return JSON only as {\"exit\":\"E1\",\"checkpoints\":[\"red\",\"blue\"]} using the actual exit and color order."
+  },
+  {
+    "expected_checkpoints": [
+      "red",
+      "green",
+      "blue",
+      "teal",
+      "orange"
+    ],
+    "expected_exit": "E2",
+    "hairpins": 12,
+    "id": "serpentine_02",
+    "image": "images/serpentine_02.png",
+    "image_sha256": "f4eaa74924ba6533e13be6d7c43f3792be57576feeab9a935140d887f7d629f9",
+    "mechanic": "serpentine",
+    "pixel_sha256": "f13523d6f9ba308147cff6b0d98d293288447d731081e2fb1a2cd1ddbf593f6e",
+    "prompt": "Follow the single unobstructed corridor from S to its exit. Do not cross walls or switch into neighboring corridors. List only the colored checkpoint dots encountered on that corridor, in order. Return JSON only as {\"exit\":\"E1\",\"checkpoints\":[\"red\",\"blue\"]} using the actual exit and color order."
+  },
+  {
+    "expected_checkpoints": [
+      "green",
+      "teal",
+      "purple",
+      "orange",
+      "red"
+    ],
+    "expected_exit": "E2",
+    "hairpins": 12,
+    "id": "serpentine_03",
+    "image": "images/serpentine_03.png",
+    "image_sha256": "5fc166920f1371617bea60b2ae30e52b900f18046c2faf89c909192ef0664aef",
+    "mechanic": "serpentine",
+    "pixel_sha256": "bd2fdd40561af315ea080399174b75f95030878c0247aa98eb86448dff839bca",
+    "prompt": "Follow the single unobstructed corridor from S to its exit. Do not cross walls or switch into neighboring corridors. List only the colored checkpoint dots encountered on that corridor, in order. Return JSON only as {\"exit\":\"E1\",\"checkpoints\":[\"red\",\"blue\"]} using the actual exit and color order."
+  },
+  {
+    "expected_checkpoints": [
+      "red",
+      "teal",
+      "purple",
+      "green",
+      "orange"
+    ],
+    "expected_exit": "E3",
+    "hairpins": 12,
+    "id": "serpentine_04",
+    "image": "images/serpentine_04.png",
+    "image_sha256": "71143bc3bbe3c6bbbd31537c3560c2f907ae9f4e1c6df8149bbfe03abc97dfeb",
+    "mechanic": "serpentine",
+    "pixel_sha256": "7317ed31989c85dacc0ce7d587aa31b4a1dceca42ad407132acf66f28cfa5d74",
+    "prompt": "Follow the single unobstructed corridor from S to its exit. Do not cross walls or switch into neighboring corridors. List only the colored checkpoint dots encountered on that corridor, in order. Return JSON only as {\"exit\":\"E1\",\"checkpoints\":[\"red\",\"blue\"]} using the actual exit and color order."
+  },
+  {
+    "crossings": 18,
+    "expected_lines": {
+      "blue": {
+        "blocked": false,
+        "exit": "E3"
+      },
+      "green": {
+        "blocked": false,
+        "exit": "E4"
+      },
+      "orange": {
+        "blocked": true,
+        "exit": "E6"
+      },
+      "pink": {
+        "blocked": false,
+        "exit": "E1"
+      },
+      "purple": {
+        "blocked": false,
+        "exit": "E7"
+      },
+      "red": {
+        "blocked": false,
+        "exit": "E5"
+      },
+      "teal": {
+        "blocked": true,
+        "exit": "E2"
+      }
+    },
+    "id": "wayfinding_00",
+    "image": "images/wayfinding_00.png",
+    "image_sha256": "534999ed35020a1ec37b19cd9b2fa16626f89cd0a27c3835ad25a684eb98e052",
+    "mechanic": "wayfinding",
+    "parallel_bundle_px": 300,
+    "pixel_sha256": "7de126c8181096d54d9b9c3c4219cfb9c6d714d2cd1354068e2f988ab6702610",
+    "prompt": "Trace all seven colored wayfinding lines from the named left ends to the labeled exits. Stay on the same color at crossings. A dark X interrupts that line; still report where it would end and whether it is blocked. Return JSON only, keyed by color (red, blue, green, teal, purple, orange, pink). Each value must be {\"exit\":\"E1\",\"blocked\":false} with the actual exit and a JSON boolean."
+  },
+  {
+    "crossings": 18,
+    "expected_lines": {
+      "blue": {
+        "blocked": false,
+        "exit": "E3"
+      },
+      "green": {
+        "blocked": false,
+        "exit": "E4"
+      },
+      "orange": {
+        "blocked": true,
+        "exit": "E6"
+      },
+      "pink": {
+        "blocked": false,
+        "exit": "E1"
+      },
+      "purple": {
+        "blocked": true,
+        "exit": "E7"
+      },
+      "red": {
+        "blocked": true,
+        "exit": "E5"
+      },
+      "teal": {
+        "blocked": false,
+        "exit": "E2"
+      }
+    },
+    "id": "wayfinding_01",
+    "image": "images/wayfinding_01.png",
+    "image_sha256": "ce17e3f34bc2cffedfdf7f3a4d935818bdf7c21867059202fcee8a65eee12cda",
+    "mechanic": "wayfinding",
+    "parallel_bundle_px": 300,
+    "pixel_sha256": "9838413a75df6f044ee9cebc3c76fbccdcb42b19a2fd97d391f4c4d3de0d48a8",
+    "prompt": "Trace all seven colored wayfinding lines from the named left ends to the labeled exits. Stay on the same color at crossings. A dark X interrupts that line; still report where it would end and whether it is blocked. Return JSON only, keyed by color (red, blue, green, teal, purple, orange, pink). Each value must be {\"exit\":\"E1\",\"blocked\":false} with the actual exit and a JSON boolean."
+  },
+  {
+    "crossings": 18,
+    "expected_lines": {
+      "blue": {
+        "blocked": false,
+        "exit": "E4"
+      },
+      "green": {
+        "blocked": false,
+        "exit": "E2"
+      },
+      "orange": {
+        "blocked": false,
+        "exit": "E6"
+      },
+      "pink": {
+        "blocked": true,
+        "exit": "E7"
+      },
+      "purple": {
+        "blocked": true,
+        "exit": "E3"
+      },
+      "red": {
+        "blocked": false,
+        "exit": "E5"
+      },
+      "teal": {
+        "blocked": false,
+        "exit": "E1"
+      }
+    },
+    "id": "wayfinding_02",
+    "image": "images/wayfinding_02.png",
+    "image_sha256": "bbd5b93b9eca06c5b41309e3ff7856f261a7750d491fb1236c544bf5f5290fb8",
+    "mechanic": "wayfinding",
+    "parallel_bundle_px": 300,
+    "pixel_sha256": "9dd15732e15d1816e752608a67bad1e0a696b747d423ebbe9adce7f7929b4ee0",
+    "prompt": "Trace all seven colored wayfinding lines from the named left ends to the labeled exits. Stay on the same color at crossings. A dark X interrupts that line; still report where it would end and whether it is blocked. Return JSON only, keyed by color (red, blue, green, teal, purple, orange, pink). Each value must be {\"exit\":\"E1\",\"blocked\":false} with the actual exit and a JSON boolean."
+  },
+  {
+    "crossings": 18,
+    "expected_lines": {
+      "blue": {
+        "blocked": true,
+        "exit": "E1"
+      },
+      "green": {
+        "blocked": false,
+        "exit": "E5"
+      },
+      "orange": {
+        "blocked": true,
+        "exit": "E2"
+      },
+      "pink": {
+        "blocked": false,
+        "exit": "E7"
+      },
+      "purple": {
+        "blocked": true,
+        "exit": "E4"
+      },
+      "red": {
+        "blocked": false,
+        "exit": "E6"
+      },
+      "teal": {
+        "blocked": false,
+        "exit": "E3"
+      }
+    },
+    "id": "wayfinding_03",
+    "image": "images/wayfinding_03.png",
+    "image_sha256": "84a9fb5846b7f89b7af142618cd07e4fee4206d677abd2947bf5bceaf816fb21",
+    "mechanic": "wayfinding",
+    "parallel_bundle_px": 300,
+    "pixel_sha256": "19db6ed1bc4a312b091d7b642a8450454186b530c810324a731c3808360e1be4",
+    "prompt": "Trace all seven colored wayfinding lines from the named left ends to the labeled exits. Stay on the same color at crossings. A dark X interrupts that line; still report where it would end and whether it is blocked. Return JSON only, keyed by color (red, blue, green, teal, purple, orange, pink). Each value must be {\"exit\":\"E1\",\"blocked\":false} with the actual exit and a JSON boolean."
+  },
+  {
+    "crossings": 18,
+    "expected_lines": {
+      "blue": {
+        "blocked": false,
+        "exit": "E3"
+      },
+      "green": {
+        "blocked": true,
+        "exit": "E4"
+      },
+      "orange": {
+        "blocked": true,
+        "exit": "E1"
+      },
+      "pink": {
+        "blocked": false,
+        "exit": "E5"
+      },
+      "purple": {
+        "blocked": false,
+        "exit": "E2"
+      },
+      "red": {
+        "blocked": false,
+        "exit": "E7"
+      },
+      "teal": {
+        "blocked": false,
+        "exit": "E6"
+      }
+    },
+    "id": "wayfinding_04",
+    "image": "images/wayfinding_04.png",
+    "image_sha256": "52be2140ae251cc7ab421226cfc1a48e44fdaeef8d4736ae4f365e772f16f4ab",
+    "mechanic": "wayfinding",
+    "parallel_bundle_px": 300,
+    "pixel_sha256": "0e0a7f60e18e17ab12718535255ffdc7f84cf69c8680560b002d1ce272959434",
+    "prompt": "Trace all seven colored wayfinding lines from the named left ends to the labeled exits. Stay on the same color at crossings. A dark X interrupts that line; still report where it would end and whether it is blocked. Return JSON only, keyed by color (red, blue, green, teal, purple, orange, pink). Each value must be {\"exit\":\"E1\",\"blocked\":false} with the actual exit and a JSON boolean."
+  }
+]

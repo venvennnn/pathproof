@@ -1,0 +1,6 @@
+{
+  "latency_ms": 9683.095706999666,
+  "pixel_sha256": "aca57ee264d622d537fb50d8ea73a783059ac8d9e3e309001246a5bd999d9dfb",
+  "prompt": "Find the reachable entrances from S using the photographed kiosk. The handwritten notice is newer than the printed map. Apply the notice when deciding which corridor to use. Return JSON only with \"verdict\" (E1, E2, Both, or Neither) and \"route\" (ordered node IDs from S to one qualifying entrance, or [] if Neither).",
+  "raw_response": "```json\n{\n  \"verdict\": \"Both\",\n  \"route\": [\"S\", \"R2\", \"J2\", \"E2\"]\n}\n```"
+}

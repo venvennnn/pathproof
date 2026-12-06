@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import os
 import shutil
+from functools import lru_cache
 from pathlib import Path
 from typing import Dict, List, Optional, Tuple
 
@@ -63,8 +64,14 @@ def _ocr_read_label(
     crop = ImageOps.autocontrast(crop)
     crop = crop.resize((crop.width * 2, crop.height * 2), Image.Resampling.BICUBIC)
     crop = ImageOps.expand(crop, border=16, fill=255)
+    return _ocr_label_pixels(crop.size, crop.tobytes())
+
+
+@lru_cache(maxsize=512)
+def _ocr_label_pixels(size: Tuple[int, int], pixels: bytes) -> str:
+    """Reuse OCR only for identical preprocessed pixels across linked variants."""
     raw = pytesseract.image_to_string(
-        crop,
+        Image.frombytes("L", size, pixels),
         config="--psm 7 -c tessedit_char_whitelist=0123456789JCES",
     )
     return "".join(ch for ch in raw.strip() if ch.isalnum())

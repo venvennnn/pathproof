@@ -1,0 +1,59 @@
+{
+  "suites": [
+    {
+      "seed": 42391,
+      "suite_id": "hard_suite_0000",
+      "tasks": {
+        "baseline": "hard_suite_0000_baseline",
+        "flip": "hard_suite_0000_flip",
+        "none_reachable": "hard_suite_0000_none_reachable",
+        "restyle": "hard_suite_0000_restyle",
+        "rotation": "hard_suite_0000_rotation"
+      }
+    },
+    {
+      "seed": 59641,
+      "suite_id": "hard_suite_0001",
+      "tasks": {
+        "baseline": "hard_suite_0001_baseline",
+        "flip": "hard_suite_0001_flip",
+        "none_reachable": "hard_suite_0001_none_reachable",
+        "restyle": "hard_suite_0001_restyle",
+        "rotation": "hard_suite_0001_rotation"
+      }
+    },
+    {
+      "seed": 76891,
+      "suite_id": "hard_suite_0002",
+      "tasks": {
+        "baseline": "hard_suite_0002_baseline",
+        "flip": "hard_suite_0002_flip",
+        "none_reachable": "hard_suite_0002_none_reachable",
+        "restyle": "hard_suite_0002_restyle",
+        "rotation": "hard_suite_0002_rotation"
+      }
+    },
+    {
+      "seed": 94141,
+      "suite_id": "hard_suite_0003",
+      "tasks": {
+        "baseline": "hard_suite_0003_baseline",
+        "flip": "hard_suite_0003_flip",
+        "none_reachable": "hard_suite_0003_none_reachable",
+        "restyle": "hard_suite_0003_restyle",
+        "rotation": "hard_suite_0003_rotation"
+      }
+    },
+    {
+      "seed": 111391,
+      "suite_id": "hard_suite_0004",
+      "tasks": {
+        "baseline": "hard_suite_0004_baseline",
+        "flip": "hard_suite_0004_flip",
+        "none_reachable": "hard_suite_0004_none_reachable",
+        "restyle": "hard_suite_0004_restyle",
+        "rotation": "hard_suite_0004_rotation"
+      }
+    }
+  ]
+}

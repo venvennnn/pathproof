@@ -1,0 +1,208 @@
+{
+  "models": {
+    "gemini-3.8-flash": {
+      "barrier_location_missing_count": 0,
+      "blocking_barrier_accuracy": {
+        "denominator": 25,
+        "numerator": 25,
+        "value": 1.0
+      },
+      "blocking_barrier_type_accuracy": {
+        "denominator": 25,
+        "numerator": 25,
+        "value": 1.0
+      },
+      "false_reachability_rate": {
+        "denominator": 5,
+        "numerator": 0,
+        "value": 0.0
+      },
+      "flip_variant_pass_given_baseline_pass": {
+        "denominator": 5,
+        "numerator": 5,
+        "value": 1.0
+      },
+      "gauge_rr": null,
+      "model_name": "gemini-3.8-flash",
+      "raw_verdict_accuracy": {
+        "denominator": 25,
+        "numerator": 25,
+        "value": 1.0
+      },
+      "right_answer_wrong_route_rate": {
+        "denominator": 25,
+        "numerator": 0,
+        "value": 0.0
+      },
+      "rotation_variant_pass_given_baseline_pass": {
+        "denominator": 5,
+        "numerator": 5,
+        "value": 1.0
+      },
+      "route_format_violation_rate": {
+        "denominator": 25,
+        "numerator": 0,
+        "value": 0.0
+      },
+      "route_lenient_accuracy": {
+        "denominator": 25,
+        "numerator": 25,
+        "value": 1.0
+      },
+      "route_strict_accuracy": {
+        "denominator": 25,
+        "numerator": 25,
+        "value": 1.0
+      },
+      "route_walk_lenient_accuracy": {
+        "denominator": 25,
+        "numerator": 25,
+        "value": 1.0
+      },
+      "route_walk_strict_accuracy": {
+        "denominator": 25,
+        "numerator": 25,
+        "value": 1.0
+      },
+      "strict_suite_pass_rate": {
+        "denominator": 5,
+        "numerator": 5,
+        "value": 1.0
+      },
+      "style_rotation_variant_pass_given_baseline_pass": {
+        "denominator": 5,
+        "numerator": 5,
+        "value": 1.0
+      },
+      "style_variant_pass_given_baseline_pass": {
+        "denominator": 5,
+        "numerator": 5,
+        "value": 1.0
+      },
+      "total_suites": 5,
+      "total_tasks": 25,
+      "unparseable_rate": {
+        "denominator": 25,
+        "numerator": 0,
+        "value": 0.0
+      },
+      "verdict_flip_rate": {
+        "denominator": 5,
+        "numerator": 5,
+        "value": 1.0
+      },
+      "verdict_rotation_invariance": {
+        "denominator": 5,
+        "numerator": 5,
+        "value": 1.0
+      },
+      "verdict_style_invariance": {
+        "denominator": 5,
+        "numerator": 5,
+        "value": 1.0
+      }
+    },
+    "gpt-6.2-sol": {
+      "barrier_location_missing_count": 0,
+      "blocking_barrier_accuracy": {
+        "denominator": 25,
+        "numerator": 25,
+        "value": 1.0
+      },
+      "blocking_barrier_type_accuracy": {
+        "denominator": 25,
+        "numerator": 25,
+        "value": 1.0
+      },
+      "false_reachability_rate": {
+        "denominator": 5,
+        "numerator": 0,
+        "value": 0.0
+      },
+      "flip_variant_pass_given_baseline_pass": {
+        "denominator": 3,
+        "numerator": 1,
+        "value": 0.3333
+      },
+      "gauge_rr": null,
+      "model_name": "gpt-6.2-sol",
+      "raw_verdict_accuracy": {
+        "denominator": 25,
+        "numerator": 25,
+        "value": 1.0
+      },
+      "right_answer_wrong_route_rate": {
+        "denominator": 25,
+        "numerator": 0,
+        "value": 0.0
+      },
+      "rotation_variant_pass_given_baseline_pass": {
+        "denominator": 3,
+        "numerator": 3,
+        "value": 1.0
+      },
+      "route_format_violation_rate": {
+        "denominator": 25,
+        "numerator": 9,
+        "value": 0.36
+      },
+      "route_lenient_accuracy": {
+        "denominator": 25,
+        "numerator": 16,
+        "value": 0.64
+      },
+      "route_strict_accuracy": {
+        "denominator": 25,
+        "numerator": 16,
+        "value": 0.64
+      },
+      "route_walk_lenient_accuracy": {
+        "denominator": 25,
+        "numerator": 25,
+        "value": 1.0
+      },
+      "route_walk_strict_accuracy": {
+        "denominator": 25,
+        "numerator": 25,
+        "value": 1.0
+      },
+      "strict_suite_pass_rate": {
+        "denominator": 5,
+        "numerator": 1,
+        "value": 0.2
+      },
+      "style_rotation_variant_pass_given_baseline_pass": {
+        "denominator": 3,
+        "numerator": 3,
+        "value": 1.0
+      },
+      "style_variant_pass_given_baseline_pass": {
+        "denominator": 3,
+        "numerator": 3,
+        "value": 1.0
+      },
+      "total_suites": 5,
+      "total_tasks": 25,
+      "unparseable_rate": {
+        "denominator": 25,
+        "numerator": 0,
+        "value": 0.0
+      },
+      "verdict_flip_rate": {
+        "denominator": 5,
+        "numerator": 5,
+        "value": 1.0
+      },
+      "verdict_rotation_invariance": {
+        "denominator": 5,
+        "numerator": 5,
+        "value": 1.0
+      },
+      "verdict_style_invariance": {
+        "denominator": 5,
+        "numerator": 5,
+        "value": 1.0
+      }
+    }
+  }
+}

@@ -1,0 +1,326 @@
+{
+  "files": [
+    {
+      "path": "ground_truth.json",
+      "pixel_sha256": null,
+      "sha256": "df2caeed1bbb4ffb44b7e253521bccab584457f6fbadd958ce57cdbf09001293",
+      "size_bytes": 11679
+    },
+    {
+      "path": "images/hard_suite_0000_baseline.png",
+      "pixel_sha256": "fe17fbe38603c183184be4bf91425490057e3ab2524d75c88601accf572ae52b",
+      "sha256": "70538a3fce415804530b436a42bc98acebfb8e0a4cacab53e4f2a0e9be1f7066",
+      "size_bytes": 39168
+    },
+    {
+      "path": "images/hard_suite_0000_flip.png",
+      "pixel_sha256": "ecde69df34857aa9c9ffaa8730f7aba7c2e98b7776c925b715c90a7616c182f8",
+      "sha256": "e2a92bf50d06c2c0ed0a7e8cf1c87ff9285e997b792852c380688e5ae3cbf297",
+      "size_bytes": 38796
+    },
+    {
+      "path": "images/hard_suite_0000_none_reachable.png",
+      "pixel_sha256": "956a9601a84985c3718e073e8693c3825f25d1359e11a18e460a86b8b0d388b9",
+      "sha256": "ecf7d9500ce864b97f3b60b08d1bd425ee8c50f90bc9b8c0ef3720ac36f6373c",
+      "size_bytes": 39637
+    },
+    {
+      "path": "images/hard_suite_0000_restyle.png",
+      "pixel_sha256": "ffe2ec9640e3823a021c0da9411835a017f56c4c5f823245cc7b533ffbdf9300",
+      "sha256": "e868b7071294b17be6385bf31ca48ffc912eef66b88c9e6afcbdd474eb08134b",
+      "size_bytes": 58984
+    },
+    {
+      "path": "images/hard_suite_0000_rotation.png",
+      "pixel_sha256": "40893158e4872f09c063c8031f586ae102e73d467674a55253207f3f3ef54f8d",
+      "sha256": "6bd4ccdec66c7067c5fafe7e2fd4592a88e3e436b4e1c98924973d208f96762e",
+      "size_bytes": 40998
+    },
+    {
+      "path": "images/hard_suite_0001_baseline.png",
+      "pixel_sha256": "914d00b6c8b83686fb7256d7e4239663a0549784c610b0abb4fdfa381f15cd51",
+      "sha256": "1787a5ce75577e4c49d4b45853499b3309057466faf0d0b8c8d26782e8ee910c",
+      "size_bytes": 38399
+    },
+    {
+      "path": "images/hard_suite_0001_flip.png",
+      "pixel_sha256": "56c49d84a433f38a03f0ed11db3f1e432fb6604f676db5eb5c0bb2dfe15c72b2",
+      "sha256": "c13bfcbdd85e5f87d51d5ece217b3a2098e86c3f526be87f7e5944b3a371ccc8",
+      "size_bytes": 38316
+    },
+    {
+      "path": "images/hard_suite_0001_none_reachable.png",
+      "pixel_sha256": "b8b9d64e3592fbe40794c96d6384067937e43466e321e894c44625d515dc561c",
+      "sha256": "c626e24b67ce38f061f4252a161c0735d7be43effbdc195926032346c044e1ac",
+      "size_bytes": 39325
+    },
+    {
+      "path": "images/hard_suite_0001_restyle.png",
+      "pixel_sha256": "2bddcc4bc23b7ca34a68a7ee5d4c4c74ed9252ff9d4279a6d7eeaa679807d48e",
+      "sha256": "fc1de8d391e98c71896cbd980ac1c7d87daae796178deb4795acd52cd74a583b",
+      "size_bytes": 56683
+    },
+    {
+      "path": "images/hard_suite_0001_rotation.png",
+      "pixel_sha256": "5e310be191a4041cdba6494182246920bd1756f0cbcaec7ac18d5af5b574b190",
+      "sha256": "223243db1c97d1dd117466e95d4745df17331a430854a66fb55b3c7ca0e7de2f",
+      "size_bytes": 40267
+    },
+    {
+      "path": "images/hard_suite_0002_baseline.png",
+      "pixel_sha256": "0612abef05b87dd9619b847cda3f4ba078e35334f794546871750b2cfa35eb01",
+      "sha256": "a79d18ce0dbe9c931abdd6aafb213202c0c21c14a1fa584c7c530a811c3210cc",
+      "size_bytes": 40209
+    },
+    {
+      "path": "images/hard_suite_0002_flip.png",
+      "pixel_sha256": "e12f98cd53db98374e63f406d11658ee7830f2f079d93563fee2453004893d79",
+      "sha256": "5b679f57b1225769a732cfd479b30f080e57ef54e5da8d9a8602304b1cd9cd9a",
+      "size_bytes": 39602
+    },
+    {
+      "path": "images/hard_suite_0002_none_reachable.png",
+      "pixel_sha256": "db4ae443f0bf4d863c8486a09f6964097643afbb73465a55b3530e9e3a6a1fe0",
+      "sha256": "72efdb1c40844535d669a2aa1bd712fe3d5b82b87c97537c09c3531f53321bbe",
+      "size_bytes": 40683
+    },
+    {
+      "path": "images/hard_suite_0002_restyle.png",
+      "pixel_sha256": "803bcff0a193089d962c0529680cc0d8ee2d8abfa902d4705c4fc33b9c66a2c2",
+      "sha256": "c4dc3e9633fa175d45ff833a25e9b356ac7b74a0fb096f120a97a8e08c0fa891",
+      "size_bytes": 60182
+    },
+    {
+      "path": "images/hard_suite_0002_rotation.png",
+      "pixel_sha256": "1621f6083d4548629fd1142cf41902451df92d80ac462c9dfec45966cedcd2db",
+      "sha256": "02514fa1480ac2a0edf989d91fcda4cd7843b070bc17e040ded048e7edaa86e1",
+      "size_bytes": 42058
+    },
+    {
+      "path": "images/hard_suite_0003_baseline.png",
+      "pixel_sha256": "f2abcdc189f4a391332911890b7b331699bba876f34f38892ccbeae88eb0e4a2",
+      "sha256": "3922f610e541d433b52d13493ca0b37a0ce4c94883d379cbf14e6d0ae2b1c235",
+      "size_bytes": 39916
+    },
+    {
+      "path": "images/hard_suite_0003_flip.png",
+      "pixel_sha256": "d72d5cdb4a9a138164d8b14bdc8fc47ac6b8909f56a08415470cc75c4ac646a2",
+      "sha256": "7ff4b9af234aad481effb49470cc7bdc11e5d73f38380bb3e2212077a7af518c",
+      "size_bytes": 39147
+    },
+    {
+      "path": "images/hard_suite_0003_none_reachable.png",
+      "pixel_sha256": "805a929f28e1eded831fd6fb9a1bfe25b2d7127167381460fe12edf18497dea1",
+      "sha256": "be2641f528e891008a25de79f58a9ecf11d9b662b0f43648608a8916a10905ae",
+      "size_bytes": 40377
+    },
+    {
+      "path": "images/hard_suite_0003_restyle.png",
+      "pixel_sha256": "ee47fe422bd1bbd8123902bc63d2c5c2f83f8e4a292627df43515d146cfe3d60",
+      "sha256": "e79b3de4ad0e2e9e1df832a74a28e34d98cf129d1e7d1d85f85e7f3f5177be19",
+      "size_bytes": 58889
+    },
+    {
+      "path": "images/hard_suite_0003_rotation.png",
+      "pixel_sha256": "4198c71d8f7ea4132e429ed6041e5534e70391e182c846251267b46db0b1c351",
+      "sha256": "ee7564a172b00921a0551de98287188ef7479ca1c6970bf8e5f2b7c819b188aa",
+      "size_bytes": 41706
+    },
+    {
+      "path": "images/hard_suite_0004_baseline.png",
+      "pixel_sha256": "bfc3ce42fa81c90468090b2c98265649faffc58ff14d9ff7dd0b6d28da069dc7",
+      "sha256": "c2092948a012b1489910e0ca50a914de01e952d5d1374f8bec620d65ba8828a0",
+      "size_bytes": 39970
+    },
+    {
+      "path": "images/hard_suite_0004_flip.png",
+      "pixel_sha256": "115cf5710786f474518ea4d389a80d4b8ad9fe3c9a70a66335381523a57f3c62",
+      "sha256": "8bad3b4de04500cea81351b95f297f02b5bd80522434b048d19d5e87798c1661",
+      "size_bytes": 39502
+    },
+    {
+      "path": "images/hard_suite_0004_none_reachable.png",
+      "pixel_sha256": "1a0b3b0d8096d82a27f2930ee4a745db637d46d704f9504923fa6b1dd23c3efc",
+      "sha256": "0f4042368e57758f4b5dec91831a050ac949c82a19463d02396bf605df161ca7",
+      "size_bytes": 40478
+    },
+    {
+      "path": "images/hard_suite_0004_restyle.png",
+      "pixel_sha256": "a6d903b26b4d4575685cef0c0ec7e1874d25ca7816bad57494aa7755d12940c1",
+      "sha256": "5270a1df2dfca82d0acd08cdb8b5a627eb700e849f1c14d8ff6d44155eecdde4",
+      "size_bytes": 58695
+    },
+    {
+      "path": "images/hard_suite_0004_rotation.png",
+      "pixel_sha256": "60dd3df3e8c154f446e6d72d0cff525d38dfee63cc9bd0249f70a11b241ed1ab",
+      "sha256": "8d6f3d855d9085e02ed8d64684922c9581e2585e9f910bab18cddb3efdba2441",
+      "size_bytes": 41805
+    },
+    {
+      "path": "rejection_log.json",
+      "pixel_sha256": null,
+      "sha256": "ee5f9f06b21b600c4878c8858010f430b69b98c6b8dc1e3608149006f5b42908",
+      "size_bytes": 45
+    },
+    {
+      "path": "suites.json",
+      "pixel_sha256": null,
+      "sha256": "5f7b2982ac44acf196b35864a66cd59a57b0910d44588bc961642af2e570a9fb",
+      "size_bytes": 1706
+    },
+    {
+      "path": "tasks/hard_suite_0000_baseline.json",
+      "pixel_sha256": null,
+      "sha256": "23dd7c862a0f7c957a22aba1346303e9579a03bb33a1fecc4fa78f60425fb7be",
+      "size_bytes": 134338
+    },
+    {
+      "path": "tasks/hard_suite_0000_flip.json",
+      "pixel_sha256": null,
+      "sha256": "b7451ca940139de3db1da1665f0696eea9f8e57f8b527e4ba64219e756586b63",
+      "size_bytes": 134345
+    },
+    {
+      "path": "tasks/hard_suite_0000_none_reachable.json",
+      "pixel_sha256": null,
+      "sha256": "d62354873d70237e880f295bc04218722eb4c809faa2649e1092ddd005a068f5",
+      "size_bytes": 134408
+    },
+    {
+      "path": "tasks/hard_suite_0000_restyle.json",
+      "pixel_sha256": null,
+      "sha256": "16928ad5bc348d9409a9e936c9ab5fe8dc5542926bf75630d0f41b1e1b76f66b",
+      "size_bytes": 134357
+    },
+    {
+      "path": "tasks/hard_suite_0000_rotation.json",
+      "pixel_sha256": null,
+      "sha256": "c6b770852e6f24dfe0829eab20df49159610f8dadbdeffc00e4836313685c24e",
+      "size_bytes": 134340
+    },
+    {
+      "path": "tasks/hard_suite_0001_baseline.json",
+      "pixel_sha256": null,
+      "sha256": "c35fd87b2f9b9c2b5e18973cf2b668e43965716366acff390e90b30f0edbe3a0",
+      "size_bytes": 133868
+    },
+    {
+      "path": "tasks/hard_suite_0001_flip.json",
+      "pixel_sha256": null,
+      "sha256": "0f4203bf6e5b0934d8636e68a29a0bb44df67b3a9c70651a91d2fd0d202ba8db",
+      "size_bytes": 133831
+    },
+    {
+      "path": "tasks/hard_suite_0001_none_reachable.json",
+      "pixel_sha256": null,
+      "sha256": "c81cbe203a92ed43da69f3e4e2812d83f39fd8fbc99b8ce8420a9cefc718fc2d",
+      "size_bytes": 134249
+    },
+    {
+      "path": "tasks/hard_suite_0001_restyle.json",
+      "pixel_sha256": null,
+      "sha256": "63ab97e475faa118594e5b420532b96e31bdcc344757ab651583bc055727289d",
+      "size_bytes": 133888
+    },
+    {
+      "path": "tasks/hard_suite_0001_rotation.json",
+      "pixel_sha256": null,
+      "sha256": "08c548e60dc970124d52e4dd5a07d3fec81eb7ec26fd99a655e8763f4e5af48c",
+      "size_bytes": 133870
+    },
+    {
+      "path": "tasks/hard_suite_0002_baseline.json",
+      "pixel_sha256": null,
+      "sha256": "6cc44d604c2d392ca2eb25ef10eafe34c1c541539ee3bd38e8ef521bd7a8cda4",
+      "size_bytes": 135404
+    },
+    {
+      "path": "tasks/hard_suite_0002_flip.json",
+      "pixel_sha256": null,
+      "sha256": "378f8acb1862c1e612476fc5d560604a4e77a1b045381d7dc21474550c4254f6",
+      "size_bytes": 135402
+    },
+    {
+      "path": "tasks/hard_suite_0002_none_reachable.json",
+      "pixel_sha256": null,
+      "sha256": "7b7680ca19d53c145a94514bddea6dc17830460cffae34c3b8aadc0c7d1cf981",
+      "size_bytes": 135487
+    },
+    {
+      "path": "tasks/hard_suite_0002_restyle.json",
+      "pixel_sha256": null,
+      "sha256": "901a13ff7be43b275b33229125e945806df9998ce42dbf6ecf91bb77b3596968",
+      "size_bytes": 135415
+    },
+    {
+      "path": "tasks/hard_suite_0002_rotation.json",
+      "pixel_sha256": null,
+      "sha256": "155c48169dba813d47c35f6d873355a692a130b08269f0c9d2394f70e3ea4d6a",
+      "size_bytes": 135406
+    },
+    {
+      "path": "tasks/hard_suite_0003_baseline.json",
+      "pixel_sha256": null,
+      "sha256": "a10bc51ab7bb0ef4ab32234ba083271931da7714ea85ed4cdf9a42495a39e945",
+      "size_bytes": 134458
+    },
+    {
+      "path": "tasks/hard_suite_0003_flip.json",
+      "pixel_sha256": null,
+      "sha256": "185f4a3035baa23278e9f17104123a5613505b69aba35850b89b9ea42dbb83b9",
+      "size_bytes": 134141
+    },
+    {
+      "path": "tasks/hard_suite_0003_none_reachable.json",
+      "pixel_sha256": null,
+      "sha256": "e501863e022d189a57cdab377090a2eab95cad1fe2fa6d0c39c89f01bc77ca7c",
+      "size_bytes": 134565
+    },
+    {
+      "path": "tasks/hard_suite_0003_restyle.json",
+      "pixel_sha256": null,
+      "sha256": "7d23525f74a5b12cf3490bc018f6765f252c960cafabe7b8176ca1ba2f184e47",
+      "size_bytes": 134472
+    },
+    {
+      "path": "tasks/hard_suite_0003_rotation.json",
+      "pixel_sha256": null,
+      "sha256": "0de8afb4a14b6f9702f1da4d46ab8f5ed9fa60f7681e0fb65b76a851253a2465",
+      "size_bytes": 134460
+    },
+    {
+      "path": "tasks/hard_suite_0004_baseline.json",
+      "pixel_sha256": null,
+      "sha256": "c6218949494217b543c873cef6d7dcff5f55b8aa10eae7db70696775ff746348",
+      "size_bytes": 135330
+    },
+    {
+      "path": "tasks/hard_suite_0004_flip.json",
+      "pixel_sha256": null,
+      "sha256": "0766fd2ef888044e9823b805cc2cfffb35c111e2d1a53bd056700134a6b57fe7",
+      "size_bytes": 134979
+    },
+    {
+      "path": "tasks/hard_suite_0004_none_reachable.json",
+      "pixel_sha256": null,
+      "sha256": "356fe0413f5cea1087577226743220b8d245b54571a93891f4f4c14c3232fd83",
+      "size_bytes": 135424
+    },
+    {
+      "path": "tasks/hard_suite_0004_restyle.json",
+      "pixel_sha256": null,
+      "sha256": "c067fb7894735ae3b7cbd2b37ddf1a4171d34ec3daa97f87074976f511cec7d1",
+      "size_bytes": 135347
+    },
+    {
+      "path": "tasks/hard_suite_0004_rotation.json",
+      "pixel_sha256": null,
+      "sha256": "2162294b7c954e666e371884c139bc743b3d264cf8e817bbf67a42bf31a2c9ba",
+      "size_bytes": 135332
+    }
+  ],
+  "git_commit": "6b7a9fc",
+  "num_suites": 5,
+  "seed": 42,
+  "tier": "hard"
+}

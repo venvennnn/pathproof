@@ -1,0 +1,7994 @@
+{
+  "graph": {
+    "cells": [
+      {
+        "cell_type": "wall",
+        "col": 0,
+        "node_id": null,
+        "role": "wall",
+        "row": 0
+      },
+      {
+        "cell_type": "wall",
+        "col": 1,
+        "node_id": null,
+        "role": "wall",
+        "row": 0
+      },
+      {
+        "cell_type": "wall",
+        "col": 2,
+        "node_id": null,
+        "role": "wall",
+        "row": 0
+      },
+      {
+        "cell_type": "wall",
+        "col": 3,
+        "node_id": null,
+        "role": "wall",
+        "row": 0
+      },
+      {
+        "cell_type": "wall",
+        "col": 4,
+        "node_id": null,
+        "role": "wall",
+        "row": 0
+      },
+      {
+        "cell_type": "wall",
+        "col": 5,
+        "node_id": null,
+        "role": "wall",
+        "row": 0
+      },
+      {
+        "cell_type": "wall",
+        "col": 6,
+        "node_id": null,
+        "role": "wall",
+        "row": 0
+      },
+      {
+        "cell_type": "wall",
+        "col": 7,
+        "node_id": null,
+        "role": "wall",
+        "row": 0
+      },
+      {
+        "cell_type": "wall",
+        "col": 8,
+        "node_id": null,
+        "role": "wall",
+        "row": 0
+      },
+      {
+        "cell_type": "wall",
+        "col": 9,
+        "node_id": null,
+        "role": "wall",
+        "row": 0
+      },
+      {
+        "cell_type": "wall",
+        "col": 10,
+        "node_id": null,
+        "role": "wall",
+        "row": 0
+      },
+      {
+        "cell_type": "wall",
+        "col": 11,
+        "node_id": null,
+        "role": "wall",
+        "row": 0
+      },
+      {
+        "cell_type": "wall",
+        "col": 12,
+        "node_id": null,
+        "role": "wall",
+        "row": 0
+      },
+      {
+        "cell_type": "wall",
+        "col": 13,
+        "node_id": null,
+        "role": "wall",
+        "row": 0
+      },
+      {
+        "cell_type": "wall",
+        "col": 14,
+        "node_id": null,
+        "role": "wall",
+        "row": 0
+      },
+      {
+        "cell_type": "wall",
+        "col": 15,
+        "node_id": null,
+        "role": "wall",
+        "row": 0
+      },
+      {
+        "cell_type": "wall",
+        "col": 16,
+        "node_id": null,
+        "role": "wall",
+        "row": 0
+      },
+      {
+        "cell_type": "wall",
+        "col": 0,
+        "node_id": null,
+        "role": "wall",
+        "row": 1
+      },
+      {
+        "cell_type": "wall",
+        "col": 1,
+        "node_id": null,
+        "role": "wall",
+        "row": 1
+      },
+      {
+        "cell_type": "wall",
+        "col": 2,
+        "node_id": null,
+        "role": "wall",
+        "row": 1
+      },
+      {
+        "cell_type": "wall",
+        "col": 3,
+        "node_id": null,
+        "role": "wall",
+        "row": 1
+      },
+      {
+        "cell_type": "wall",
+        "col": 4,
+        "node_id": null,
+        "role": "wall",
+        "row": 1
+      },
+      {
+        "cell_type": "wall",
+        "col": 5,
+        "node_id": null,
+        "role": "wall",
+        "row": 1
+      },
+      {
+        "cell_type": "wall",
+        "col": 6,
+        "node_id": null,
+        "role": "wall",
+        "row": 1
+      },
+      {
+        "cell_type": "wall",
+        "col": 7,
+        "node_id": null,
+        "role": "wall",
+        "row": 1
+      },
+      {
+        "cell_type": "wall",
+        "col": 8,
+        "node_id": null,
+        "role": "wall",
+        "row": 1
+      },
+      {
+        "cell_type": "wall",
+        "col": 9,
+        "node_id": null,
+        "role": "wall",
+        "row": 1
+      },
+      {
+        "cell_type": "wall",
+        "col": 10,
+        "node_id": null,
+        "role": "wall",
+        "row": 1
+      },
+      {
+        "cell_type": "wall",
+        "col": 11,
+        "node_id": null,
+        "role": "wall",
+        "row": 1
+      },
+      {
+        "cell_type": "wall",
+        "col": 12,
+        "node_id": null,
+        "role": "wall",
+        "row": 1
+      },
+      {
+        "cell_type": "wall",
+        "col": 13,
+        "node_id": null,
+        "role": "wall",
+        "row": 1
+      },
+      {
+        "cell_type": "wall",
+        "col": 14,
+        "node_id": null,
+        "role": "wall",
+        "row": 1
+      },
+      {
+        "cell_type": "wall",
+        "col": 15,
+        "node_id": null,
+        "role": "wall",
+        "row": 1
+      },
+      {
+        "cell_type": "wall",
+        "col": 16,
+        "node_id": null,
+        "role": "wall",
+        "row": 1
+      },
+      {
+        "cell_type": "wall",
+        "col": 0,
+        "node_id": null,
+        "role": "wall",
+        "row": 2
+      },
+      {
+        "cell_type": "wall",
+        "col": 1,
+        "node_id": null,
+        "role": "wall",
+        "row": 2
+      },
+      {
+        "cell_type": "wall",
+        "col": 2,
+        "node_id": null,
+        "role": "wall",
+        "row": 2
+      },
+      {
+        "cell_type": "wall",
+        "col": 3,
+        "node_id": null,
+        "role": "wall",
+        "row": 2
+      },
+      {
+        "cell_type": "wall",
+        "col": 4,
+        "node_id": null,
+        "role": "wall",
+        "row": 2
+      },
+      {
+        "cell_type": "wall",
+        "col": 5,
+        "node_id": null,
+        "role": "wall",
+        "row": 2
+      },
+      {
+        "cell_type": "wall",
+        "col": 6,
+        "node_id": null,
+        "role": "wall",
+        "row": 2
+      },
+      {
+        "cell_type": "wall",
+        "col": 7,
+        "node_id": null,
+        "role": "wall",
+        "row": 2
+      },
+      {
+        "cell_type": "wall",
+        "col": 8,
+        "node_id": null,
+        "role": "wall",
+        "row": 2
+      },
+      {
+        "cell_type": "wall",
+        "col": 9,
+        "node_id": null,
+        "role": "wall",
+        "row": 2
+      },
+      {
+        "cell_type": "wall",
+        "col": 10,
+        "node_id": null,
+        "role": "wall",
+        "row": 2
+      },
+      {
+        "cell_type": "entrance",
+        "col": 11,
+        "node_id": "E1",
+        "role": "entrance",
+        "row": 2
+      },
+      {
+        "cell_type": "corridor",
+        "col": 12,
+        "node_id": "C1",
+        "role": "corridor",
+        "row": 2
+      },
+      {
+        "cell_type": "corridor",
+        "col": 13,
+        "node_id": null,
+        "role": "corridor",
+        "row": 2
+      },
+      {
+        "cell_type": "corridor",
+        "col": 14,
+        "node_id": "J1",
+        "role": "junction",
+        "row": 2
+      },
+      {
+        "cell_type": "wall",
+        "col": 15,
+        "node_id": null,
+        "role": "wall",
+        "row": 2
+      },
+      {
+        "cell_type": "wall",
+        "col": 16,
+        "node_id": null,
+        "role": "wall",
+        "row": 2
+      },
+      {
+        "cell_type": "wall",
+        "col": 0,
+        "node_id": null,
+        "role": "wall",
+        "row": 3
+      },
+      {
+        "cell_type": "wall",
+        "col": 1,
+        "node_id": null,
+        "role": "wall",
+        "row": 3
+      },
+      {
+        "cell_type": "wall",
+        "col": 2,
+        "node_id": null,
+        "role": "wall",
+        "row": 3
+      },
+      {
+        "cell_type": "wall",
+        "col": 3,
+        "node_id": null,
+        "role": "wall",
+        "row": 3
+      },
+      {
+        "cell_type": "wall",
+        "col": 4,
+        "node_id": null,
+        "role": "wall",
+        "row": 3
+      },
+      {
+        "cell_type": "wall",
+        "col": 5,
+        "node_id": null,
+        "role": "wall",
+        "row": 3
+      },
+      {
+        "cell_type": "wall",
+        "col": 6,
+        "node_id": null,
+        "role": "wall",
+        "row": 3
+      },
+      {
+        "cell_type": "wall",
+        "col": 7,
+        "node_id": null,
+        "role": "wall",
+        "row": 3
+      },
+      {
+        "cell_type": "wall",
+        "col": 8,
+        "node_id": null,
+        "role": "wall",
+        "row": 3
+      },
+      {
+        "cell_type": "wall",
+        "col": 9,
+        "node_id": null,
+        "role": "wall",
+        "row": 3
+      },
+      {
+        "cell_type": "wall",
+        "col": 10,
+        "node_id": null,
+        "role": "wall",
+        "row": 3
+      },
+      {
+        "cell_type": "wall",
+        "col": 11,
+        "node_id": null,
+        "role": "wall",
+        "row": 3
+      },
+      {
+        "cell_type": "wall",
+        "col": 12,
+        "node_id": null,
+        "role": "wall",
+        "row": 3
+      },
+      {
+        "cell_type": "wall",
+        "col": 13,
+        "node_id": null,
+        "role": "wall",
+        "row": 3
+      },
+      {
+        "cell_type": "corridor",
+        "col": 14,
+        "node_id": "C2",
+        "role": "corridor",
+        "row": 3
+      },
+      {
+        "cell_type": "wall",
+        "col": 15,
+        "node_id": null,
+        "role": "wall",
+        "row": 3
+      },
+      {
+        "cell_type": "wall",
+        "col": 16,
+        "node_id": null,
+        "role": "wall",
+        "row": 3
+      },
+      {
+        "cell_type": "wall",
+        "col": 0,
+        "node_id": null,
+        "role": "wall",
+        "row": 4
+      },
+      {
+        "cell_type": "wall",
+        "col": 1,
+        "node_id": null,
+        "role": "wall",
+        "row": 4
+      },
+      {
+        "cell_type": "wall",
+        "col": 2,
+        "node_id": null,
+        "role": "wall",
+        "row": 4
+      },
+      {
+        "cell_type": "wall",
+        "col": 3,
+        "node_id": null,
+        "role": "wall",
+        "row": 4
+      },
+      {
+        "cell_type": "wall",
+        "col": 4,
+        "node_id": null,
+        "role": "wall",
+        "row": 4
+      },
+      {
+        "cell_type": "wall",
+        "col": 5,
+        "node_id": null,
+        "role": "wall",
+        "row": 4
+      },
+      {
+        "cell_type": "wall",
+        "col": 6,
+        "node_id": null,
+        "role": "wall",
+        "row": 4
+      },
+      {
+        "cell_type": "wall",
+        "col": 7,
+        "node_id": null,
+        "role": "wall",
+        "row": 4
+      },
+      {
+        "cell_type": "wall",
+        "col": 8,
+        "node_id": null,
+        "role": "wall",
+        "row": 4
+      },
+      {
+        "cell_type": "wall",
+        "col": 9,
+        "node_id": null,
+        "role": "wall",
+        "row": 4
+      },
+      {
+        "cell_type": "wall",
+        "col": 10,
+        "node_id": null,
+        "role": "wall",
+        "row": 4
+      },
+      {
+        "cell_type": "wall",
+        "col": 11,
+        "node_id": null,
+        "role": "wall",
+        "row": 4
+      },
+      {
+        "cell_type": "wall",
+        "col": 12,
+        "node_id": null,
+        "role": "wall",
+        "row": 4
+      },
+      {
+        "cell_type": "wall",
+        "col": 13,
+        "node_id": null,
+        "role": "wall",
+        "row": 4
+      },
+      {
+        "cell_type": "corridor",
+        "col": 14,
+        "node_id": null,
+        "role": "corridor",
+        "row": 4
+      },
+      {
+        "cell_type": "wall",
+        "col": 15,
+        "node_id": null,
+        "role": "wall",
+        "row": 4
+      },
+      {
+        "cell_type": "wall",
+        "col": 16,
+        "node_id": null,
+        "role": "wall",
+        "row": 4
+      },
+      {
+        "cell_type": "wall",
+        "col": 0,
+        "node_id": null,
+        "role": "wall",
+        "row": 5
+      },
+      {
+        "cell_type": "wall",
+        "col": 1,
+        "node_id": null,
+        "role": "wall",
+        "row": 5
+      },
+      {
+        "cell_type": "corridor",
+        "col": 2,
+        "node_id": "J2",
+        "role": "junction",
+        "row": 5
+      },
+      {
+        "cell_type": "corridor",
+        "col": 3,
+        "node_id": "C3",
+        "role": "corridor",
+        "row": 5
+      },
+      {
+        "cell_type": "corridor",
+        "col": 4,
+        "node_id": null,
+        "role": "corridor",
+        "row": 5
+      },
+      {
+        "cell_type": "corridor",
+        "col": 5,
+        "node_id": "J3",
+        "role": "junction",
+        "row": 5
+      },
+      {
+        "cell_type": "corridor",
+        "col": 6,
+        "node_id": "C5",
+        "role": "corridor",
+        "row": 5
+      },
+      {
+        "cell_type": "ramp",
+        "col": 7,
+        "node_id": null,
+        "role": "corridor",
+        "row": 5
+      },
+      {
+        "cell_type": "corridor",
+        "col": 8,
+        "node_id": "J4",
+        "role": "junction",
+        "row": 5
+      },
+      {
+        "cell_type": "corridor",
+        "col": 9,
+        "node_id": "C7",
+        "role": "corridor",
+        "row": 5
+      },
+      {
+        "cell_type": "corridor",
+        "col": 10,
+        "node_id": null,
+        "role": "corridor",
+        "row": 5
+      },
+      {
+        "cell_type": "corridor",
+        "col": 11,
+        "node_id": "J5",
+        "role": "junction",
+        "row": 5
+      },
+      {
+        "cell_type": "wall",
+        "col": 12,
+        "node_id": null,
+        "role": "wall",
+        "row": 5
+      },
+      {
+        "cell_type": "wall",
+        "col": 13,
+        "node_id": null,
+        "role": "wall",
+        "row": 5
+      },
+      {
+        "cell_type": "corridor",
+        "col": 14,
+        "node_id": "J6",
+        "role": "junction",
+        "row": 5
+      },
+      {
+        "cell_type": "wall",
+        "col": 15,
+        "node_id": null,
+        "role": "wall",
+        "row": 5
+      },
+      {
+        "cell_type": "wall",
+        "col": 16,
+        "node_id": null,
+        "role": "wall",
+        "row": 5
+      },
+      {
+        "cell_type": "wall",
+        "col": 0,
+        "node_id": null,
+        "role": "wall",
+        "row": 6
+      },
+      {
+        "cell_type": "wall",
+        "col": 1,
+        "node_id": null,
+        "role": "wall",
+        "row": 6
+      },
+      {
+        "cell_type": "corridor",
+        "col": 2,
+        "node_id": "C4",
+        "role": "corridor",
+        "row": 6
+      },
+      {
+        "cell_type": "wall",
+        "col": 3,
+        "node_id": null,
+        "role": "wall",
+        "row": 6
+      },
+      {
+        "cell_type": "wall",
+        "col": 4,
+        "node_id": null,
+        "role": "wall",
+        "row": 6
+      },
+      {
+        "cell_type": "corridor",
+        "col": 5,
+        "node_id": "C6",
+        "role": "corridor",
+        "row": 6
+      },
+      {
+        "cell_type": "wall",
+        "col": 6,
+        "node_id": null,
+        "role": "wall",
+        "row": 6
+      },
+      {
+        "cell_type": "wall",
+        "col": 7,
+        "node_id": null,
+        "role": "wall",
+        "row": 6
+      },
+      {
+        "cell_type": "wall",
+        "col": 8,
+        "node_id": null,
+        "role": "wall",
+        "row": 6
+      },
+      {
+        "cell_type": "wall",
+        "col": 9,
+        "node_id": null,
+        "role": "wall",
+        "row": 6
+      },
+      {
+        "cell_type": "wall",
+        "col": 10,
+        "node_id": null,
+        "role": "wall",
+        "row": 6
+      },
+      {
+        "cell_type": "corridor",
+        "col": 11,
+        "node_id": "C8",
+        "role": "corridor",
+        "row": 6
+      },
+      {
+        "cell_type": "wall",
+        "col": 12,
+        "node_id": null,
+        "role": "wall",
+        "row": 6
+      },
+      {
+        "cell_type": "wall",
+        "col": 13,
+        "node_id": null,
+        "role": "wall",
+        "row": 6
+      },
+      {
+        "cell_type": "corridor",
+        "col": 14,
+        "node_id": "C9",
+        "role": "corridor",
+        "row": 6
+      },
+      {
+        "cell_type": "wall",
+        "col": 15,
+        "node_id": null,
+        "role": "wall",
+        "row": 6
+      },
+      {
+        "cell_type": "wall",
+        "col": 16,
+        "node_id": null,
+        "role": "wall",
+        "row": 6
+      },
+      {
+        "cell_type": "wall",
+        "col": 0,
+        "node_id": null,
+        "role": "wall",
+        "row": 7
+      },
+      {
+        "cell_type": "wall",
+        "col": 1,
+        "node_id": null,
+        "role": "wall",
+        "row": 7
+      },
+      {
+        "cell_type": "corridor",
+        "col": 2,
+        "node_id": null,
+        "role": "corridor",
+        "row": 7
+      },
+      {
+        "cell_type": "wall",
+        "col": 3,
+        "node_id": null,
+        "role": "wall",
+        "row": 7
+      },
+      {
+        "cell_type": "wall",
+        "col": 4,
+        "node_id": null,
+        "role": "wall",
+        "row": 7
+      },
+      {
+        "cell_type": "corridor",
+        "col": 5,
+        "node_id": null,
+        "role": "corridor",
+        "row": 7
+      },
+      {
+        "cell_type": "wall",
+        "col": 6,
+        "node_id": null,
+        "role": "wall",
+        "row": 7
+      },
+      {
+        "cell_type": "wall",
+        "col": 7,
+        "node_id": null,
+        "role": "wall",
+        "row": 7
+      },
+      {
+        "cell_type": "wall",
+        "col": 8,
+        "node_id": null,
+        "role": "wall",
+        "row": 7
+      },
+      {
+        "cell_type": "wall",
+        "col": 9,
+        "node_id": null,
+        "role": "wall",
+        "row": 7
+      },
+      {
+        "cell_type": "wall",
+        "col": 10,
+        "node_id": null,
+        "role": "wall",
+        "row": 7
+      },
+      {
+        "cell_type": "corridor",
+        "col": 11,
+        "node_id": null,
+        "role": "corridor",
+        "row": 7
+      },
+      {
+        "cell_type": "wall",
+        "col": 12,
+        "node_id": null,
+        "role": "wall",
+        "row": 7
+      },
+      {
+        "cell_type": "wall",
+        "col": 13,
+        "node_id": null,
+        "role": "wall",
+        "row": 7
+      },
+      {
+        "cell_type": "corridor",
+        "col": 14,
+        "node_id": null,
+        "role": "corridor",
+        "row": 7
+      },
+      {
+        "cell_type": "wall",
+        "col": 15,
+        "node_id": null,
+        "role": "wall",
+        "row": 7
+      },
+      {
+        "cell_type": "wall",
+        "col": 16,
+        "node_id": null,
+        "role": "wall",
+        "row": 7
+      },
+      {
+        "cell_type": "wall",
+        "col": 0,
+        "node_id": null,
+        "role": "wall",
+        "row": 8
+      },
+      {
+        "cell_type": "wall",
+        "col": 1,
+        "node_id": null,
+        "role": "wall",
+        "row": 8
+      },
+      {
+        "cell_type": "start",
+        "col": 2,
+        "node_id": "S",
+        "role": "start",
+        "row": 8
+      },
+      {
+        "cell_type": "corridor",
+        "col": 3,
+        "node_id": "C10",
+        "role": "corridor",
+        "row": 8
+      },
+      {
+        "cell_type": "elevator_working",
+        "col": 4,
+        "node_id": null,
+        "role": "corridor",
+        "row": 8
+      },
+      {
+        "cell_type": "corridor",
+        "col": 5,
+        "node_id": "J7",
+        "role": "junction",
+        "row": 8
+      },
+      {
+        "cell_type": "corridor",
+        "col": 6,
+        "node_id": "C11",
+        "role": "corridor",
+        "row": 8
+      },
+      {
+        "cell_type": "ramp",
+        "col": 7,
+        "node_id": null,
+        "role": "corridor",
+        "row": 8
+      },
+      {
+        "cell_type": "corridor",
+        "col": 8,
+        "node_id": "J8",
+        "role": "junction",
+        "row": 8
+      },
+      {
+        "cell_type": "wall",
+        "col": 9,
+        "node_id": null,
+        "role": "wall",
+        "row": 8
+      },
+      {
+        "cell_type": "wall",
+        "col": 10,
+        "node_id": null,
+        "role": "wall",
+        "row": 8
+      },
+      {
+        "cell_type": "corridor",
+        "col": 11,
+        "node_id": "J9",
+        "role": "junction",
+        "row": 8
+      },
+      {
+        "cell_type": "corridor",
+        "col": 12,
+        "node_id": "C12",
+        "role": "corridor",
+        "row": 8
+      },
+      {
+        "cell_type": "narrow_door",
+        "col": 13,
+        "node_id": null,
+        "role": "obstacle",
+        "row": 8
+      },
+      {
+        "cell_type": "corridor",
+        "col": 14,
+        "node_id": "J10",
+        "role": "junction",
+        "row": 8
+      },
+      {
+        "cell_type": "wall",
+        "col": 15,
+        "node_id": null,
+        "role": "wall",
+        "row": 8
+      },
+      {
+        "cell_type": "wall",
+        "col": 16,
+        "node_id": null,
+        "role": "wall",
+        "row": 8
+      },
+      {
+        "cell_type": "wall",
+        "col": 0,
+        "node_id": null,
+        "role": "wall",
+        "row": 9
+      },
+      {
+        "cell_type": "wall",
+        "col": 1,
+        "node_id": null,
+        "role": "wall",
+        "row": 9
+      },
+      {
+        "cell_type": "wall",
+        "col": 2,
+        "node_id": null,
+        "role": "wall",
+        "row": 9
+      },
+      {
+        "cell_type": "wall",
+        "col": 3,
+        "node_id": null,
+        "role": "wall",
+        "row": 9
+      },
+      {
+        "cell_type": "wall",
+        "col": 4,
+        "node_id": null,
+        "role": "wall",
+        "row": 9
+      },
+      {
+        "cell_type": "wall",
+        "col": 5,
+        "node_id": null,
+        "role": "wall",
+        "row": 9
+      },
+      {
+        "cell_type": "wall",
+        "col": 6,
+        "node_id": null,
+        "role": "wall",
+        "row": 9
+      },
+      {
+        "cell_type": "wall",
+        "col": 7,
+        "node_id": null,
+        "role": "wall",
+        "row": 9
+      },
+      {
+        "cell_type": "wall",
+        "col": 8,
+        "node_id": null,
+        "role": "wall",
+        "row": 9
+      },
+      {
+        "cell_type": "wall",
+        "col": 9,
+        "node_id": null,
+        "role": "wall",
+        "row": 9
+      },
+      {
+        "cell_type": "wall",
+        "col": 10,
+        "node_id": null,
+        "role": "wall",
+        "row": 9
+      },
+      {
+        "cell_type": "corridor",
+        "col": 11,
+        "node_id": "C13",
+        "role": "corridor",
+        "row": 9
+      },
+      {
+        "cell_type": "wall",
+        "col": 12,
+        "node_id": null,
+        "role": "wall",
+        "row": 9
+      },
+      {
+        "cell_type": "wall",
+        "col": 13,
+        "node_id": null,
+        "role": "wall",
+        "row": 9
+      },
+      {
+        "cell_type": "wall",
+        "col": 14,
+        "node_id": null,
+        "role": "wall",
+        "row": 9
+      },
+      {
+        "cell_type": "wall",
+        "col": 15,
+        "node_id": null,
+        "role": "wall",
+        "row": 9
+      },
+      {
+        "cell_type": "wall",
+        "col": 16,
+        "node_id": null,
+        "role": "wall",
+        "row": 9
+      },
+      {
+        "cell_type": "wall",
+        "col": 0,
+        "node_id": null,
+        "role": "wall",
+        "row": 10
+      },
+      {
+        "cell_type": "wall",
+        "col": 1,
+        "node_id": null,
+        "role": "wall",
+        "row": 10
+      },
+      {
+        "cell_type": "wall",
+        "col": 2,
+        "node_id": null,
+        "role": "wall",
+        "row": 10
+      },
+      {
+        "cell_type": "wall",
+        "col": 3,
+        "node_id": null,
+        "role": "wall",
+        "row": 10
+      },
+      {
+        "cell_type": "wall",
+        "col": 4,
+        "node_id": null,
+        "role": "wall",
+        "row": 10
+      },
+      {
+        "cell_type": "wall",
+        "col": 5,
+        "node_id": null,
+        "role": "wall",
+        "row": 10
+      },
+      {
+        "cell_type": "wall",
+        "col": 6,
+        "node_id": null,
+        "role": "wall",
+        "row": 10
+      },
+      {
+        "cell_type": "wall",
+        "col": 7,
+        "node_id": null,
+        "role": "wall",
+        "row": 10
+      },
+      {
+        "cell_type": "wall",
+        "col": 8,
+        "node_id": null,
+        "role": "wall",
+        "row": 10
+      },
+      {
+        "cell_type": "wall",
+        "col": 9,
+        "node_id": null,
+        "role": "wall",
+        "row": 10
+      },
+      {
+        "cell_type": "wall",
+        "col": 10,
+        "node_id": null,
+        "role": "wall",
+        "row": 10
+      },
+      {
+        "cell_type": "corridor",
+        "col": 11,
+        "node_id": null,
+        "role": "corridor",
+        "row": 10
+      },
+      {
+        "cell_type": "wall",
+        "col": 12,
+        "node_id": null,
+        "role": "wall",
+        "row": 10
+      },
+      {
+        "cell_type": "wall",
+        "col": 13,
+        "node_id": null,
+        "role": "wall",
+        "row": 10
+      },
+      {
+        "cell_type": "wall",
+        "col": 14,
+        "node_id": null,
+        "role": "wall",
+        "row": 10
+      },
+      {
+        "cell_type": "wall",
+        "col": 15,
+        "node_id": null,
+        "role": "wall",
+        "row": 10
+      },
+      {
+        "cell_type": "wall",
+        "col": 16,
+        "node_id": null,
+        "role": "wall",
+        "row": 10
+      },
+      {
+        "cell_type": "wall",
+        "col": 0,
+        "node_id": null,
+        "role": "wall",
+        "row": 11
+      },
+      {
+        "cell_type": "wall",
+        "col": 1,
+        "node_id": null,
+        "role": "wall",
+        "row": 11
+      },
+      {
+        "cell_type": "wall",
+        "col": 2,
+        "node_id": null,
+        "role": "wall",
+        "row": 11
+      },
+      {
+        "cell_type": "wall",
+        "col": 3,
+        "node_id": null,
+        "role": "wall",
+        "row": 11
+      },
+      {
+        "cell_type": "wall",
+        "col": 4,
+        "node_id": null,
+        "role": "wall",
+        "row": 11
+      },
+      {
+        "cell_type": "wall",
+        "col": 5,
+        "node_id": null,
+        "role": "wall",
+        "row": 11
+      },
+      {
+        "cell_type": "wall",
+        "col": 6,
+        "node_id": null,
+        "role": "wall",
+        "row": 11
+      },
+      {
+        "cell_type": "wall",
+        "col": 7,
+        "node_id": null,
+        "role": "wall",
+        "row": 11
+      },
+      {
+        "cell_type": "corridor",
+        "col": 8,
+        "node_id": "J11",
+        "role": "junction",
+        "row": 11
+      },
+      {
+        "cell_type": "corridor",
+        "col": 9,
+        "node_id": "C14",
+        "role": "corridor",
+        "row": 11
+      },
+      {
+        "cell_type": "corridor",
+        "col": 10,
+        "node_id": null,
+        "role": "corridor",
+        "row": 11
+      },
+      {
+        "cell_type": "corridor",
+        "col": 11,
+        "node_id": "J12",
+        "role": "junction",
+        "row": 11
+      },
+      {
+        "cell_type": "wall",
+        "col": 12,
+        "node_id": null,
+        "role": "wall",
+        "row": 11
+      },
+      {
+        "cell_type": "wall",
+        "col": 13,
+        "node_id": null,
+        "role": "wall",
+        "row": 11
+      },
+      {
+        "cell_type": "wall",
+        "col": 14,
+        "node_id": null,
+        "role": "wall",
+        "row": 11
+      },
+      {
+        "cell_type": "wall",
+        "col": 15,
+        "node_id": null,
+        "role": "wall",
+        "row": 11
+      },
+      {
+        "cell_type": "wall",
+        "col": 16,
+        "node_id": null,
+        "role": "wall",
+        "row": 11
+      },
+      {
+        "cell_type": "wall",
+        "col": 0,
+        "node_id": null,
+        "role": "wall",
+        "row": 12
+      },
+      {
+        "cell_type": "wall",
+        "col": 1,
+        "node_id": null,
+        "role": "wall",
+        "row": 12
+      },
+      {
+        "cell_type": "wall",
+        "col": 2,
+        "node_id": null,
+        "role": "wall",
+        "row": 12
+      },
+      {
+        "cell_type": "wall",
+        "col": 3,
+        "node_id": null,
+        "role": "wall",
+        "row": 12
+      },
+      {
+        "cell_type": "wall",
+        "col": 4,
+        "node_id": null,
+        "role": "wall",
+        "row": 12
+      },
+      {
+        "cell_type": "wall",
+        "col": 5,
+        "node_id": null,
+        "role": "wall",
+        "row": 12
+      },
+      {
+        "cell_type": "wall",
+        "col": 6,
+        "node_id": null,
+        "role": "wall",
+        "row": 12
+      },
+      {
+        "cell_type": "wall",
+        "col": 7,
+        "node_id": null,
+        "role": "wall",
+        "row": 12
+      },
+      {
+        "cell_type": "wall",
+        "col": 8,
+        "node_id": null,
+        "role": "wall",
+        "row": 12
+      },
+      {
+        "cell_type": "wall",
+        "col": 9,
+        "node_id": null,
+        "role": "wall",
+        "row": 12
+      },
+      {
+        "cell_type": "wall",
+        "col": 10,
+        "node_id": null,
+        "role": "wall",
+        "row": 12
+      },
+      {
+        "cell_type": "corridor",
+        "col": 11,
+        "node_id": "C15",
+        "role": "corridor",
+        "row": 12
+      },
+      {
+        "cell_type": "wall",
+        "col": 12,
+        "node_id": null,
+        "role": "wall",
+        "row": 12
+      },
+      {
+        "cell_type": "wall",
+        "col": 13,
+        "node_id": null,
+        "role": "wall",
+        "row": 12
+      },
+      {
+        "cell_type": "wall",
+        "col": 14,
+        "node_id": null,
+        "role": "wall",
+        "row": 12
+      },
+      {
+        "cell_type": "wall",
+        "col": 15,
+        "node_id": null,
+        "role": "wall",
+        "row": 12
+      },
+      {
+        "cell_type": "wall",
+        "col": 16,
+        "node_id": null,
+        "role": "wall",
+        "row": 12
+      },
+      {
+        "cell_type": "wall",
+        "col": 0,
+        "node_id": null,
+        "role": "wall",
+        "row": 13
+      },
+      {
+        "cell_type": "wall",
+        "col": 1,
+        "node_id": null,
+        "role": "wall",
+        "row": 13
+      },
+      {
+        "cell_type": "wall",
+        "col": 2,
+        "node_id": null,
+        "role": "wall",
+        "row": 13
+      },
+      {
+        "cell_type": "wall",
+        "col": 3,
+        "node_id": null,
+        "role": "wall",
+        "row": 13
+      },
+      {
+        "cell_type": "wall",
+        "col": 4,
+        "node_id": null,
+        "role": "wall",
+        "row": 13
+      },
+      {
+        "cell_type": "wall",
+        "col": 5,
+        "node_id": null,
+        "role": "wall",
+        "row": 13
+      },
+      {
+        "cell_type": "wall",
+        "col": 6,
+        "node_id": null,
+        "role": "wall",
+        "row": 13
+      },
+      {
+        "cell_type": "wall",
+        "col": 7,
+        "node_id": null,
+        "role": "wall",
+        "row": 13
+      },
+      {
+        "cell_type": "wall",
+        "col": 8,
+        "node_id": null,
+        "role": "wall",
+        "row": 13
+      },
+      {
+        "cell_type": "wall",
+        "col": 9,
+        "node_id": null,
+        "role": "wall",
+        "row": 13
+      },
+      {
+        "cell_type": "wall",
+        "col": 10,
+        "node_id": null,
+        "role": "wall",
+        "row": 13
+      },
+      {
+        "cell_type": "corridor",
+        "col": 11,
+        "node_id": null,
+        "role": "corridor",
+        "row": 13
+      },
+      {
+        "cell_type": "wall",
+        "col": 12,
+        "node_id": null,
+        "role": "wall",
+        "row": 13
+      },
+      {
+        "cell_type": "wall",
+        "col": 13,
+        "node_id": null,
+        "role": "wall",
+        "row": 13
+      },
+      {
+        "cell_type": "wall",
+        "col": 14,
+        "node_id": null,
+        "role": "wall",
+        "row": 13
+      },
+      {
+        "cell_type": "wall",
+        "col": 15,
+        "node_id": null,
+        "role": "wall",
+        "row": 13
+      },
+      {
+        "cell_type": "wall",
+        "col": 16,
+        "node_id": null,
+        "role": "wall",
+        "row": 13
+      },
+      {
+        "cell_type": "wall",
+        "col": 0,
+        "node_id": null,
+        "role": "wall",
+        "row": 14
+      },
+      {
+        "cell_type": "wall",
+        "col": 1,
+        "node_id": null,
+        "role": "wall",
+        "row": 14
+      },
+      {
+        "cell_type": "wall",
+        "col": 2,
+        "node_id": null,
+        "role": "wall",
+        "row": 14
+      },
+      {
+        "cell_type": "wall",
+        "col": 3,
+        "node_id": null,
+        "role": "wall",
+        "row": 14
+      },
+      {
+        "cell_type": "wall",
+        "col": 4,
+        "node_id": null,
+        "role": "wall",
+        "row": 14
+      },
+      {
+        "cell_type": "wall",
+        "col": 5,
+        "node_id": null,
+        "role": "wall",
+        "row": 14
+      },
+      {
+        "cell_type": "wall",
+        "col": 6,
+        "node_id": null,
+        "role": "wall",
+        "row": 14
+      },
+      {
+        "cell_type": "wall",
+        "col": 7,
+        "node_id": null,
+        "role": "wall",
+        "row": 14
+      },
+      {
+        "cell_type": "wall",
+        "col": 8,
+        "node_id": null,
+        "role": "wall",
+        "row": 14
+      },
+      {
+        "cell_type": "wall",
+        "col": 9,
+        "node_id": null,
+        "role": "wall",
+        "row": 14
+      },
+      {
+        "cell_type": "wall",
+        "col": 10,
+        "node_id": null,
+        "role": "wall",
+        "row": 14
+      },
+      {
+        "cell_type": "corridor",
+        "col": 11,
+        "node_id": "J13",
+        "role": "junction",
+        "row": 14
+      },
+      {
+        "cell_type": "corridor",
+        "col": 12,
+        "node_id": "C16",
+        "role": "corridor",
+        "row": 14
+      },
+      {
+        "cell_type": "corridor",
+        "col": 13,
+        "node_id": null,
+        "role": "corridor",
+        "row": 14
+      },
+      {
+        "cell_type": "entrance",
+        "col": 14,
+        "node_id": "E2",
+        "role": "entrance",
+        "row": 14
+      },
+      {
+        "cell_type": "wall",
+        "col": 15,
+        "node_id": null,
+        "role": "wall",
+        "row": 14
+      },
+      {
+        "cell_type": "wall",
+        "col": 16,
+        "node_id": null,
+        "role": "wall",
+        "row": 14
+      },
+      {
+        "cell_type": "wall",
+        "col": 0,
+        "node_id": null,
+        "role": "wall",
+        "row": 15
+      },
+      {
+        "cell_type": "wall",
+        "col": 1,
+        "node_id": null,
+        "role": "wall",
+        "row": 15
+      },
+      {
+        "cell_type": "wall",
+        "col": 2,
+        "node_id": null,
+        "role": "wall",
+        "row": 15
+      },
+      {
+        "cell_type": "wall",
+        "col": 3,
+        "node_id": null,
+        "role": "wall",
+        "row": 15
+      },
+      {
+        "cell_type": "wall",
+        "col": 4,
+        "node_id": null,
+        "role": "wall",
+        "row": 15
+      },
+      {
+        "cell_type": "wall",
+        "col": 5,
+        "node_id": null,
+        "role": "wall",
+        "row": 15
+      },
+      {
+        "cell_type": "wall",
+        "col": 6,
+        "node_id": null,
+        "role": "wall",
+        "row": 15
+      },
+      {
+        "cell_type": "wall",
+        "col": 7,
+        "node_id": null,
+        "role": "wall",
+        "row": 15
+      },
+      {
+        "cell_type": "wall",
+        "col": 8,
+        "node_id": null,
+        "role": "wall",
+        "row": 15
+      },
+      {
+        "cell_type": "wall",
+        "col": 9,
+        "node_id": null,
+        "role": "wall",
+        "row": 15
+      },
+      {
+        "cell_type": "wall",
+        "col": 10,
+        "node_id": null,
+        "role": "wall",
+        "row": 15
+      },
+      {
+        "cell_type": "wall",
+        "col": 11,
+        "node_id": null,
+        "role": "wall",
+        "row": 15
+      },
+      {
+        "cell_type": "wall",
+        "col": 12,
+        "node_id": null,
+        "role": "wall",
+        "row": 15
+      },
+      {
+        "cell_type": "wall",
+        "col": 13,
+        "node_id": null,
+        "role": "wall",
+        "row": 15
+      },
+      {
+        "cell_type": "wall",
+        "col": 14,
+        "node_id": null,
+        "role": "wall",
+        "row": 15
+      },
+      {
+        "cell_type": "wall",
+        "col": 15,
+        "node_id": null,
+        "role": "wall",
+        "row": 15
+      },
+      {
+        "cell_type": "wall",
+        "col": 16,
+        "node_id": null,
+        "role": "wall",
+        "row": 15
+      },
+      {
+        "cell_type": "wall",
+        "col": 0,
+        "node_id": null,
+        "role": "wall",
+        "row": 16
+      },
+      {
+        "cell_type": "wall",
+        "col": 1,
+        "node_id": null,
+        "role": "wall",
+        "row": 16
+      },
+      {
+        "cell_type": "wall",
+        "col": 2,
+        "node_id": null,
+        "role": "wall",
+        "row": 16
+      },
+      {
+        "cell_type": "wall",
+        "col": 3,
+        "node_id": null,
+        "role": "wall",
+        "row": 16
+      },
+      {
+        "cell_type": "wall",
+        "col": 4,
+        "node_id": null,
+        "role": "wall",
+        "row": 16
+      },
+      {
+        "cell_type": "wall",
+        "col": 5,
+        "node_id": null,
+        "role": "wall",
+        "row": 16
+      },
+      {
+        "cell_type": "wall",
+        "col": 6,
+        "node_id": null,
+        "role": "wall",
+        "row": 16
+      },
+      {
+        "cell_type": "wall",
+        "col": 7,
+        "node_id": null,
+        "role": "wall",
+        "row": 16
+      },
+      {
+        "cell_type": "wall",
+        "col": 8,
+        "node_id": null,
+        "role": "wall",
+        "row": 16
+      },
+      {
+        "cell_type": "wall",
+        "col": 9,
+        "node_id": null,
+        "role": "wall",
+        "row": 16
+      },
+      {
+        "cell_type": "wall",
+        "col": 10,
+        "node_id": null,
+        "role": "wall",
+        "row": 16
+      },
+      {
+        "cell_type": "wall",
+        "col": 11,
+        "node_id": null,
+        "role": "wall",
+        "row": 16
+      },
+      {
+        "cell_type": "wall",
+        "col": 12,
+        "node_id": null,
+        "role": "wall",
+        "row": 16
+      },
+      {
+        "cell_type": "wall",
+        "col": 13,
+        "node_id": null,
+        "role": "wall",
+        "row": 16
+      },
+      {
+        "cell_type": "wall",
+        "col": 14,
+        "node_id": null,
+        "role": "wall",
+        "row": 16
+      },
+      {
+        "cell_type": "wall",
+        "col": 15,
+        "node_id": null,
+        "role": "wall",
+        "row": 16
+      },
+      {
+        "cell_type": "wall",
+        "col": 16,
+        "node_id": null,
+        "role": "wall",
+        "row": 16
+      }
+    ],
+    "critical_edges": {
+      "E1": [
+        "C12"
+      ],
+      "E2": [
+        "C13"
+      ]
+    },
+    "edges": [
+      {
+        "barrier_cell": null,
+        "barrier_type": null,
+        "cells": [
+          [
+            2,
+            12
+          ],
+          [
+            2,
+            13
+          ]
+        ],
+        "corridor_id": "C1",
+        "passable": true,
+        "u": "E1",
+        "v": "J1"
+      },
+      {
+        "barrier_cell": null,
+        "barrier_type": null,
+        "cells": [
+          [
+            3,
+            14
+          ],
+          [
+            4,
+            14
+          ]
+        ],
+        "corridor_id": "C2",
+        "passable": true,
+        "u": "J1",
+        "v": "J6"
+      },
+      {
+        "barrier_cell": null,
+        "barrier_type": null,
+        "cells": [
+          [
+            5,
+            3
+          ],
+          [
+            5,
+            4
+          ]
+        ],
+        "corridor_id": "C3",
+        "passable": true,
+        "u": "J2",
+        "v": "J3"
+      },
+      {
+        "barrier_cell": null,
+        "barrier_type": null,
+        "cells": [
+          [
+            6,
+            2
+          ],
+          [
+            7,
+            2
+          ]
+        ],
+        "corridor_id": "C4",
+        "passable": true,
+        "u": "J2",
+        "v": "S"
+      },
+      {
+        "barrier_cell": null,
+        "barrier_type": null,
+        "cells": [
+          [
+            5,
+            6
+          ],
+          [
+            5,
+            7
+          ]
+        ],
+        "corridor_id": "C5",
+        "passable": true,
+        "u": "J3",
+        "v": "J4"
+      },
+      {
+        "barrier_cell": null,
+        "barrier_type": null,
+        "cells": [
+          [
+            6,
+            5
+          ],
+          [
+            7,
+            5
+          ]
+        ],
+        "corridor_id": "C6",
+        "passable": true,
+        "u": "J3",
+        "v": "J7"
+      },
+      {
+        "barrier_cell": null,
+        "barrier_type": null,
+        "cells": [
+          [
+            5,
+            9
+          ],
+          [
+            5,
+            10
+          ]
+        ],
+        "corridor_id": "C7",
+        "passable": true,
+        "u": "J4",
+        "v": "J5"
+      },
+      {
+        "barrier_cell": null,
+        "barrier_type": null,
+        "cells": [
+          [
+            6,
+            11
+          ],
+          [
+            7,
+            11
+          ]
+        ],
+        "corridor_id": "C8",
+        "passable": true,
+        "u": "J5",
+        "v": "J9"
+      },
+      {
+        "barrier_cell": null,
+        "barrier_type": null,
+        "cells": [
+          [
+            6,
+            14
+          ],
+          [
+            7,
+            14
+          ]
+        ],
+        "corridor_id": "C9",
+        "passable": true,
+        "u": "J6",
+        "v": "J10"
+      },
+      {
+        "barrier_cell": null,
+        "barrier_type": null,
+        "cells": [
+          [
+            8,
+            3
+          ],
+          [
+            8,
+            4
+          ]
+        ],
+        "corridor_id": "C10",
+        "passable": true,
+        "u": "S",
+        "v": "J7"
+      },
+      {
+        "barrier_cell": null,
+        "barrier_type": null,
+        "cells": [
+          [
+            8,
+            6
+          ],
+          [
+            8,
+            7
+          ]
+        ],
+        "corridor_id": "C11",
+        "passable": true,
+        "u": "J7",
+        "v": "J8"
+      },
+      {
+        "barrier_cell": [
+          8,
+          13
+        ],
+        "barrier_type": "narrow_door",
+        "cells": [
+          [
+            8,
+            12
+          ],
+          [
+            8,
+            13
+          ]
+        ],
+        "corridor_id": "C12",
+        "passable": false,
+        "u": "J9",
+        "v": "J10"
+      },
+      {
+        "barrier_cell": null,
+        "barrier_type": null,
+        "cells": [
+          [
+            9,
+            11
+          ],
+          [
+            10,
+            11
+          ]
+        ],
+        "corridor_id": "C13",
+        "passable": true,
+        "u": "J9",
+        "v": "J12"
+      },
+      {
+        "barrier_cell": null,
+        "barrier_type": null,
+        "cells": [
+          [
+            11,
+            9
+          ],
+          [
+            11,
+            10
+          ]
+        ],
+        "corridor_id": "C14",
+        "passable": true,
+        "u": "J11",
+        "v": "J12"
+      },
+      {
+        "barrier_cell": null,
+        "barrier_type": null,
+        "cells": [
+          [
+            12,
+            11
+          ],
+          [
+            13,
+            11
+          ]
+        ],
+        "corridor_id": "C15",
+        "passable": true,
+        "u": "J12",
+        "v": "J13"
+      },
+      {
+        "barrier_cell": null,
+        "barrier_type": null,
+        "cells": [
+          [
+            14,
+            12
+          ],
+          [
+            14,
+            13
+          ]
+        ],
+        "corridor_id": "C16",
+        "passable": true,
+        "u": "J13",
+        "v": "E2"
+      }
+    ],
+    "grid_cols": 17,
+    "grid_rows": 17,
+    "nodes": {
+      "C1": [
+        2,
+        12
+      ],
+      "C10": [
+        8,
+        3
+      ],
+      "C11": [
+        8,
+        6
+      ],
+      "C12": [
+        8,
+        12
+      ],
+      "C13": [
+        9,
+        11
+      ],
+      "C14": [
+        11,
+        9
+      ],
+      "C15": [
+        12,
+        11
+      ],
+      "C16": [
+        14,
+        12
+      ],
+      "C2": [
+        3,
+        14
+      ],
+      "C3": [
+        5,
+        3
+      ],
+      "C4": [
+        6,
+        2
+      ],
+      "C5": [
+        5,
+        6
+      ],
+      "C6": [
+        6,
+        5
+      ],
+      "C7": [
+        5,
+        9
+      ],
+      "C8": [
+        6,
+        11
+      ],
+      "C9": [
+        6,
+        14
+      ],
+      "E1": [
+        2,
+        11
+      ],
+      "E2": [
+        14,
+        14
+      ],
+      "J1": [
+        2,
+        14
+      ],
+      "J10": [
+        8,
+        14
+      ],
+      "J11": [
+        11,
+        8
+      ],
+      "J12": [
+        11,
+        11
+      ],
+      "J13": [
+        14,
+        11
+      ],
+      "J2": [
+        5,
+        2
+      ],
+      "J3": [
+        5,
+        5
+      ],
+      "J4": [
+        5,
+        8
+      ],
+      "J5": [
+        5,
+        11
+      ],
+      "J6": [
+        5,
+        14
+      ],
+      "J7": [
+        8,
+        5
+      ],
+      "J8": [
+        8,
+        8
+      ],
+      "J9": [
+        8,
+        11
+      ],
+      "S": [
+        8,
+        2
+      ]
+    }
+  },
+  "ground_truth": {
+    "blocking_barriers": {
+      "E1": {
+        "barrier_type": "narrow_door",
+        "cell": [
+          8,
+          13
+        ],
+        "entrance": "E1",
+        "location_id": "C12"
+      }
+    },
+    "reachable_verdict": "E2",
+    "valid_shortest_paths": {
+      "E2": [
+        "S",
+        "J2",
+        "J3",
+        "J4",
+        "J5",
+        "J9",
+        "J12",
+        "J13",
+        "E2"
+      ]
+    }
+  },
+  "image_path": "images/hard_suite_0004_flip.png",
+  "render_meta": {
+    "cell_size": 64,
+    "corridor_width_px": 64,
+    "grid_to_pixel": {
+      "0,0": {
+        "bbox": [
+          24,
+          48,
+          88,
+          112
+        ],
+        "cell_type": "wall",
+        "center": [
+          56,
+          80
+        ],
+        "col": 0,
+        "node_id": null,
+        "row": 0
+      },
+      "0,1": {
+        "bbox": [
+          88,
+          48,
+          152,
+          112
+        ],
+        "cell_type": "wall",
+        "center": [
+          120,
+          80
+        ],
+        "col": 1,
+        "node_id": null,
+        "row": 0
+      },
+      "0,10": {
+        "bbox": [
+          664,
+          48,
+          728,
+          112
+        ],
+        "cell_type": "wall",
+        "center": [
+          696,
+          80
+        ],
+        "col": 10,
+        "node_id": null,
+        "row": 0
+      },
+      "0,11": {
+        "bbox": [
+          728,
+          48,
+          792,
+          112
+        ],
+        "cell_type": "wall",
+        "center": [
+          760,
+          80
+        ],
+        "col": 11,
+        "node_id": null,
+        "row": 0
+      },
+      "0,12": {
+        "bbox": [
+          792,
+          48,
+          856,
+          112
+        ],
+        "cell_type": "wall",
+        "center": [
+          824,
+          80
+        ],
+        "col": 12,
+        "node_id": null,
+        "row": 0
+      },
+      "0,13": {
+        "bbox": [
+          856,
+          48,
+          920,
+          112
+        ],
+        "cell_type": "wall",
+        "center": [
+          888,
+          80
+        ],
+        "col": 13,
+        "node_id": null,
+        "row": 0
+      },
+      "0,14": {
+        "bbox": [
+          920,
+          48,
+          984,
+          112
+        ],
+        "cell_type": "wall",
+        "center": [
+          952,
+          80
+        ],
+        "col": 14,
+        "node_id": null,
+        "row": 0
+      },
+      "0,15": {
+        "bbox": [
+          984,
+          48,
+          1048,
+          112
+        ],
+        "cell_type": "wall",
+        "center": [
+          1016,
+          80
+        ],
+        "col": 15,
+        "node_id": null,
+        "row": 0
+      },
+      "0,16": {
+        "bbox": [
+          1048,
+          48,
+          1112,
+          112
+        ],
+        "cell_type": "wall",
+        "center": [
+          1080,
+          80
+        ],
+        "col": 16,
+        "node_id": null,
+        "row": 0
+      },
+      "0,2": {
+        "bbox": [
+          152,
+          48,
+          216,
+          112
+        ],
+        "cell_type": "wall",
+        "center": [
+          184,
+          80
+        ],
+        "col": 2,
+        "node_id": null,
+        "row": 0
+      },
+      "0,3": {
+        "bbox": [
+          216,
+          48,
+          280,
+          112
+        ],
+        "cell_type": "wall",
+        "center": [
+          248,
+          80
+        ],
+        "col": 3,
+        "node_id": null,
+        "row": 0
+      },
+      "0,4": {
+        "bbox": [
+          280,
+          48,
+          344,
+          112
+        ],
+        "cell_type": "wall",
+        "center": [
+          312,
+          80
+        ],
+        "col": 4,
+        "node_id": null,
+        "row": 0
+      },
+      "0,5": {
+        "bbox": [
+          344,
+          48,
+          408,
+          112
+        ],
+        "cell_type": "wall",
+        "center": [
+          376,
+          80
+        ],
+        "col": 5,
+        "node_id": null,
+        "row": 0
+      },
+      "0,6": {
+        "bbox": [
+          408,
+          48,
+          472,
+          112
+        ],
+        "cell_type": "wall",
+        "center": [
+          440,
+          80
+        ],
+        "col": 6,
+        "node_id": null,
+        "row": 0
+      },
+      "0,7": {
+        "bbox": [
+          472,
+          48,
+          536,
+          112
+        ],
+        "cell_type": "wall",
+        "center": [
+          504,
+          80
+        ],
+        "col": 7,
+        "node_id": null,
+        "row": 0
+      },
+      "0,8": {
+        "bbox": [
+          536,
+          48,
+          600,
+          112
+        ],
+        "cell_type": "wall",
+        "center": [
+          568,
+          80
+        ],
+        "col": 8,
+        "node_id": null,
+        "row": 0
+      },
+      "0,9": {
+        "bbox": [
+          600,
+          48,
+          664,
+          112
+        ],
+        "cell_type": "wall",
+        "center": [
+          632,
+          80
+        ],
+        "col": 9,
+        "node_id": null,
+        "row": 0
+      },
+      "1,0": {
+        "bbox": [
+          24,
+          112,
+          88,
+          176
+        ],
+        "cell_type": "wall",
+        "center": [
+          56,
+          144
+        ],
+        "col": 0,
+        "node_id": null,
+        "row": 1
+      },
+      "1,1": {
+        "bbox": [
+          88,
+          112,
+          152,
+          176
+        ],
+        "cell_type": "wall",
+        "center": [
+          120,
+          144
+        ],
+        "col": 1,
+        "node_id": null,
+        "row": 1
+      },
+      "1,10": {
+        "bbox": [
+          664,
+          112,
+          728,
+          176
+        ],
+        "cell_type": "wall",
+        "center": [
+          696,
+          144
+        ],
+        "col": 10,
+        "node_id": null,
+        "row": 1
+      },
+      "1,11": {
+        "bbox": [
+          728,
+          112,
+          792,
+          176
+        ],
+        "cell_type": "wall",
+        "center": [
+          760,
+          144
+        ],
+        "col": 11,
+        "node_id": null,
+        "row": 1
+      },
+      "1,12": {
+        "bbox": [
+          792,
+          112,
+          856,
+          176
+        ],
+        "cell_type": "wall",
+        "center": [
+          824,
+          144
+        ],
+        "col": 12,
+        "node_id": null,
+        "row": 1
+      },
+      "1,13": {
+        "bbox": [
+          856,
+          112,
+          920,
+          176
+        ],
+        "cell_type": "wall",
+        "center": [
+          888,
+          144
+        ],
+        "col": 13,
+        "node_id": null,
+        "row": 1
+      },
+      "1,14": {
+        "bbox": [
+          920,
+          112,
+          984,
+          176
+        ],
+        "cell_type": "wall",
+        "center": [
+          952,
+          144
+        ],
+        "col": 14,
+        "node_id": null,
+        "row": 1
+      },
+      "1,15": {
+        "bbox": [
+          984,
+          112,
+          1048,
+          176
+        ],
+        "cell_type": "wall",
+        "center": [
+          1016,
+          144
+        ],
+        "col": 15,
+        "node_id": null,
+        "row": 1
+      },
+      "1,16": {
+        "bbox": [
+          1048,
+          112,
+          1112,
+          176
+        ],
+        "cell_type": "wall",
+        "center": [
+          1080,
+          144
+        ],
+        "col": 16,
+        "node_id": null,
+        "row": 1
+      },
+      "1,2": {
+        "bbox": [
+          152,
+          112,
+          216,
+          176
+        ],
+        "cell_type": "wall",
+        "center": [
+          184,
+          144
+        ],
+        "col": 2,
+        "node_id": null,
+        "row": 1
+      },
+      "1,3": {
+        "bbox": [
+          216,
+          112,
+          280,
+          176
+        ],
+        "cell_type": "wall",
+        "center": [
+          248,
+          144
+        ],
+        "col": 3,
+        "node_id": null,
+        "row": 1
+      },
+      "1,4": {
+        "bbox": [
+          280,
+          112,
+          344,
+          176
+        ],
+        "cell_type": "wall",
+        "center": [
+          312,
+          144
+        ],
+        "col": 4,
+        "node_id": null,
+        "row": 1
+      },
+      "1,5": {
+        "bbox": [
+          344,
+          112,
+          408,
+          176
+        ],
+        "cell_type": "wall",
+        "center": [
+          376,
+          144
+        ],
+        "col": 5,
+        "node_id": null,
+        "row": 1
+      },
+      "1,6": {
+        "bbox": [
+          408,
+          112,
+          472,
+          176
+        ],
+        "cell_type": "wall",
+        "center": [
+          440,
+          144
+        ],
+        "col": 6,
+        "node_id": null,
+        "row": 1
+      },
+      "1,7": {
+        "bbox": [
+          472,
+          112,
+          536,
+          176
+        ],
+        "cell_type": "wall",
+        "center": [
+          504,
+          144
+        ],
+        "col": 7,
+        "node_id": null,
+        "row": 1
+      },
+      "1,8": {
+        "bbox": [
+          536,
+          112,
+          600,
+          176
+        ],
+        "cell_type": "wall",
+        "center": [
+          568,
+          144
+        ],
+        "col": 8,
+        "node_id": null,
+        "row": 1
+      },
+      "1,9": {
+        "bbox": [
+          600,
+          112,
+          664,
+          176
+        ],
+        "cell_type": "wall",
+        "center": [
+          632,
+          144
+        ],
+        "col": 9,
+        "node_id": null,
+        "row": 1
+      },
+      "10,0": {
+        "bbox": [
+          24,
+          688,
+          88,
+          752
+        ],
+        "cell_type": "wall",
+        "center": [
+          56,
+          720
+        ],
+        "col": 0,
+        "node_id": null,
+        "row": 10
+      },
+      "10,1": {
+        "bbox": [
+          88,
+          688,
+          152,
+          752
+        ],
+        "cell_type": "wall",
+        "center": [
+          120,
+          720
+        ],
+        "col": 1,
+        "node_id": null,
+        "row": 10
+      },
+      "10,10": {
+        "bbox": [
+          664,
+          688,
+          728,
+          752
+        ],
+        "cell_type": "wall",
+        "center": [
+          696,
+          720
+        ],
+        "col": 10,
+        "node_id": null,
+        "row": 10
+      },
+      "10,11": {
+        "bbox": [
+          728,
+          688,
+          792,
+          752
+        ],
+        "cell_type": "corridor",
+        "center": [
+          760,
+          720
+        ],
+        "col": 11,
+        "node_id": null,
+        "row": 10
+      },
+      "10,12": {
+        "bbox": [
+          792,
+          688,
+          856,
+          752
+        ],
+        "cell_type": "wall",
+        "center": [
+          824,
+          720
+        ],
+        "col": 12,
+        "node_id": null,
+        "row": 10
+      },
+      "10,13": {
+        "bbox": [
+          856,
+          688,
+          920,
+          752
+        ],
+        "cell_type": "wall",
+        "center": [
+          888,
+          720
+        ],
+        "col": 13,
+        "node_id": null,
+        "row": 10
+      },
+      "10,14": {
+        "bbox": [
+          920,
+          688,
+          984,
+          752
+        ],
+        "cell_type": "wall",
+        "center": [
+          952,
+          720
+        ],
+        "col": 14,
+        "node_id": null,
+        "row": 10
+      },
+      "10,15": {
+        "bbox": [
+          984,
+          688,
+          1048,
+          752
+        ],
+        "cell_type": "wall",
+        "center": [
+          1016,
+          720
+        ],
+        "col": 15,
+        "node_id": null,
+        "row": 10
+      },
+      "10,16": {
+        "bbox": [
+          1048,
+          688,
+          1112,
+          752
+        ],
+        "cell_type": "wall",
+        "center": [
+          1080,
+          720
+        ],
+        "col": 16,
+        "node_id": null,
+        "row": 10
+      },
+      "10,2": {
+        "bbox": [
+          152,
+          688,
+          216,
+          752
+        ],
+        "cell_type": "wall",
+        "center": [
+          184,
+          720
+        ],
+        "col": 2,
+        "node_id": null,
+        "row": 10
+      },
+      "10,3": {
+        "bbox": [
+          216,
+          688,
+          280,
+          752
+        ],
+        "cell_type": "wall",
+        "center": [
+          248,
+          720
+        ],
+        "col": 3,
+        "node_id": null,
+        "row": 10
+      },
+      "10,4": {
+        "bbox": [
+          280,
+          688,
+          344,
+          752
+        ],
+        "cell_type": "wall",
+        "center": [
+          312,
+          720
+        ],
+        "col": 4,
+        "node_id": null,
+        "row": 10
+      },
+      "10,5": {
+        "bbox": [
+          344,
+          688,
+          408,
+          752
+        ],
+        "cell_type": "wall",
+        "center": [
+          376,
+          720
+        ],
+        "col": 5,
+        "node_id": null,
+        "row": 10
+      },
+      "10,6": {
+        "bbox": [
+          408,
+          688,
+          472,
+          752
+        ],
+        "cell_type": "wall",
+        "center": [
+          440,
+          720
+        ],
+        "col": 6,
+        "node_id": null,
+        "row": 10
+      },
+      "10,7": {
+        "bbox": [
+          472,
+          688,
+          536,
+          752
+        ],
+        "cell_type": "wall",
+        "center": [
+          504,
+          720
+        ],
+        "col": 7,
+        "node_id": null,
+        "row": 10
+      },
+      "10,8": {
+        "bbox": [
+          536,
+          688,
+          600,
+          752
+        ],
+        "cell_type": "wall",
+        "center": [
+          568,
+          720
+        ],
+        "col": 8,
+        "node_id": null,
+        "row": 10
+      },
+      "10,9": {
+        "bbox": [
+          600,
+          688,
+          664,
+          752
+        ],
+        "cell_type": "wall",
+        "center": [
+          632,
+          720
+        ],
+        "col": 9,
+        "node_id": null,
+        "row": 10
+      },
+      "11,0": {
+        "bbox": [
+          24,
+          752,
+          88,
+          816
+        ],
+        "cell_type": "wall",
+        "center": [
+          56,
+          784
+        ],
+        "col": 0,
+        "node_id": null,
+        "row": 11
+      },
+      "11,1": {
+        "bbox": [
+          88,
+          752,
+          152,
+          816
+        ],
+        "cell_type": "wall",
+        "center": [
+          120,
+          784
+        ],
+        "col": 1,
+        "node_id": null,
+        "row": 11
+      },
+      "11,10": {
+        "bbox": [
+          664,
+          752,
+          728,
+          816
+        ],
+        "cell_type": "corridor",
+        "center": [
+          696,
+          784
+        ],
+        "col": 10,
+        "node_id": null,
+        "row": 11
+      },
+      "11,11": {
+        "bbox": [
+          728,
+          752,
+          792,
+          816
+        ],
+        "cell_type": "corridor",
+        "center": [
+          760,
+          784
+        ],
+        "col": 11,
+        "node_id": "J12",
+        "row": 11
+      },
+      "11,12": {
+        "bbox": [
+          792,
+          752,
+          856,
+          816
+        ],
+        "cell_type": "wall",
+        "center": [
+          824,
+          784
+        ],
+        "col": 12,
+        "node_id": null,
+        "row": 11
+      },
+      "11,13": {
+        "bbox": [
+          856,
+          752,
+          920,
+          816
+        ],
+        "cell_type": "wall",
+        "center": [
+          888,
+          784
+        ],
+        "col": 13,
+        "node_id": null,
+        "row": 11
+      },
+      "11,14": {
+        "bbox": [
+          920,
+          752,
+          984,
+          816
+        ],
+        "cell_type": "wall",
+        "center": [
+          952,
+          784
+        ],
+        "col": 14,
+        "node_id": null,
+        "row": 11
+      },
+      "11,15": {
+        "bbox": [
+          984,
+          752,
+          1048,
+          816
+        ],
+        "cell_type": "wall",
+        "center": [
+          1016,
+          784
+        ],
+        "col": 15,
+        "node_id": null,
+        "row": 11
+      },
+      "11,16": {
+        "bbox": [
+          1048,
+          752,
+          1112,
+          816
+        ],
+        "cell_type": "wall",
+        "center": [
+          1080,
+          784
+        ],
+        "col": 16,
+        "node_id": null,
+        "row": 11
+      },
+      "11,2": {
+        "bbox": [
+          152,
+          752,
+          216,
+          816
+        ],
+        "cell_type": "wall",
+        "center": [
+          184,
+          784
+        ],
+        "col": 2,
+        "node_id": null,
+        "row": 11
+      },
+      "11,3": {
+        "bbox": [
+          216,
+          752,
+          280,
+          816
+        ],
+        "cell_type": "wall",
+        "center": [
+          248,
+          784
+        ],
+        "col": 3,
+        "node_id": null,
+        "row": 11
+      },
+      "11,4": {
+        "bbox": [
+          280,
+          752,
+          344,
+          816
+        ],
+        "cell_type": "wall",
+        "center": [
+          312,
+          784
+        ],
+        "col": 4,
+        "node_id": null,
+        "row": 11
+      },
+      "11,5": {
+        "bbox": [
+          344,
+          752,
+          408,
+          816
+        ],
+        "cell_type": "wall",
+        "center": [
+          376,
+          784
+        ],
+        "col": 5,
+        "node_id": null,
+        "row": 11
+      },
+      "11,6": {
+        "bbox": [
+          408,
+          752,
+          472,
+          816
+        ],
+        "cell_type": "wall",
+        "center": [
+          440,
+          784
+        ],
+        "col": 6,
+        "node_id": null,
+        "row": 11
+      },
+      "11,7": {
+        "bbox": [
+          472,
+          752,
+          536,
+          816
+        ],
+        "cell_type": "wall",
+        "center": [
+          504,
+          784
+        ],
+        "col": 7,
+        "node_id": null,
+        "row": 11
+      },
+      "11,8": {
+        "bbox": [
+          536,
+          752,
+          600,
+          816
+        ],
+        "cell_type": "corridor",
+        "center": [
+          568,
+          784
+        ],
+        "col": 8,
+        "node_id": "J11",
+        "row": 11
+      },
+      "11,9": {
+        "bbox": [
+          600,
+          752,
+          664,
+          816
+        ],
+        "cell_type": "corridor",
+        "center": [
+          632,
+          784
+        ],
+        "col": 9,
+        "node_id": "C14",
+        "row": 11
+      },
+      "12,0": {
+        "bbox": [
+          24,
+          816,
+          88,
+          880
+        ],
+        "cell_type": "wall",
+        "center": [
+          56,
+          848
+        ],
+        "col": 0,
+        "node_id": null,
+        "row": 12
+      },
+      "12,1": {
+        "bbox": [
+          88,
+          816,
+          152,
+          880
+        ],
+        "cell_type": "wall",
+        "center": [
+          120,
+          848
+        ],
+        "col": 1,
+        "node_id": null,
+        "row": 12
+      },
+      "12,10": {
+        "bbox": [
+          664,
+          816,
+          728,
+          880
+        ],
+        "cell_type": "wall",
+        "center": [
+          696,
+          848
+        ],
+        "col": 10,
+        "node_id": null,
+        "row": 12
+      },
+      "12,11": {
+        "bbox": [
+          728,
+          816,
+          792,
+          880
+        ],
+        "cell_type": "corridor",
+        "center": [
+          760,
+          848
+        ],
+        "col": 11,
+        "node_id": "C15",
+        "row": 12
+      },
+      "12,12": {
+        "bbox": [
+          792,
+          816,
+          856,
+          880
+        ],
+        "cell_type": "wall",
+        "center": [
+          824,
+          848
+        ],
+        "col": 12,
+        "node_id": null,
+        "row": 12
+      },
+      "12,13": {
+        "bbox": [
+          856,
+          816,
+          920,
+          880
+        ],
+        "cell_type": "wall",
+        "center": [
+          888,
+          848
+        ],
+        "col": 13,
+        "node_id": null,
+        "row": 12
+      },
+      "12,14": {
+        "bbox": [
+          920,
+          816,
+          984,
+          880
+        ],
+        "cell_type": "wall",
+        "center": [
+          952,
+          848
+        ],
+        "col": 14,
+        "node_id": null,
+        "row": 12
+      },
+      "12,15": {
+        "bbox": [
+          984,
+          816,
+          1048,
+          880
+        ],
+        "cell_type": "wall",
+        "center": [
+          1016,
+          848
+        ],
+        "col": 15,
+        "node_id": null,
+        "row": 12
+      },
+      "12,16": {
+        "bbox": [
+          1048,
+          816,
+          1112,
+          880
+        ],
+        "cell_type": "wall",
+        "center": [
+          1080,
+          848
+        ],
+        "col": 16,
+        "node_id": null,
+        "row": 12
+      },
+      "12,2": {
+        "bbox": [
+          152,
+          816,
+          216,
+          880
+        ],
+        "cell_type": "wall",
+        "center": [
+          184,
+          848
+        ],
+        "col": 2,
+        "node_id": null,
+        "row": 12
+      },
+      "12,3": {
+        "bbox": [
+          216,
+          816,
+          280,
+          880
+        ],
+        "cell_type": "wall",
+        "center": [
+          248,
+          848
+        ],
+        "col": 3,
+        "node_id": null,
+        "row": 12
+      },
+      "12,4": {
+        "bbox": [
+          280,
+          816,
+          344,
+          880
+        ],
+        "cell_type": "wall",
+        "center": [
+          312,
+          848
+        ],
+        "col": 4,
+        "node_id": null,
+        "row": 12
+      },
+      "12,5": {
+        "bbox": [
+          344,
+          816,
+          408,
+          880
+        ],
+        "cell_type": "wall",
+        "center": [
+          376,
+          848
+        ],
+        "col": 5,
+        "node_id": null,
+        "row": 12
+      },
+      "12,6": {
+        "bbox": [
+          408,
+          816,
+          472,
+          880
+        ],
+        "cell_type": "wall",
+        "center": [
+          440,
+          848
+        ],
+        "col": 6,
+        "node_id": null,
+        "row": 12
+      },
+      "12,7": {
+        "bbox": [
+          472,
+          816,
+          536,
+          880
+        ],
+        "cell_type": "wall",
+        "center": [
+          504,
+          848
+        ],
+        "col": 7,
+        "node_id": null,
+        "row": 12
+      },
+      "12,8": {
+        "bbox": [
+          536,
+          816,
+          600,
+          880
+        ],
+        "cell_type": "wall",
+        "center": [
+          568,
+          848
+        ],
+        "col": 8,
+        "node_id": null,
+        "row": 12
+      },
+      "12,9": {
+        "bbox": [
+          600,
+          816,
+          664,
+          880
+        ],
+        "cell_type": "wall",
+        "center": [
+          632,
+          848
+        ],
+        "col": 9,
+        "node_id": null,
+        "row": 12
+      },
+      "13,0": {
+        "bbox": [
+          24,
+          880,
+          88,
+          944
+        ],
+        "cell_type": "wall",
+        "center": [
+          56,
+          912
+        ],
+        "col": 0,
+        "node_id": null,
+        "row": 13
+      },
+      "13,1": {
+        "bbox": [
+          88,
+          880,
+          152,
+          944
+        ],
+        "cell_type": "wall",
+        "center": [
+          120,
+          912
+        ],
+        "col": 1,
+        "node_id": null,
+        "row": 13
+      },
+      "13,10": {
+        "bbox": [
+          664,
+          880,
+          728,
+          944
+        ],
+        "cell_type": "wall",
+        "center": [
+          696,
+          912
+        ],
+        "col": 10,
+        "node_id": null,
+        "row": 13
+      },
+      "13,11": {
+        "bbox": [
+          728,
+          880,
+          792,
+          944
+        ],
+        "cell_type": "corridor",
+        "center": [
+          760,
+          912
+        ],
+        "col": 11,
+        "node_id": null,
+        "row": 13
+      },
+      "13,12": {
+        "bbox": [
+          792,
+          880,
+          856,
+          944
+        ],
+        "cell_type": "wall",
+        "center": [
+          824,
+          912
+        ],
+        "col": 12,
+        "node_id": null,
+        "row": 13
+      },
+      "13,13": {
+        "bbox": [
+          856,
+          880,
+          920,
+          944
+        ],
+        "cell_type": "wall",
+        "center": [
+          888,
+          912
+        ],
+        "col": 13,
+        "node_id": null,
+        "row": 13
+      },
+      "13,14": {
+        "bbox": [
+          920,
+          880,
+          984,
+          944
+        ],
+        "cell_type": "wall",
+        "center": [
+          952,
+          912
+        ],
+        "col": 14,
+        "node_id": null,
+        "row": 13
+      },
+      "13,15": {
+        "bbox": [
+          984,
+          880,
+          1048,
+          944
+        ],
+        "cell_type": "wall",
+        "center": [
+          1016,
+          912
+        ],
+        "col": 15,
+        "node_id": null,
+        "row": 13
+      },
+      "13,16": {
+        "bbox": [
+          1048,
+          880,
+          1112,
+          944
+        ],
+        "cell_type": "wall",
+        "center": [
+          1080,
+          912
+        ],
+        "col": 16,
+        "node_id": null,
+        "row": 13
+      },
+      "13,2": {
+        "bbox": [
+          152,
+          880,
+          216,
+          944
+        ],
+        "cell_type": "wall",
+        "center": [
+          184,
+          912
+        ],
+        "col": 2,
+        "node_id": null,
+        "row": 13
+      },
+      "13,3": {
+        "bbox": [
+          216,
+          880,
+          280,
+          944
+        ],
+        "cell_type": "wall",
+        "center": [
+          248,
+          912
+        ],
+        "col": 3,
+        "node_id": null,
+        "row": 13
+      },
+      "13,4": {
+        "bbox": [
+          280,
+          880,
+          344,
+          944
+        ],
+        "cell_type": "wall",
+        "center": [
+          312,
+          912
+        ],
+        "col": 4,
+        "node_id": null,
+        "row": 13
+      },
+      "13,5": {
+        "bbox": [
+          344,
+          880,
+          408,
+          944
+        ],
+        "cell_type": "wall",
+        "center": [
+          376,
+          912
+        ],
+        "col": 5,
+        "node_id": null,
+        "row": 13
+      },
+      "13,6": {
+        "bbox": [
+          408,
+          880,
+          472,
+          944
+        ],
+        "cell_type": "wall",
+        "center": [
+          440,
+          912
+        ],
+        "col": 6,
+        "node_id": null,
+        "row": 13
+      },
+      "13,7": {
+        "bbox": [
+          472,
+          880,
+          536,
+          944
+        ],
+        "cell_type": "wall",
+        "center": [
+          504,
+          912
+        ],
+        "col": 7,
+        "node_id": null,
+        "row": 13
+      },
+      "13,8": {
+        "bbox": [
+          536,
+          880,
+          600,
+          944
+        ],
+        "cell_type": "wall",
+        "center": [
+          568,
+          912
+        ],
+        "col": 8,
+        "node_id": null,
+        "row": 13
+      },
+      "13,9": {
+        "bbox": [
+          600,
+          880,
+          664,
+          944
+        ],
+        "cell_type": "wall",
+        "center": [
+          632,
+          912
+        ],
+        "col": 9,
+        "node_id": null,
+        "row": 13
+      },
+      "14,0": {
+        "bbox": [
+          24,
+          944,
+          88,
+          1008
+        ],
+        "cell_type": "wall",
+        "center": [
+          56,
+          976
+        ],
+        "col": 0,
+        "node_id": null,
+        "row": 14
+      },
+      "14,1": {
+        "bbox": [
+          88,
+          944,
+          152,
+          1008
+        ],
+        "cell_type": "wall",
+        "center": [
+          120,
+          976
+        ],
+        "col": 1,
+        "node_id": null,
+        "row": 14
+      },
+      "14,10": {
+        "bbox": [
+          664,
+          944,
+          728,
+          1008
+        ],
+        "cell_type": "wall",
+        "center": [
+          696,
+          976
+        ],
+        "col": 10,
+        "node_id": null,
+        "row": 14
+      },
+      "14,11": {
+        "bbox": [
+          728,
+          944,
+          792,
+          1008
+        ],
+        "cell_type": "corridor",
+        "center": [
+          760,
+          976
+        ],
+        "col": 11,
+        "node_id": "J13",
+        "row": 14
+      },
+      "14,12": {
+        "bbox": [
+          792,
+          944,
+          856,
+          1008
+        ],
+        "cell_type": "corridor",
+        "center": [
+          824,
+          976
+        ],
+        "col": 12,
+        "node_id": "C16",
+        "row": 14
+      },
+      "14,13": {
+        "bbox": [
+          856,
+          944,
+          920,
+          1008
+        ],
+        "cell_type": "corridor",
+        "center": [
+          888,
+          976
+        ],
+        "col": 13,
+        "node_id": null,
+        "row": 14
+      },
+      "14,14": {
+        "bbox": [
+          920,
+          944,
+          984,
+          1008
+        ],
+        "cell_type": "entrance",
+        "center": [
+          952,
+          976
+        ],
+        "col": 14,
+        "node_id": "E2",
+        "row": 14
+      },
+      "14,15": {
+        "bbox": [
+          984,
+          944,
+          1048,
+          1008
+        ],
+        "cell_type": "wall",
+        "center": [
+          1016,
+          976
+        ],
+        "col": 15,
+        "node_id": null,
+        "row": 14
+      },
+      "14,16": {
+        "bbox": [
+          1048,
+          944,
+          1112,
+          1008
+        ],
+        "cell_type": "wall",
+        "center": [
+          1080,
+          976
+        ],
+        "col": 16,
+        "node_id": null,
+        "row": 14
+      },
+      "14,2": {
+        "bbox": [
+          152,
+          944,
+          216,
+          1008
+        ],
+        "cell_type": "wall",
+        "center": [
+          184,
+          976
+        ],
+        "col": 2,
+        "node_id": null,
+        "row": 14
+      },
+      "14,3": {
+        "bbox": [
+          216,
+          944,
+          280,
+          1008
+        ],
+        "cell_type": "wall",
+        "center": [
+          248,
+          976
+        ],
+        "col": 3,
+        "node_id": null,
+        "row": 14
+      },
+      "14,4": {
+        "bbox": [
+          280,
+          944,
+          344,
+          1008
+        ],
+        "cell_type": "wall",
+        "center": [
+          312,
+          976
+        ],
+        "col": 4,
+        "node_id": null,
+        "row": 14
+      },
+      "14,5": {
+        "bbox": [
+          344,
+          944,
+          408,
+          1008
+        ],
+        "cell_type": "wall",
+        "center": [
+          376,
+          976
+        ],
+        "col": 5,
+        "node_id": null,
+        "row": 14
+      },
+      "14,6": {
+        "bbox": [
+          408,
+          944,
+          472,
+          1008
+        ],
+        "cell_type": "wall",
+        "center": [
+          440,
+          976
+        ],
+        "col": 6,
+        "node_id": null,
+        "row": 14
+      },
+      "14,7": {
+        "bbox": [
+          472,
+          944,
+          536,
+          1008
+        ],
+        "cell_type": "wall",
+        "center": [
+          504,
+          976
+        ],
+        "col": 7,
+        "node_id": null,
+        "row": 14
+      },
+      "14,8": {
+        "bbox": [
+          536,
+          944,
+          600,
+          1008
+        ],
+        "cell_type": "wall",
+        "center": [
+          568,
+          976
+        ],
+        "col": 8,
+        "node_id": null,
+        "row": 14
+      },
+      "14,9": {
+        "bbox": [
+          600,
+          944,
+          664,
+          1008
+        ],
+        "cell_type": "wall",
+        "center": [
+          632,
+          976
+        ],
+        "col": 9,
+        "node_id": null,
+        "row": 14
+      },
+      "15,0": {
+        "bbox": [
+          24,
+          1008,
+          88,
+          1072
+        ],
+        "cell_type": "wall",
+        "center": [
+          56,
+          1040
+        ],
+        "col": 0,
+        "node_id": null,
+        "row": 15
+      },
+      "15,1": {
+        "bbox": [
+          88,
+          1008,
+          152,
+          1072
+        ],
+        "cell_type": "wall",
+        "center": [
+          120,
+          1040
+        ],
+        "col": 1,
+        "node_id": null,
+        "row": 15
+      },
+      "15,10": {
+        "bbox": [
+          664,
+          1008,
+          728,
+          1072
+        ],
+        "cell_type": "wall",
+        "center": [
+          696,
+          1040
+        ],
+        "col": 10,
+        "node_id": null,
+        "row": 15
+      },
+      "15,11": {
+        "bbox": [
+          728,
+          1008,
+          792,
+          1072
+        ],
+        "cell_type": "wall",
+        "center": [
+          760,
+          1040
+        ],
+        "col": 11,
+        "node_id": null,
+        "row": 15
+      },
+      "15,12": {
+        "bbox": [
+          792,
+          1008,
+          856,
+          1072
+        ],
+        "cell_type": "wall",
+        "center": [
+          824,
+          1040
+        ],
+        "col": 12,
+        "node_id": null,
+        "row": 15
+      },
+      "15,13": {
+        "bbox": [
+          856,
+          1008,
+          920,
+          1072
+        ],
+        "cell_type": "wall",
+        "center": [
+          888,
+          1040
+        ],
+        "col": 13,
+        "node_id": null,
+        "row": 15
+      },
+      "15,14": {
+        "bbox": [
+          920,
+          1008,
+          984,
+          1072
+        ],
+        "cell_type": "wall",
+        "center": [
+          952,
+          1040
+        ],
+        "col": 14,
+        "node_id": null,
+        "row": 15
+      },
+      "15,15": {
+        "bbox": [
+          984,
+          1008,
+          1048,
+          1072
+        ],
+        "cell_type": "wall",
+        "center": [
+          1016,
+          1040
+        ],
+        "col": 15,
+        "node_id": null,
+        "row": 15
+      },
+      "15,16": {
+        "bbox": [
+          1048,
+          1008,
+          1112,
+          1072
+        ],
+        "cell_type": "wall",
+        "center": [
+          1080,
+          1040
+        ],
+        "col": 16,
+        "node_id": null,
+        "row": 15
+      },
+      "15,2": {
+        "bbox": [
+          152,
+          1008,
+          216,
+          1072
+        ],
+        "cell_type": "wall",
+        "center": [
+          184,
+          1040
+        ],
+        "col": 2,
+        "node_id": null,
+        "row": 15
+      },
+      "15,3": {
+        "bbox": [
+          216,
+          1008,
+          280,
+          1072
+        ],
+        "cell_type": "wall",
+        "center": [
+          248,
+          1040
+        ],
+        "col": 3,
+        "node_id": null,
+        "row": 15
+      },
+      "15,4": {
+        "bbox": [
+          280,
+          1008,
+          344,
+          1072
+        ],
+        "cell_type": "wall",
+        "center": [
+          312,
+          1040
+        ],
+        "col": 4,
+        "node_id": null,
+        "row": 15
+      },
+      "15,5": {
+        "bbox": [
+          344,
+          1008,
+          408,
+          1072
+        ],
+        "cell_type": "wall",
+        "center": [
+          376,
+          1040
+        ],
+        "col": 5,
+        "node_id": null,
+        "row": 15
+      },
+      "15,6": {
+        "bbox": [
+          408,
+          1008,
+          472,
+          1072
+        ],
+        "cell_type": "wall",
+        "center": [
+          440,
+          1040
+        ],
+        "col": 6,
+        "node_id": null,
+        "row": 15
+      },
+      "15,7": {
+        "bbox": [
+          472,
+          1008,
+          536,
+          1072
+        ],
+        "cell_type": "wall",
+        "center": [
+          504,
+          1040
+        ],
+        "col": 7,
+        "node_id": null,
+        "row": 15
+      },
+      "15,8": {
+        "bbox": [
+          536,
+          1008,
+          600,
+          1072
+        ],
+        "cell_type": "wall",
+        "center": [
+          568,
+          1040
+        ],
+        "col": 8,
+        "node_id": null,
+        "row": 15
+      },
+      "15,9": {
+        "bbox": [
+          600,
+          1008,
+          664,
+          1072
+        ],
+        "cell_type": "wall",
+        "center": [
+          632,
+          1040
+        ],
+        "col": 9,
+        "node_id": null,
+        "row": 15
+      },
+      "16,0": {
+        "bbox": [
+          24,
+          1072,
+          88,
+          1136
+        ],
+        "cell_type": "wall",
+        "center": [
+          56,
+          1104
+        ],
+        "col": 0,
+        "node_id": null,
+        "row": 16
+      },
+      "16,1": {
+        "bbox": [
+          88,
+          1072,
+          152,
+          1136
+        ],
+        "cell_type": "wall",
+        "center": [
+          120,
+          1104
+        ],
+        "col": 1,
+        "node_id": null,
+        "row": 16
+      },
+      "16,10": {
+        "bbox": [
+          664,
+          1072,
+          728,
+          1136
+        ],
+        "cell_type": "wall",
+        "center": [
+          696,
+          1104
+        ],
+        "col": 10,
+        "node_id": null,
+        "row": 16
+      },
+      "16,11": {
+        "bbox": [
+          728,
+          1072,
+          792,
+          1136
+        ],
+        "cell_type": "wall",
+        "center": [
+          760,
+          1104
+        ],
+        "col": 11,
+        "node_id": null,
+        "row": 16
+      },
+      "16,12": {
+        "bbox": [
+          792,
+          1072,
+          856,
+          1136
+        ],
+        "cell_type": "wall",
+        "center": [
+          824,
+          1104
+        ],
+        "col": 12,
+        "node_id": null,
+        "row": 16
+      },
+      "16,13": {
+        "bbox": [
+          856,
+          1072,
+          920,
+          1136
+        ],
+        "cell_type": "wall",
+        "center": [
+          888,
+          1104
+        ],
+        "col": 13,
+        "node_id": null,
+        "row": 16
+      },
+      "16,14": {
+        "bbox": [
+          920,
+          1072,
+          984,
+          1136
+        ],
+        "cell_type": "wall",
+        "center": [
+          952,
+          1104
+        ],
+        "col": 14,
+        "node_id": null,
+        "row": 16
+      },
+      "16,15": {
+        "bbox": [
+          984,
+          1072,
+          1048,
+          1136
+        ],
+        "cell_type": "wall",
+        "center": [
+          1016,
+          1104
+        ],
+        "col": 15,
+        "node_id": null,
+        "row": 16
+      },
+      "16,16": {
+        "bbox": [
+          1048,
+          1072,
+          1112,
+          1136
+        ],
+        "cell_type": "wall",
+        "center": [
+          1080,
+          1104
+        ],
+        "col": 16,
+        "node_id": null,
+        "row": 16
+      },
+      "16,2": {
+        "bbox": [
+          152,
+          1072,
+          216,
+          1136
+        ],
+        "cell_type": "wall",
+        "center": [
+          184,
+          1104
+        ],
+        "col": 2,
+        "node_id": null,
+        "row": 16
+      },
+      "16,3": {
+        "bbox": [
+          216,
+          1072,
+          280,
+          1136
+        ],
+        "cell_type": "wall",
+        "center": [
+          248,
+          1104
+        ],
+        "col": 3,
+        "node_id": null,
+        "row": 16
+      },
+      "16,4": {
+        "bbox": [
+          280,
+          1072,
+          344,
+          1136
+        ],
+        "cell_type": "wall",
+        "center": [
+          312,
+          1104
+        ],
+        "col": 4,
+        "node_id": null,
+        "row": 16
+      },
+      "16,5": {
+        "bbox": [
+          344,
+          1072,
+          408,
+          1136
+        ],
+        "cell_type": "wall",
+        "center": [
+          376,
+          1104
+        ],
+        "col": 5,
+        "node_id": null,
+        "row": 16
+      },
+      "16,6": {
+        "bbox": [
+          408,
+          1072,
+          472,
+          1136
+        ],
+        "cell_type": "wall",
+        "center": [
+          440,
+          1104
+        ],
+        "col": 6,
+        "node_id": null,
+        "row": 16
+      },
+      "16,7": {
+        "bbox": [
+          472,
+          1072,
+          536,
+          1136
+        ],
+        "cell_type": "wall",
+        "center": [
+          504,
+          1104
+        ],
+        "col": 7,
+        "node_id": null,
+        "row": 16
+      },
+      "16,8": {
+        "bbox": [
+          536,
+          1072,
+          600,
+          1136
+        ],
+        "cell_type": "wall",
+        "center": [
+          568,
+          1104
+        ],
+        "col": 8,
+        "node_id": null,
+        "row": 16
+      },
+      "16,9": {
+        "bbox": [
+          600,
+          1072,
+          664,
+          1136
+        ],
+        "cell_type": "wall",
+        "center": [
+          632,
+          1104
+        ],
+        "col": 9,
+        "node_id": null,
+        "row": 16
+      },
+      "2,0": {
+        "bbox": [
+          24,
+          176,
+          88,
+          240
+        ],
+        "cell_type": "wall",
+        "center": [
+          56,
+          208
+        ],
+        "col": 0,
+        "node_id": null,
+        "row": 2
+      },
+      "2,1": {
+        "bbox": [
+          88,
+          176,
+          152,
+          240
+        ],
+        "cell_type": "wall",
+        "center": [
+          120,
+          208
+        ],
+        "col": 1,
+        "node_id": null,
+        "row": 2
+      },
+      "2,10": {
+        "bbox": [
+          664,
+          176,
+          728,
+          240
+        ],
+        "cell_type": "wall",
+        "center": [
+          696,
+          208
+        ],
+        "col": 10,
+        "node_id": null,
+        "row": 2
+      },
+      "2,11": {
+        "bbox": [
+          728,
+          176,
+          792,
+          240
+        ],
+        "cell_type": "entrance",
+        "center": [
+          760,
+          208
+        ],
+        "col": 11,
+        "node_id": "E1",
+        "row": 2
+      },
+      "2,12": {
+        "bbox": [
+          792,
+          176,
+          856,
+          240
+        ],
+        "cell_type": "corridor",
+        "center": [
+          824,
+          208
+        ],
+        "col": 12,
+        "node_id": "C1",
+        "row": 2
+      },
+      "2,13": {
+        "bbox": [
+          856,
+          176,
+          920,
+          240
+        ],
+        "cell_type": "corridor",
+        "center": [
+          888,
+          208
+        ],
+        "col": 13,
+        "node_id": null,
+        "row": 2
+      },
+      "2,14": {
+        "bbox": [
+          920,
+          176,
+          984,
+          240
+        ],
+        "cell_type": "corridor",
+        "center": [
+          952,
+          208
+        ],
+        "col": 14,
+        "node_id": "J1",
+        "row": 2
+      },
+      "2,15": {
+        "bbox": [
+          984,
+          176,
+          1048,
+          240
+        ],
+        "cell_type": "wall",
+        "center": [
+          1016,
+          208
+        ],
+        "col": 15,
+        "node_id": null,
+        "row": 2
+      },
+      "2,16": {
+        "bbox": [
+          1048,
+          176,
+          1112,
+          240
+        ],
+        "cell_type": "wall",
+        "center": [
+          1080,
+          208
+        ],
+        "col": 16,
+        "node_id": null,
+        "row": 2
+      },
+      "2,2": {
+        "bbox": [
+          152,
+          176,
+          216,
+          240
+        ],
+        "cell_type": "wall",
+        "center": [
+          184,
+          208
+        ],
+        "col": 2,
+        "node_id": null,
+        "row": 2
+      },
+      "2,3": {
+        "bbox": [
+          216,
+          176,
+          280,
+          240
+        ],
+        "cell_type": "wall",
+        "center": [
+          248,
+          208
+        ],
+        "col": 3,
+        "node_id": null,
+        "row": 2
+      },
+      "2,4": {
+        "bbox": [
+          280,
+          176,
+          344,
+          240
+        ],
+        "cell_type": "wall",
+        "center": [
+          312,
+          208
+        ],
+        "col": 4,
+        "node_id": null,
+        "row": 2
+      },
+      "2,5": {
+        "bbox": [
+          344,
+          176,
+          408,
+          240
+        ],
+        "cell_type": "wall",
+        "center": [
+          376,
+          208
+        ],
+        "col": 5,
+        "node_id": null,
+        "row": 2
+      },
+      "2,6": {
+        "bbox": [
+          408,
+          176,
+          472,
+          240
+        ],
+        "cell_type": "wall",
+        "center": [
+          440,
+          208
+        ],
+        "col": 6,
+        "node_id": null,
+        "row": 2
+      },
+      "2,7": {
+        "bbox": [
+          472,
+          176,
+          536,
+          240
+        ],
+        "cell_type": "wall",
+        "center": [
+          504,
+          208
+        ],
+        "col": 7,
+        "node_id": null,
+        "row": 2
+      },
+      "2,8": {
+        "bbox": [
+          536,
+          176,
+          600,
+          240
+        ],
+        "cell_type": "wall",
+        "center": [
+          568,
+          208
+        ],
+        "col": 8,
+        "node_id": null,
+        "row": 2
+      },
+      "2,9": {
+        "bbox": [
+          600,
+          176,
+          664,
+          240
+        ],
+        "cell_type": "wall",
+        "center": [
+          632,
+          208
+        ],
+        "col": 9,
+        "node_id": null,
+        "row": 2
+      },
+      "3,0": {
+        "bbox": [
+          24,
+          240,
+          88,
+          304
+        ],
+        "cell_type": "wall",
+        "center": [
+          56,
+          272
+        ],
+        "col": 0,
+        "node_id": null,
+        "row": 3
+      },
+      "3,1": {
+        "bbox": [
+          88,
+          240,
+          152,
+          304
+        ],
+        "cell_type": "wall",
+        "center": [
+          120,
+          272
+        ],
+        "col": 1,
+        "node_id": null,
+        "row": 3
+      },
+      "3,10": {
+        "bbox": [
+          664,
+          240,
+          728,
+          304
+        ],
+        "cell_type": "wall",
+        "center": [
+          696,
+          272
+        ],
+        "col": 10,
+        "node_id": null,
+        "row": 3
+      },
+      "3,11": {
+        "bbox": [
+          728,
+          240,
+          792,
+          304
+        ],
+        "cell_type": "wall",
+        "center": [
+          760,
+          272
+        ],
+        "col": 11,
+        "node_id": null,
+        "row": 3
+      },
+      "3,12": {
+        "bbox": [
+          792,
+          240,
+          856,
+          304
+        ],
+        "cell_type": "wall",
+        "center": [
+          824,
+          272
+        ],
+        "col": 12,
+        "node_id": null,
+        "row": 3
+      },
+      "3,13": {
+        "bbox": [
+          856,
+          240,
+          920,
+          304
+        ],
+        "cell_type": "wall",
+        "center": [
+          888,
+          272
+        ],
+        "col": 13,
+        "node_id": null,
+        "row": 3
+      },
+      "3,14": {
+        "bbox": [
+          920,
+          240,
+          984,
+          304
+        ],
+        "cell_type": "corridor",
+        "center": [
+          952,
+          272
+        ],
+        "col": 14,
+        "node_id": "C2",
+        "row": 3
+      },
+      "3,15": {
+        "bbox": [
+          984,
+          240,
+          1048,
+          304
+        ],
+        "cell_type": "wall",
+        "center": [
+          1016,
+          272
+        ],
+        "col": 15,
+        "node_id": null,
+        "row": 3
+      },
+      "3,16": {
+        "bbox": [
+          1048,
+          240,
+          1112,
+          304
+        ],
+        "cell_type": "wall",
+        "center": [
+          1080,
+          272
+        ],
+        "col": 16,
+        "node_id": null,
+        "row": 3
+      },
+      "3,2": {
+        "bbox": [
+          152,
+          240,
+          216,
+          304
+        ],
+        "cell_type": "wall",
+        "center": [
+          184,
+          272
+        ],
+        "col": 2,
+        "node_id": null,
+        "row": 3
+      },
+      "3,3": {
+        "bbox": [
+          216,
+          240,
+          280,
+          304
+        ],
+        "cell_type": "wall",
+        "center": [
+          248,
+          272
+        ],
+        "col": 3,
+        "node_id": null,
+        "row": 3
+      },
+      "3,4": {
+        "bbox": [
+          280,
+          240,
+          344,
+          304
+        ],
+        "cell_type": "wall",
+        "center": [
+          312,
+          272
+        ],
+        "col": 4,
+        "node_id": null,
+        "row": 3
+      },
+      "3,5": {
+        "bbox": [
+          344,
+          240,
+          408,
+          304
+        ],
+        "cell_type": "wall",
+        "center": [
+          376,
+          272
+        ],
+        "col": 5,
+        "node_id": null,
+        "row": 3
+      },
+      "3,6": {
+        "bbox": [
+          408,
+          240,
+          472,
+          304
+        ],
+        "cell_type": "wall",
+        "center": [
+          440,
+          272
+        ],
+        "col": 6,
+        "node_id": null,
+        "row": 3
+      },
+      "3,7": {
+        "bbox": [
+          472,
+          240,
+          536,
+          304
+        ],
+        "cell_type": "wall",
+        "center": [
+          504,
+          272
+        ],
+        "col": 7,
+        "node_id": null,
+        "row": 3
+      },
+      "3,8": {
+        "bbox": [
+          536,
+          240,
+          600,
+          304
+        ],
+        "cell_type": "wall",
+        "center": [
+          568,
+          272
+        ],
+        "col": 8,
+        "node_id": null,
+        "row": 3
+      },
+      "3,9": {
+        "bbox": [
+          600,
+          240,
+          664,
+          304
+        ],
+        "cell_type": "wall",
+        "center": [
+          632,
+          272
+        ],
+        "col": 9,
+        "node_id": null,
+        "row": 3
+      },
+      "4,0": {
+        "bbox": [
+          24,
+          304,
+          88,
+          368
+        ],
+        "cell_type": "wall",
+        "center": [
+          56,
+          336
+        ],
+        "col": 0,
+        "node_id": null,
+        "row": 4
+      },
+      "4,1": {
+        "bbox": [
+          88,
+          304,
+          152,
+          368
+        ],
+        "cell_type": "wall",
+        "center": [
+          120,
+          336
+        ],
+        "col": 1,
+        "node_id": null,
+        "row": 4
+      },
+      "4,10": {
+        "bbox": [
+          664,
+          304,
+          728,
+          368
+        ],
+        "cell_type": "wall",
+        "center": [
+          696,
+          336
+        ],
+        "col": 10,
+        "node_id": null,
+        "row": 4
+      },
+      "4,11": {
+        "bbox": [
+          728,
+          304,
+          792,
+          368
+        ],
+        "cell_type": "wall",
+        "center": [
+          760,
+          336
+        ],
+        "col": 11,
+        "node_id": null,
+        "row": 4
+      },
+      "4,12": {
+        "bbox": [
+          792,
+          304,
+          856,
+          368
+        ],
+        "cell_type": "wall",
+        "center": [
+          824,
+          336
+        ],
+        "col": 12,
+        "node_id": null,
+        "row": 4
+      },
+      "4,13": {
+        "bbox": [
+          856,
+          304,
+          920,
+          368
+        ],
+        "cell_type": "wall",
+        "center": [
+          888,
+          336
+        ],
+        "col": 13,
+        "node_id": null,
+        "row": 4
+      },
+      "4,14": {
+        "bbox": [
+          920,
+          304,
+          984,
+          368
+        ],
+        "cell_type": "corridor",
+        "center": [
+          952,
+          336
+        ],
+        "col": 14,
+        "node_id": null,
+        "row": 4
+      },
+      "4,15": {
+        "bbox": [
+          984,
+          304,
+          1048,
+          368
+        ],
+        "cell_type": "wall",
+        "center": [
+          1016,
+          336
+        ],
+        "col": 15,
+        "node_id": null,
+        "row": 4
+      },
+      "4,16": {
+        "bbox": [
+          1048,
+          304,
+          1112,
+          368
+        ],
+        "cell_type": "wall",
+        "center": [
+          1080,
+          336
+        ],
+        "col": 16,
+        "node_id": null,
+        "row": 4
+      },
+      "4,2": {
+        "bbox": [
+          152,
+          304,
+          216,
+          368
+        ],
+        "cell_type": "wall",
+        "center": [
+          184,
+          336
+        ],
+        "col": 2,
+        "node_id": null,
+        "row": 4
+      },
+      "4,3": {
+        "bbox": [
+          216,
+          304,
+          280,
+          368
+        ],
+        "cell_type": "wall",
+        "center": [
+          248,
+          336
+        ],
+        "col": 3,
+        "node_id": null,
+        "row": 4
+      },
+      "4,4": {
+        "bbox": [
+          280,
+          304,
+          344,
+          368
+        ],
+        "cell_type": "wall",
+        "center": [
+          312,
+          336
+        ],
+        "col": 4,
+        "node_id": null,
+        "row": 4
+      },
+      "4,5": {
+        "bbox": [
+          344,
+          304,
+          408,
+          368
+        ],
+        "cell_type": "wall",
+        "center": [
+          376,
+          336
+        ],
+        "col": 5,
+        "node_id": null,
+        "row": 4
+      },
+      "4,6": {
+        "bbox": [
+          408,
+          304,
+          472,
+          368
+        ],
+        "cell_type": "wall",
+        "center": [
+          440,
+          336
+        ],
+        "col": 6,
+        "node_id": null,
+        "row": 4
+      },
+      "4,7": {
+        "bbox": [
+          472,
+          304,
+          536,
+          368
+        ],
+        "cell_type": "wall",
+        "center": [
+          504,
+          336
+        ],
+        "col": 7,
+        "node_id": null,
+        "row": 4
+      },
+      "4,8": {
+        "bbox": [
+          536,
+          304,
+          600,
+          368
+        ],
+        "cell_type": "wall",
+        "center": [
+          568,
+          336
+        ],
+        "col": 8,
+        "node_id": null,
+        "row": 4
+      },
+      "4,9": {
+        "bbox": [
+          600,
+          304,
+          664,
+          368
+        ],
+        "cell_type": "wall",
+        "center": [
+          632,
+          336
+        ],
+        "col": 9,
+        "node_id": null,
+        "row": 4
+      },
+      "5,0": {
+        "bbox": [
+          24,
+          368,
+          88,
+          432
+        ],
+        "cell_type": "wall",
+        "center": [
+          56,
+          400
+        ],
+        "col": 0,
+        "node_id": null,
+        "row": 5
+      },
+      "5,1": {
+        "bbox": [
+          88,
+          368,
+          152,
+          432
+        ],
+        "cell_type": "wall",
+        "center": [
+          120,
+          400
+        ],
+        "col": 1,
+        "node_id": null,
+        "row": 5
+      },
+      "5,10": {
+        "bbox": [
+          664,
+          368,
+          728,
+          432
+        ],
+        "cell_type": "corridor",
+        "center": [
+          696,
+          400
+        ],
+        "col": 10,
+        "node_id": null,
+        "row": 5
+      },
+      "5,11": {
+        "bbox": [
+          728,
+          368,
+          792,
+          432
+        ],
+        "cell_type": "corridor",
+        "center": [
+          760,
+          400
+        ],
+        "col": 11,
+        "node_id": "J5",
+        "row": 5
+      },
+      "5,12": {
+        "bbox": [
+          792,
+          368,
+          856,
+          432
+        ],
+        "cell_type": "wall",
+        "center": [
+          824,
+          400
+        ],
+        "col": 12,
+        "node_id": null,
+        "row": 5
+      },
+      "5,13": {
+        "bbox": [
+          856,
+          368,
+          920,
+          432
+        ],
+        "cell_type": "wall",
+        "center": [
+          888,
+          400
+        ],
+        "col": 13,
+        "node_id": null,
+        "row": 5
+      },
+      "5,14": {
+        "bbox": [
+          920,
+          368,
+          984,
+          432
+        ],
+        "cell_type": "corridor",
+        "center": [
+          952,
+          400
+        ],
+        "col": 14,
+        "node_id": "J6",
+        "row": 5
+      },
+      "5,15": {
+        "bbox": [
+          984,
+          368,
+          1048,
+          432
+        ],
+        "cell_type": "wall",
+        "center": [
+          1016,
+          400
+        ],
+        "col": 15,
+        "node_id": null,
+        "row": 5
+      },
+      "5,16": {
+        "bbox": [
+          1048,
+          368,
+          1112,
+          432
+        ],
+        "cell_type": "wall",
+        "center": [
+          1080,
+          400
+        ],
+        "col": 16,
+        "node_id": null,
+        "row": 5
+      },
+      "5,2": {
+        "bbox": [
+          152,
+          368,
+          216,
+          432
+        ],
+        "cell_type": "corridor",
+        "center": [
+          184,
+          400
+        ],
+        "col": 2,
+        "node_id": "J2",
+        "row": 5
+      },
+      "5,3": {
+        "bbox": [
+          216,
+          368,
+          280,
+          432
+        ],
+        "cell_type": "corridor",
+        "center": [
+          248,
+          400
+        ],
+        "col": 3,
+        "node_id": "C3",
+        "row": 5
+      },
+      "5,4": {
+        "bbox": [
+          280,
+          368,
+          344,
+          432
+        ],
+        "cell_type": "corridor",
+        "center": [
+          312,
+          400
+        ],
+        "col": 4,
+        "node_id": null,
+        "row": 5
+      },
+      "5,5": {
+        "bbox": [
+          344,
+          368,
+          408,
+          432
+        ],
+        "cell_type": "corridor",
+        "center": [
+          376,
+          400
+        ],
+        "col": 5,
+        "node_id": "J3",
+        "row": 5
+      },
+      "5,6": {
+        "bbox": [
+          408,
+          368,
+          472,
+          432
+        ],
+        "cell_type": "corridor",
+        "center": [
+          440,
+          400
+        ],
+        "col": 6,
+        "node_id": "C5",
+        "row": 5
+      },
+      "5,7": {
+        "bbox": [
+          472,
+          368,
+          536,
+          432
+        ],
+        "cell_type": "ramp",
+        "center": [
+          504,
+          400
+        ],
+        "col": 7,
+        "node_id": null,
+        "row": 5
+      },
+      "5,8": {
+        "bbox": [
+          536,
+          368,
+          600,
+          432
+        ],
+        "cell_type": "corridor",
+        "center": [
+          568,
+          400
+        ],
+        "col": 8,
+        "node_id": "J4",
+        "row": 5
+      },
+      "5,9": {
+        "bbox": [
+          600,
+          368,
+          664,
+          432
+        ],
+        "cell_type": "corridor",
+        "center": [
+          632,
+          400
+        ],
+        "col": 9,
+        "node_id": "C7",
+        "row": 5
+      },
+      "6,0": {
+        "bbox": [
+          24,
+          432,
+          88,
+          496
+        ],
+        "cell_type": "wall",
+        "center": [
+          56,
+          464
+        ],
+        "col": 0,
+        "node_id": null,
+        "row": 6
+      },
+      "6,1": {
+        "bbox": [
+          88,
+          432,
+          152,
+          496
+        ],
+        "cell_type": "wall",
+        "center": [
+          120,
+          464
+        ],
+        "col": 1,
+        "node_id": null,
+        "row": 6
+      },
+      "6,10": {
+        "bbox": [
+          664,
+          432,
+          728,
+          496
+        ],
+        "cell_type": "wall",
+        "center": [
+          696,
+          464
+        ],
+        "col": 10,
+        "node_id": null,
+        "row": 6
+      },
+      "6,11": {
+        "bbox": [
+          728,
+          432,
+          792,
+          496
+        ],
+        "cell_type": "corridor",
+        "center": [
+          760,
+          464
+        ],
+        "col": 11,
+        "node_id": "C8",
+        "row": 6
+      },
+      "6,12": {
+        "bbox": [
+          792,
+          432,
+          856,
+          496
+        ],
+        "cell_type": "wall",
+        "center": [
+          824,
+          464
+        ],
+        "col": 12,
+        "node_id": null,
+        "row": 6
+      },
+      "6,13": {
+        "bbox": [
+          856,
+          432,
+          920,
+          496
+        ],
+        "cell_type": "wall",
+        "center": [
+          888,
+          464
+        ],
+        "col": 13,
+        "node_id": null,
+        "row": 6
+      },
+      "6,14": {
+        "bbox": [
+          920,
+          432,
+          984,
+          496
+        ],
+        "cell_type": "corridor",
+        "center": [
+          952,
+          464
+        ],
+        "col": 14,
+        "node_id": "C9",
+        "row": 6
+      },
+      "6,15": {
+        "bbox": [
+          984,
+          432,
+          1048,
+          496
+        ],
+        "cell_type": "wall",
+        "center": [
+          1016,
+          464
+        ],
+        "col": 15,
+        "node_id": null,
+        "row": 6
+      },
+      "6,16": {
+        "bbox": [
+          1048,
+          432,
+          1112,
+          496
+        ],
+        "cell_type": "wall",
+        "center": [
+          1080,
+          464
+        ],
+        "col": 16,
+        "node_id": null,
+        "row": 6
+      },
+      "6,2": {
+        "bbox": [
+          152,
+          432,
+          216,
+          496
+        ],
+        "cell_type": "corridor",
+        "center": [
+          184,
+          464
+        ],
+        "col": 2,
+        "node_id": "C4",
+        "row": 6
+      },
+      "6,3": {
+        "bbox": [
+          216,
+          432,
+          280,
+          496
+        ],
+        "cell_type": "wall",
+        "center": [
+          248,
+          464
+        ],
+        "col": 3,
+        "node_id": null,
+        "row": 6
+      },
+      "6,4": {
+        "bbox": [
+          280,
+          432,
+          344,
+          496
+        ],
+        "cell_type": "wall",
+        "center": [
+          312,
+          464
+        ],
+        "col": 4,
+        "node_id": null,
+        "row": 6
+      },
+      "6,5": {
+        "bbox": [
+          344,
+          432,
+          408,
+          496
+        ],
+        "cell_type": "corridor",
+        "center": [
+          376,
+          464
+        ],
+        "col": 5,
+        "node_id": "C6",
+        "row": 6
+      },
+      "6,6": {
+        "bbox": [
+          408,
+          432,
+          472,
+          496
+        ],
+        "cell_type": "wall",
+        "center": [
+          440,
+          464
+        ],
+        "col": 6,
+        "node_id": null,
+        "row": 6
+      },
+      "6,7": {
+        "bbox": [
+          472,
+          432,
+          536,
+          496
+        ],
+        "cell_type": "wall",
+        "center": [
+          504,
+          464
+        ],
+        "col": 7,
+        "node_id": null,
+        "row": 6
+      },
+      "6,8": {
+        "bbox": [
+          536,
+          432,
+          600,
+          496
+        ],
+        "cell_type": "wall",
+        "center": [
+          568,
+          464
+        ],
+        "col": 8,
+        "node_id": null,
+        "row": 6
+      },
+      "6,9": {
+        "bbox": [
+          600,
+          432,
+          664,
+          496
+        ],
+        "cell_type": "wall",
+        "center": [
+          632,
+          464
+        ],
+        "col": 9,
+        "node_id": null,
+        "row": 6
+      },
+      "7,0": {
+        "bbox": [
+          24,
+          496,
+          88,
+          560
+        ],
+        "cell_type": "wall",
+        "center": [
+          56,
+          528
+        ],
+        "col": 0,
+        "node_id": null,
+        "row": 7
+      },
+      "7,1": {
+        "bbox": [
+          88,
+          496,
+          152,
+          560
+        ],
+        "cell_type": "wall",
+        "center": [
+          120,
+          528
+        ],
+        "col": 1,
+        "node_id": null,
+        "row": 7
+      },
+      "7,10": {
+        "bbox": [
+          664,
+          496,
+          728,
+          560
+        ],
+        "cell_type": "wall",
+        "center": [
+          696,
+          528
+        ],
+        "col": 10,
+        "node_id": null,
+        "row": 7
+      },
+      "7,11": {
+        "bbox": [
+          728,
+          496,
+          792,
+          560
+        ],
+        "cell_type": "corridor",
+        "center": [
+          760,
+          528
+        ],
+        "col": 11,
+        "node_id": null,
+        "row": 7
+      },
+      "7,12": {
+        "bbox": [
+          792,
+          496,
+          856,
+          560
+        ],
+        "cell_type": "wall",
+        "center": [
+          824,
+          528
+        ],
+        "col": 12,
+        "node_id": null,
+        "row": 7
+      },
+      "7,13": {
+        "bbox": [
+          856,
+          496,
+          920,
+          560
+        ],
+        "cell_type": "wall",
+        "center": [
+          888,
+          528
+        ],
+        "col": 13,
+        "node_id": null,
+        "row": 7
+      },
+      "7,14": {
+        "bbox": [
+          920,
+          496,
+          984,
+          560
+        ],
+        "cell_type": "corridor",
+        "center": [
+          952,
+          528
+        ],
+        "col": 14,
+        "node_id": null,
+        "row": 7
+      },
+      "7,15": {
+        "bbox": [
+          984,
+          496,
+          1048,
+          560
+        ],
+        "cell_type": "wall",
+        "center": [
+          1016,
+          528
+        ],
+        "col": 15,
+        "node_id": null,
+        "row": 7
+      },
+      "7,16": {
+        "bbox": [
+          1048,
+          496,
+          1112,
+          560
+        ],
+        "cell_type": "wall",
+        "center": [
+          1080,
+          528
+        ],
+        "col": 16,
+        "node_id": null,
+        "row": 7
+      },
+      "7,2": {
+        "bbox": [
+          152,
+          496,
+          216,
+          560
+        ],
+        "cell_type": "corridor",
+        "center": [
+          184,
+          528
+        ],
+        "col": 2,
+        "node_id": null,
+        "row": 7
+      },
+      "7,3": {
+        "bbox": [
+          216,
+          496,
+          280,
+          560
+        ],
+        "cell_type": "wall",
+        "center": [
+          248,
+          528
+        ],
+        "col": 3,
+        "node_id": null,
+        "row": 7
+      },
+      "7,4": {
+        "bbox": [
+          280,
+          496,
+          344,
+          560
+        ],
+        "cell_type": "wall",
+        "center": [
+          312,
+          528
+        ],
+        "col": 4,
+        "node_id": null,
+        "row": 7
+      },
+      "7,5": {
+        "bbox": [
+          344,
+          496,
+          408,
+          560
+        ],
+        "cell_type": "corridor",
+        "center": [
+          376,
+          528
+        ],
+        "col": 5,
+        "node_id": null,
+        "row": 7
+      },
+      "7,6": {
+        "bbox": [
+          408,
+          496,
+          472,
+          560
+        ],
+        "cell_type": "wall",
+        "center": [
+          440,
+          528
+        ],
+        "col": 6,
+        "node_id": null,
+        "row": 7
+      },
+      "7,7": {
+        "bbox": [
+          472,
+          496,
+          536,
+          560
+        ],
+        "cell_type": "wall",
+        "center": [
+          504,
+          528
+        ],
+        "col": 7,
+        "node_id": null,
+        "row": 7
+      },
+      "7,8": {
+        "bbox": [
+          536,
+          496,
+          600,
+          560
+        ],
+        "cell_type": "wall",
+        "center": [
+          568,
+          528
+        ],
+        "col": 8,
+        "node_id": null,
+        "row": 7
+      },
+      "7,9": {
+        "bbox": [
+          600,
+          496,
+          664,
+          560
+        ],
+        "cell_type": "wall",
+        "center": [
+          632,
+          528
+        ],
+        "col": 9,
+        "node_id": null,
+        "row": 7
+      },
+      "8,0": {
+        "bbox": [
+          24,
+          560,
+          88,
+          624
+        ],
+        "cell_type": "wall",
+        "center": [
+          56,
+          592
+        ],
+        "col": 0,
+        "node_id": null,
+        "row": 8
+      },
+      "8,1": {
+        "bbox": [
+          88,
+          560,
+          152,
+          624
+        ],
+        "cell_type": "wall",
+        "center": [
+          120,
+          592
+        ],
+        "col": 1,
+        "node_id": null,
+        "row": 8
+      },
+      "8,10": {
+        "bbox": [
+          664,
+          560,
+          728,
+          624
+        ],
+        "cell_type": "wall",
+        "center": [
+          696,
+          592
+        ],
+        "col": 10,
+        "node_id": null,
+        "row": 8
+      },
+      "8,11": {
+        "bbox": [
+          728,
+          560,
+          792,
+          624
+        ],
+        "cell_type": "corridor",
+        "center": [
+          760,
+          592
+        ],
+        "col": 11,
+        "node_id": "J9",
+        "row": 8
+      },
+      "8,12": {
+        "bbox": [
+          792,
+          560,
+          856,
+          624
+        ],
+        "cell_type": "corridor",
+        "center": [
+          824,
+          592
+        ],
+        "col": 12,
+        "node_id": "C12",
+        "row": 8
+      },
+      "8,13": {
+        "bbox": [
+          856,
+          560,
+          920,
+          624
+        ],
+        "cell_type": "narrow_door",
+        "center": [
+          888,
+          592
+        ],
+        "col": 13,
+        "node_id": null,
+        "row": 8
+      },
+      "8,14": {
+        "bbox": [
+          920,
+          560,
+          984,
+          624
+        ],
+        "cell_type": "corridor",
+        "center": [
+          952,
+          592
+        ],
+        "col": 14,
+        "node_id": "J10",
+        "row": 8
+      },
+      "8,15": {
+        "bbox": [
+          984,
+          560,
+          1048,
+          624
+        ],
+        "cell_type": "wall",
+        "center": [
+          1016,
+          592
+        ],
+        "col": 15,
+        "node_id": null,
+        "row": 8
+      },
+      "8,16": {
+        "bbox": [
+          1048,
+          560,
+          1112,
+          624
+        ],
+        "cell_type": "wall",
+        "center": [
+          1080,
+          592
+        ],
+        "col": 16,
+        "node_id": null,
+        "row": 8
+      },
+      "8,2": {
+        "bbox": [
+          152,
+          560,
+          216,
+          624
+        ],
+        "cell_type": "start",
+        "center": [
+          184,
+          592
+        ],
+        "col": 2,
+        "node_id": "S",
+        "row": 8
+      },
+      "8,3": {
+        "bbox": [
+          216,
+          560,
+          280,
+          624
+        ],
+        "cell_type": "corridor",
+        "center": [
+          248,
+          592
+        ],
+        "col": 3,
+        "node_id": "C10",
+        "row": 8
+      },
+      "8,4": {
+        "bbox": [
+          280,
+          560,
+          344,
+          624
+        ],
+        "cell_type": "elevator_working",
+        "center": [
+          312,
+          592
+        ],
+        "col": 4,
+        "node_id": null,
+        "row": 8
+      },
+      "8,5": {
+        "bbox": [
+          344,
+          560,
+          408,
+          624
+        ],
+        "cell_type": "corridor",
+        "center": [
+          376,
+          592
+        ],
+        "col": 5,
+        "node_id": "J7",
+        "row": 8
+      },
+      "8,6": {
+        "bbox": [
+          408,
+          560,
+          472,
+          624
+        ],
+        "cell_type": "corridor",
+        "center": [
+          440,
+          592
+        ],
+        "col": 6,
+        "node_id": "C11",
+        "row": 8
+      },
+      "8,7": {
+        "bbox": [
+          472,
+          560,
+          536,
+          624
+        ],
+        "cell_type": "ramp",
+        "center": [
+          504,
+          592
+        ],
+        "col": 7,
+        "node_id": null,
+        "row": 8
+      },
+      "8,8": {
+        "bbox": [
+          536,
+          560,
+          600,
+          624
+        ],
+        "cell_type": "corridor",
+        "center": [
+          568,
+          592
+        ],
+        "col": 8,
+        "node_id": "J8",
+        "row": 8
+      },
+      "8,9": {
+        "bbox": [
+          600,
+          560,
+          664,
+          624
+        ],
+        "cell_type": "wall",
+        "center": [
+          632,
+          592
+        ],
+        "col": 9,
+        "node_id": null,
+        "row": 8
+      },
+      "9,0": {
+        "bbox": [
+          24,
+          624,
+          88,
+          688
+        ],
+        "cell_type": "wall",
+        "center": [
+          56,
+          656
+        ],
+        "col": 0,
+        "node_id": null,
+        "row": 9
+      },
+      "9,1": {
+        "bbox": [
+          88,
+          624,
+          152,
+          688
+        ],
+        "cell_type": "wall",
+        "center": [
+          120,
+          656
+        ],
+        "col": 1,
+        "node_id": null,
+        "row": 9
+      },
+      "9,10": {
+        "bbox": [
+          664,
+          624,
+          728,
+          688
+        ],
+        "cell_type": "wall",
+        "center": [
+          696,
+          656
+        ],
+        "col": 10,
+        "node_id": null,
+        "row": 9
+      },
+      "9,11": {
+        "bbox": [
+          728,
+          624,
+          792,
+          688
+        ],
+        "cell_type": "corridor",
+        "center": [
+          760,
+          656
+        ],
+        "col": 11,
+        "node_id": "C13",
+        "row": 9
+      },
+      "9,12": {
+        "bbox": [
+          792,
+          624,
+          856,
+          688
+        ],
+        "cell_type": "wall",
+        "center": [
+          824,
+          656
+        ],
+        "col": 12,
+        "node_id": null,
+        "row": 9
+      },
+      "9,13": {
+        "bbox": [
+          856,
+          624,
+          920,
+          688
+        ],
+        "cell_type": "wall",
+        "center": [
+          888,
+          656
+        ],
+        "col": 13,
+        "node_id": null,
+        "row": 9
+      },
+      "9,14": {
+        "bbox": [
+          920,
+          624,
+          984,
+          688
+        ],
+        "cell_type": "wall",
+        "center": [
+          952,
+          656
+        ],
+        "col": 14,
+        "node_id": null,
+        "row": 9
+      },
+      "9,15": {
+        "bbox": [
+          984,
+          624,
+          1048,
+          688
+        ],
+        "cell_type": "wall",
+        "center": [
+          1016,
+          656
+        ],
+        "col": 15,
+        "node_id": null,
+        "row": 9
+      },
+      "9,16": {
+        "bbox": [
+          1048,
+          624,
+          1112,
+          688
+        ],
+        "cell_type": "wall",
+        "center": [
+          1080,
+          656
+        ],
+        "col": 16,
+        "node_id": null,
+        "row": 9
+      },
+      "9,2": {
+        "bbox": [
+          152,
+          624,
+          216,
+          688
+        ],
+        "cell_type": "wall",
+        "center": [
+          184,
+          656
+        ],
+        "col": 2,
+        "node_id": null,
+        "row": 9
+      },
+      "9,3": {
+        "bbox": [
+          216,
+          624,
+          280,
+          688
+        ],
+        "cell_type": "wall",
+        "center": [
+          248,
+          656
+        ],
+        "col": 3,
+        "node_id": null,
+        "row": 9
+      },
+      "9,4": {
+        "bbox": [
+          280,
+          624,
+          344,
+          688
+        ],
+        "cell_type": "wall",
+        "center": [
+          312,
+          656
+        ],
+        "col": 4,
+        "node_id": null,
+        "row": 9
+      },
+      "9,5": {
+        "bbox": [
+          344,
+          624,
+          408,
+          688
+        ],
+        "cell_type": "wall",
+        "center": [
+          376,
+          656
+        ],
+        "col": 5,
+        "node_id": null,
+        "row": 9
+      },
+      "9,6": {
+        "bbox": [
+          408,
+          624,
+          472,
+          688
+        ],
+        "cell_type": "wall",
+        "center": [
+          440,
+          656
+        ],
+        "col": 6,
+        "node_id": null,
+        "row": 9
+      },
+      "9,7": {
+        "bbox": [
+          472,
+          624,
+          536,
+          688
+        ],
+        "cell_type": "wall",
+        "center": [
+          504,
+          656
+        ],
+        "col": 7,
+        "node_id": null,
+        "row": 9
+      },
+      "9,8": {
+        "bbox": [
+          536,
+          624,
+          600,
+          688
+        ],
+        "cell_type": "wall",
+        "center": [
+          568,
+          656
+        ],
+        "col": 8,
+        "node_id": null,
+        "row": 9
+      },
+      "9,9": {
+        "bbox": [
+          600,
+          624,
+          664,
+          688
+        ],
+        "cell_type": "wall",
+        "center": [
+          632,
+          656
+        ],
+        "col": 9,
+        "node_id": null,
+        "row": 9
+      }
+    },
+    "icon_boxes": [
+      {
+        "bbox": [
+          482,
+          378,
+          526,
+          422
+        ],
+        "bg_rgb": [
+          255,
+          255,
+          255
+        ],
+        "cell": [
+          5,
+          7
+        ],
+        "fg_rgb": [
+          34,
+          197,
+          94
+        ],
+        "kind": "ramp"
+      },
+      {
+        "bbox": [
+          290,
+          570,
+          334,
+          614
+        ],
+        "bg_rgb": [
+          255,
+          255,
+          255
+        ],
+        "cell": [
+          8,
+          4
+        ],
+        "fg_rgb": [
+          37,
+          99,
+          235
+        ],
+        "kind": "elevator_working"
+      },
+      {
+        "bbox": [
+          482,
+          570,
+          526,
+          614
+        ],
+        "bg_rgb": [
+          255,
+          255,
+          255
+        ],
+        "cell": [
+          8,
+          7
+        ],
+        "fg_rgb": [
+          34,
+          197,
+          94
+        ],
+        "kind": "ramp"
+      },
+      {
+        "bbox": [
+          866,
+          570,
+          910,
+          614
+        ],
+        "bg_rgb": [
+          255,
+          255,
+          255
+        ],
+        "cell": [
+          8,
+          13
+        ],
+        "fg_rgb": [
+          245,
+          158,
+          11
+        ],
+        "kind": "narrow_door"
+      }
+    ],
+    "image_height": 1276,
+    "image_width": 1136,
+    "label_boxes": {
+      "C1": {
+        "bbox": [
+          811,
+          199,
+          837,
+          216
+        ],
+        "bg_rgb": [
+          255,
+          255,
+          255
+        ],
+        "center": [
+          824,
+          208
+        ],
+        "fg_rgb": [
+          15,
+          23,
+          42
+        ],
+        "node_id": "C1",
+        "text": "C1"
+      },
+      "C10": {
+        "bbox": [
+          230,
+          583,
+          267,
+          600
+        ],
+        "bg_rgb": [
+          255,
+          255,
+          255
+        ],
+        "center": [
+          248,
+          592
+        ],
+        "fg_rgb": [
+          15,
+          23,
+          42
+        ],
+        "node_id": "C10",
+        "text": "C10"
+      },
+      "C11": {
+        "bbox": [
+          422,
+          583,
+          459,
+          600
+        ],
+        "bg_rgb": [
+          255,
+          255,
+          255
+        ],
+        "center": [
+          440,
+          592
+        ],
+        "fg_rgb": [
+          15,
+          23,
+          42
+        ],
+        "node_id": "C11",
+        "text": "C11"
+      },
+      "C12": {
+        "bbox": [
+          806,
+          583,
+          843,
+          600
+        ],
+        "bg_rgb": [
+          255,
+          255,
+          255
+        ],
+        "center": [
+          824,
+          592
+        ],
+        "fg_rgb": [
+          15,
+          23,
+          42
+        ],
+        "node_id": "C12",
+        "text": "C12"
+      },
+      "C13": {
+        "bbox": [
+          742,
+          647,
+          779,
+          664
+        ],
+        "bg_rgb": [
+          255,
+          255,
+          255
+        ],
+        "center": [
+          760,
+          656
+        ],
+        "fg_rgb": [
+          15,
+          23,
+          42
+        ],
+        "node_id": "C13",
+        "text": "C13"
+      },
+      "C14": {
+        "bbox": [
+          614,
+          775,
+          651,
+          792
+        ],
+        "bg_rgb": [
+          255,
+          255,
+          255
+        ],
+        "center": [
+          632,
+          784
+        ],
+        "fg_rgb": [
+          15,
+          23,
+          42
+        ],
+        "node_id": "C14",
+        "text": "C14"
+      },
+      "C15": {
+        "bbox": [
+          742,
+          839,
+          779,
+          856
+        ],
+        "bg_rgb": [
+          255,
+          255,
+          255
+        ],
+        "center": [
+          760,
+          848
+        ],
+        "fg_rgb": [
+          15,
+          23,
+          42
+        ],
+        "node_id": "C15",
+        "text": "C15"
+      },
+      "C16": {
+        "bbox": [
+          806,
+          967,
+          843,
+          984
+        ],
+        "bg_rgb": [
+          255,
+          255,
+          255
+        ],
+        "center": [
+          824,
+          976
+        ],
+        "fg_rgb": [
+          15,
+          23,
+          42
+        ],
+        "node_id": "C16",
+        "text": "C16"
+      },
+      "C2": {
+        "bbox": [
+          939,
+          263,
+          965,
+          280
+        ],
+        "bg_rgb": [
+          255,
+          255,
+          255
+        ],
+        "center": [
+          952,
+          272
+        ],
+        "fg_rgb": [
+          15,
+          23,
+          42
+        ],
+        "node_id": "C2",
+        "text": "C2"
+      },
+      "C3": {
+        "bbox": [
+          235,
+          391,
+          261,
+          408
+        ],
+        "bg_rgb": [
+          255,
+          255,
+          255
+        ],
+        "center": [
+          248,
+          400
+        ],
+        "fg_rgb": [
+          15,
+          23,
+          42
+        ],
+        "node_id": "C3",
+        "text": "C3"
+      },
+      "C4": {
+        "bbox": [
+          171,
+          455,
+          197,
+          472
+        ],
+        "bg_rgb": [
+          255,
+          255,
+          255
+        ],
+        "center": [
+          184,
+          464
+        ],
+        "fg_rgb": [
+          15,
+          23,
+          42
+        ],
+        "node_id": "C4",
+        "text": "C4"
+      },
+      "C5": {
+        "bbox": [
+          427,
+          391,
+          453,
+          408
+        ],
+        "bg_rgb": [
+          255,
+          255,
+          255
+        ],
+        "center": [
+          440,
+          400
+        ],
+        "fg_rgb": [
+          15,
+          23,
+          42
+        ],
+        "node_id": "C5",
+        "text": "C5"
+      },
+      "C6": {
+        "bbox": [
+          363,
+          455,
+          389,
+          472
+        ],
+        "bg_rgb": [
+          255,
+          255,
+          255
+        ],
+        "center": [
+          376,
+          464
+        ],
+        "fg_rgb": [
+          15,
+          23,
+          42
+        ],
+        "node_id": "C6",
+        "text": "C6"
+      },
+      "C7": {
+        "bbox": [
+          619,
+          391,
+          645,
+          408
+        ],
+        "bg_rgb": [
+          255,
+          255,
+          255
+        ],
+        "center": [
+          632,
+          400
+        ],
+        "fg_rgb": [
+          15,
+          23,
+          42
+        ],
+        "node_id": "C7",
+        "text": "C7"
+      },
+      "C8": {
+        "bbox": [
+          747,
+          455,
+          773,
+          472
+        ],
+        "bg_rgb": [
+          255,
+          255,
+          255
+        ],
+        "center": [
+          760,
+          464
+        ],
+        "fg_rgb": [
+          15,
+          23,
+          42
+        ],
+        "node_id": "C8",
+        "text": "C8"
+      },
+      "C9": {
+        "bbox": [
+          939,
+          455,
+          965,
+          472
+        ],
+        "bg_rgb": [
+          255,
+          255,
+          255
+        ],
+        "center": [
+          952,
+          464
+        ],
+        "fg_rgb": [
+          15,
+          23,
+          42
+        ],
+        "node_id": "C9",
+        "text": "C9"
+      },
+      "E1": {
+        "bbox": [
+          747,
+          199,
+          773,
+          216
+        ],
+        "bg_rgb": [
+          187,
+          247,
+          208
+        ],
+        "center": [
+          760,
+          208
+        ],
+        "fg_rgb": [
+          15,
+          23,
+          42
+        ],
+        "node_id": "E1",
+        "text": "E1"
+      },
+      "E2": {
+        "bbox": [
+          939,
+          967,
+          965,
+          984
+        ],
+        "bg_rgb": [
+          187,
+          247,
+          208
+        ],
+        "center": [
+          952,
+          976
+        ],
+        "fg_rgb": [
+          15,
+          23,
+          42
+        ],
+        "node_id": "E2",
+        "text": "E2"
+      },
+      "J1": {
+        "bbox": [
+          939,
+          199,
+          965,
+          216
+        ],
+        "bg_rgb": [
+          255,
+          255,
+          255
+        ],
+        "center": [
+          952,
+          208
+        ],
+        "fg_rgb": [
+          15,
+          23,
+          42
+        ],
+        "node_id": "J1",
+        "text": "J1"
+      },
+      "J10": {
+        "bbox": [
+          934,
+          583,
+          971,
+          600
+        ],
+        "bg_rgb": [
+          255,
+          255,
+          255
+        ],
+        "center": [
+          952,
+          592
+        ],
+        "fg_rgb": [
+          15,
+          23,
+          42
+        ],
+        "node_id": "J10",
+        "text": "J10"
+      },
+      "J11": {
+        "bbox": [
+          550,
+          775,
+          587,
+          792
+        ],
+        "bg_rgb": [
+          255,
+          255,
+          255
+        ],
+        "center": [
+          568,
+          784
+        ],
+        "fg_rgb": [
+          15,
+          23,
+          42
+        ],
+        "node_id": "J11",
+        "text": "J11"
+      },
+      "J12": {
+        "bbox": [
+          742,
+          775,
+          779,
+          792
+        ],
+        "bg_rgb": [
+          255,
+          255,
+          255
+        ],
+        "center": [
+          760,
+          784
+        ],
+        "fg_rgb": [
+          15,
+          23,
+          42
+        ],
+        "node_id": "J12",
+        "text": "J12"
+      },
+      "J13": {
+        "bbox": [
+          742,
+          967,
+          779,
+          984
+        ],
+        "bg_rgb": [
+          255,
+          255,
+          255
+        ],
+        "center": [
+          760,
+          976
+        ],
+        "fg_rgb": [
+          15,
+          23,
+          42
+        ],
+        "node_id": "J13",
+        "text": "J13"
+      },
+      "J2": {
+        "bbox": [
+          171,
+          391,
+          197,
+          408
+        ],
+        "bg_rgb": [
+          255,
+          255,
+          255
+        ],
+        "center": [
+          184,
+          400
+        ],
+        "fg_rgb": [
+          15,
+          23,
+          42
+        ],
+        "node_id": "J2",
+        "text": "J2"
+      },
+      "J3": {
+        "bbox": [
+          363,
+          391,
+          389,
+          408
+        ],
+        "bg_rgb": [
+          255,
+          255,
+          255
+        ],
+        "center": [
+          376,
+          400
+        ],
+        "fg_rgb": [
+          15,
+          23,
+          42
+        ],
+        "node_id": "J3",
+        "text": "J3"
+      },
+      "J4": {
+        "bbox": [
+          555,
+          391,
+          581,
+          408
+        ],
+        "bg_rgb": [
+          255,
+          255,
+          255
+        ],
+        "center": [
+          568,
+          400
+        ],
+        "fg_rgb": [
+          15,
+          23,
+          42
+        ],
+        "node_id": "J4",
+        "text": "J4"
+      },
+      "J5": {
+        "bbox": [
+          747,
+          391,
+          773,
+          408
+        ],
+        "bg_rgb": [
+          255,
+          255,
+          255
+        ],
+        "center": [
+          760,
+          400
+        ],
+        "fg_rgb": [
+          15,
+          23,
+          42
+        ],
+        "node_id": "J5",
+        "text": "J5"
+      },
+      "J6": {
+        "bbox": [
+          939,
+          391,
+          965,
+          408
+        ],
+        "bg_rgb": [
+          255,
+          255,
+          255
+        ],
+        "center": [
+          952,
+          400
+        ],
+        "fg_rgb": [
+          15,
+          23,
+          42
+        ],
+        "node_id": "J6",
+        "text": "J6"
+      },
+      "J7": {
+        "bbox": [
+          363,
+          583,
+          389,
+          600
+        ],
+        "bg_rgb": [
+          255,
+          255,
+          255
+        ],
+        "center": [
+          376,
+          592
+        ],
+        "fg_rgb": [
+          15,
+          23,
+          42
+        ],
+        "node_id": "J7",
+        "text": "J7"
+      },
+      "J8": {
+        "bbox": [
+          555,
+          583,
+          581,
+          600
+        ],
+        "bg_rgb": [
+          255,
+          255,
+          255
+        ],
+        "center": [
+          568,
+          592
+        ],
+        "fg_rgb": [
+          15,
+          23,
+          42
+        ],
+        "node_id": "J8",
+        "text": "J8"
+      },
+      "J9": {
+        "bbox": [
+          747,
+          583,
+          773,
+          600
+        ],
+        "bg_rgb": [
+          255,
+          255,
+          255
+        ],
+        "center": [
+          760,
+          592
+        ],
+        "fg_rgb": [
+          15,
+          23,
+          42
+        ],
+        "node_id": "J9",
+        "text": "J9"
+      },
+      "S": {
+        "bbox": [
+          177,
+          583,
+          192,
+          600
+        ],
+        "bg_rgb": [
+          224,
+          242,
+          254
+        ],
+        "center": [
+          184,
+          592
+        ],
+        "fg_rgb": [
+          15,
+          23,
+          42
+        ],
+        "node_id": "S",
+        "text": "S"
+      }
+    },
+    "legend_height": 116,
+    "margin": 24,
+    "rotation_deg": 0,
+    "style": "wayfinding"
+  },
+  "seed": 111391,
+  "suite_id": "hard_suite_0004",
+  "task_id": "hard_suite_0004_flip",
+  "variant": "flip"
+}
